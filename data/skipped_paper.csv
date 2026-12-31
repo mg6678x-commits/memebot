@@ -70,3 +70,7 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2026-12-31 16:56,2026-12-31 20:57,BULLEN,BULLENxRbvuwjo4DLBKBbh23cNQ4ZbpDeQKuoVXL7exN,volume,only 16 traders in the last hour,-10.7,time limit
 2026-12-31 16:57,2026-12-31 20:58,OTC,MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump,volume,only 28 traders in the last hour,13.1,time limit
 2026-12-31 16:58,2026-12-31 20:59,Macca,AKotzk1dhcNangAJBtvNKtT9bhbSVZc2mMhRFgkFpump,volume,only 10 traders in the last hour,3.0,time limit
+2026-12-31 17:09,2026-12-31 21:10,Pnut,2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump,rug-check,risk score 35,1.6,time limit
+2026-12-31 17:12,2026-12-31 21:13,XSPA,8Hg96R1AGDe5vKABwniVPT2LHdhZHmCTFijZAXXZpump,volume,only 32 traders in the last hour,-12.3,time limit
+2026-12-31 17:14,2026-12-31 21:15,ALTSZN,CcLd8HTAKLWtQHatqPwBQjtuCA72FNB9E1ckRTEzpump,volume,only 20 traders in the last hour,-7.9,time limit
+2026-12-31 17:15,2026-12-31 21:16,RGB,2cjwzNgW15SfWkW19hFWea6DBXydtyaUhGAJavpwpump,volume,only 18 traders in the last hour,-23.3,time limit
