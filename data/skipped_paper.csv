@@ -30,3 +30,9 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2026-12-31 14:27,2026-12-31 18:27,three,FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump,volume,8% real volume,-25.4,time limit
 2026-12-31 14:29,2026-12-31 18:29,LEAN,B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111,volume,only 33 traders in the last hour,9.4,time limit
 2026-12-31 14:30,2026-12-31 18:30,Cheese,5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump,rug-check,insider wallets detected,-32.8,time limit
+2026-12-31 14:32,2026-12-31 18:32,CYPHERCAT,6AUURRdHb9TrfPHv9AMofa8NEVoZDXcsbWKcUBpFSRXs,volume,only 5 traders in the last hour,-24.1,time limit
+2026-12-31 14:33,2026-12-31 18:33,CBUCKS,DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump,volume,only 14 traders in the last hour,-24.0,time limit
+2026-12-31 14:34,2026-12-31 18:34,BTC,C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump,rug-check,insider wallets detected,-10.6,time limit
+2026-12-31 14:36,2026-12-31 18:36,XCOL,6xsghHvAe5a6NAcCriVsyeWbDYoHn9xNsx4sGfVwpump,volume,only 49 traders in the last hour,-6.7,time limit
+2026-12-31 14:37,2026-12-31 18:37,SAKURA,EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump,volume,only 12 traders in the last hour,-21.9,time limit
+2026-12-31 14:42,2026-12-31 18:37,Pilly,5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump,volume,5% real volume,-35.4,stop loss
