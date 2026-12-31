@@ -96,3 +96,4 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2026-12-31 18:26,2026-12-31 22:27,HAWK,HAWKThXRcNL9ZGZKqgUXLm4W8tnRZ7U6MVdEepSutj34,volume,only 5 traders in the last hour,-10.0,time limit
 2026-12-31 18:29,2026-12-31 22:30,BROK,AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump,volume,only 26 traders in the last hour,-17.0,time limit
 2026-12-31 18:33,2026-12-31 22:34,CATOSHI,HrZh7koZFedTSHng4bVmhULwejpmVdSKUYxaf2N5im1b,volume,3% real volume,15.1,time limit
+2026-12-31 17:13,2026-12-31 22:44,HUSS,3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump,volume,only 86 traders in the last hour,49.0,take profit
