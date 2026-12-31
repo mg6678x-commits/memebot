@@ -147,3 +147,9 @@ def test_ladder():
     st["ladder"].update(trades=20, sol=.1); assert z.ladder(st) == 1
     z.c["live_size_step"] = 1; assert z.ladder(st) == .25
     assert m.Sizer(CFG).ladder(st) == 1
+def test_broken_price_not_counted(bot):
+    skip(bot); upd(bot, 2800); assert not bot.st["skipped"] and not bot.st["skipped_score"]
+def test_rescore_drops_broken_rows(bot):
+    skip(bot); upd(bot, .7)
+    with open(bot.skipped.path, "a") as f: f.write("x,y,YOKAI,m,volume,w,144288.7,take profit\n")
+    bot.skipped.rescore(); assert bot.st["skipped_score"] == {"volume": {"n": 1, "won": 0, "sum": -40.0}}

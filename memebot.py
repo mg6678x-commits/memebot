@@ -558,6 +558,25 @@ class Skipped:
         st.setdefault("skipped", {})
         st.setdefault("skipped_seen", {})
         st.setdefault("skipped_score", {})
+        self.rescore()
+
+    def rescore(self):
+        """Rebuild the running score from the saved rows, leaving out broken prices."""
+        if not os.path.exists(self.path):
+            return
+        with open(self.path, newline="") as f:
+            rows = [r for r in csv.DictReader(f) if float(r["result_pct"]) < 1000]
+        with open(self.path, "w", newline="") as f:
+            w = csv.DictWriter(f, self.COLS)
+            w.writeheader()
+            w.writerows(rows)
+        score = {}
+        for r in rows:
+            s = score.setdefault(r["who_said_no"], {"n": 0, "won": 0, "sum": 0.0})
+            s["n"] += 1
+            s["won"] += float(r["result_pct"]) > 0
+            s["sum"] += float(r["result_pct"])
+        self.st["skipped_score"] = score
 
     def add(self, t, who, why):
         now, mint = time.time(), t["id"]
@@ -595,6 +614,11 @@ class Skipped:
             return
         x["missing"] = None
         r = price / x["price"]
+        if r > 5 * x.get("last", 1.0):  # 5x between two looks a minute apart is a bad price feed, not a pump
+            log("logger", f"{x['name']}: price feed looks broken ({r:.0f}x in a minute), not counted")
+            del self.st["skipped"][mint]
+            return
+        x["last"] = r
         if x["liq"] and num(t.get("liquidity")) < 1000:
             return self.close(mint, 0.0, "pool gone")
         x["peak"] = max(x["peak"], r)
