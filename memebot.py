@@ -509,6 +509,7 @@ class Logger:
             return json.load(f)
 
     def save(self, st):
+        st["saved_at"] = int(time.time())  # the phone app shows this
         tmp = self.state_path + ".tmp"
         with open(tmp, "w") as f:
             json.dump(st, f, indent=1)
@@ -662,7 +663,7 @@ class DipRoom:
 
 
 class Bot:
-    WATCH_EVERY, SCAN_EVERY, SYNC_EVERY = 10, 60, 900
+    WATCH_EVERY, SCAN_EVERY, SYNC_EVERY, SYNC_HOLDING = 10, 60, 900, 300
 
     def __init__(self, cfg, folder="data", strategy="main"):
         if strategy != "main":  # the test wallets can never touch real money
@@ -905,7 +906,7 @@ class Bot:
 
     # looking for coins
     def hunt(self):
-        self.sol_usd = self.executor.sol_usd()
+        self.sol_usd = self.st["sol_usd"] = self.executor.sol_usd()
         self.resolve_pending()
         if self.st["halted"] or self.st["pending"]:
             return
@@ -990,7 +991,8 @@ class Bot:
                     self.skipped.update(self.scanner.refresh)
                     log("logger", self.summary())
                 if time.time() >= next_sync:
-                    next_sync = time.time() + self.SYNC_EVERY
+                    next_sync = time.time() + (
+                        self.SYNC_HOLDING if self.st["positions"] else self.SYNC_EVERY)
                     log("logger", self.skipped.summary())
                     self.logger.sync()
             except (ApiDown, NoRoute) as e:
