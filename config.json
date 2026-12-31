@@ -1,0 +1,44 @@
+{
+  "mode": "paper",
+  "max_loss_usd": 10,
+  "paper_balance_usd": 10,
+
+  "max_open": 3,
+  "max_pct_per_coin": 20,
+  "stop_loss_pct": 25,
+
+  "take_half_at_pct": 50,
+  "trail_pct": 25,
+  "max_hold_hours": 4,
+
+  "pool_drain_pct": 50,
+  "max_stops_in_a_row": 3,
+  "pause_hours": 24,
+  "max_dev_coins": 20,
+
+  "dip_min_pct": 15,
+  "dip_max_pct": 35,
+  "dip_wait_minutes": 30,
+
+  "min_bet_sol": 0.02,
+  "fee_reserve_sol": 0.01,
+  "cooldown_hours": 24,
+
+  "min_liquidity_usd": 25000,
+  "max_mcap_usd": 50000000,
+  "min_age_minutes": 60,
+  "min_change_1h_pct": 5,
+  "max_change_1h_pct": 200,
+
+  "min_organic_score": 40,
+  "min_organic_volume_pct": 8,
+  "min_traders_1h": 100,
+  "max_trades_per_trader": 12,
+
+  "min_holders": 500,
+  "max_top10_pct": 30,
+  "max_dev_pct": 5,
+  "max_rug_score": 30,
+  "min_lp_locked_pct": 90,
+  "max_round_trip_loss_pct": 6
+}

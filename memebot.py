@@ -1,0 +1,749 @@
+"""Eight-agent Solana memecoin bot. Paper money unless config.json says "live".
+
+Only the Executor ever holds the wallet. The other seven agents have no way to
+place an order.
+"""
+import argparse, base64, csv, json, os, signal, subprocess, time
+from datetime import datetime, timezone
+
+import requests
+
+SOL = "So11111111111111111111111111111111111111112"
+USDC = "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+JUP = "https://api.jup.ag"
+LAMPORTS = 1_000_000_000
+# Paper-only guess at network costs (Jupiter's own fee is already in its quotes).
+PAPER_BUY_FEE, PAPER_SELL_FEE = 0.0025, 0.0005
+
+
+class ApiDown(Exception):
+    """The service could not be reached. Says nothing about the coin."""
+
+
+class NoRoute(Exception):
+    """The service answered, and there is no way to make this swap."""
+
+
+class TradeFailed(Exception):
+    pass
+
+
+def log(agent, msg):
+    print(f"{datetime.now(timezone.utc):%H:%M:%S} [{agent}] {msg}", flush=True)
+
+
+def num(x, default=0.0):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return default
+
+
+def http(method, url, **kw):
+    try:
+        r = requests.request(method, url, timeout=12, **kw)
+    except requests.RequestException as e:
+        raise ApiDown(type(e).__name__) from None
+    if r.status_code == 429 or r.status_code >= 500:
+        raise ApiDown(f"HTTP {r.status_code}")
+    if r.status_code >= 400:
+        raise NoRoute(r.text[:150])
+    try:
+        return r.json()
+    except ValueError:
+        raise ApiDown("bad JSON") from None
+
+
+def jup_headers():
+    key = os.environ.get("JUPITER_API_KEY")
+    return {"x-api-key": key} if key else {}
+
+
+# 1 ─────────────────────────────────────────────────────────────────────────
+class Scanner:
+    """Finds coins. Can't buy."""
+
+    LISTS = ("toptrending/5m", "toptrending/1h", "toporganicscore/1h")
+
+    def __init__(self, cfg):
+        self.c = cfg
+
+    def scan(self):
+        coins = {}
+        for name in self.LISTS:
+            try:
+                for t in http("GET", f"{JUP}/tokens/v2/{name}", params={"limit": 100},
+                              headers=jup_headers()):
+                    coins[t["id"]] = t
+            except (ApiDown, NoRoute) as e:
+                log("scanner", f"{name} unavailable: {e}")
+        biggest = {}
+        for t in coins.values():
+            k = (t.get("symbol") or "").lower()
+            if k not in biggest or num(t.get("liquidity")) > num(biggest[k].get("liquidity")):
+                biggest[k] = t
+        good = [t for t in coins.values() if self.reject(t) is None
+                and biggest[(t.get("symbol") or "").lower()] is t]  # smaller twin = copycat
+        good.sort(key=lambda t: num((t.get("stats5m") or {}).get("priceChange")), reverse=True)
+        log("scanner", f"{len(coins)} coins seen, {len(good)} worth a look")
+        return good
+
+    def refresh(self, mints):
+        """Fresh numbers for coins we already know about."""
+        if not mints:
+            return {}
+        rows = http("GET", f"{JUP}/tokens/v2/search", params={"query": ",".join(mints)},
+                    headers=jup_headers())
+        return {t["id"]: t for t in rows if t["id"] in mints}
+
+    def reject(self, t):
+        c, h1 = self.c, t.get("stats1h") or {}
+        if not (t.get("launchpad") or "meme" in (t.get("tags") or [])):
+            return "not a memecoin"
+        if num(t.get("liquidity")) < c["min_liquidity_usd"]:
+            return "pool too small"
+        if not 0 < num(t.get("mcap")) <= c["max_mcap_usd"]:
+            return "market cap out of range"
+        try:
+            born = datetime.fromisoformat(t["firstPool"]["createdAt"].replace("Z", "+00:00"))
+        except (KeyError, TypeError, ValueError, AttributeError):
+            return "age unknown"
+        if (datetime.now(timezone.utc) - born).total_seconds() < c["min_age_minutes"] * 60:
+            return "too new"
+        ch = num(h1.get("priceChange"))
+        if not c["min_change_1h_pct"] <= ch <= c["max_change_1h_pct"]:
+            return "1h move out of range"
+        if num((t.get("stats5m") or {}).get("priceChange")) <= 0:
+            return "falling right now"
+        return None
+
+
+# 2 ─────────────────────────────────────────────────────────────────────────
+class Volume:
+    """Spots fake buyers."""
+
+    def __init__(self, cfg):
+        self.c = cfg
+
+    def reject(self, t):
+        c, h = self.c, t.get("stats1h") or {}
+        traders = num(h.get("numTraders"))
+        trades = num(h.get("numBuys")) + num(h.get("numSells"))
+        vol = num(h.get("buyVolume")) + num(h.get("sellVolume"))
+        organic = num(h.get("buyOrganicVolume")) + num(h.get("sellOrganicVolume"))
+        if traders < c["min_traders_1h"]:
+            return f"only {traders:.0f} traders in the last hour"
+        if trades / traders > c["max_trades_per_trader"]:
+            return f"{trades / traders:.0f} trades per wallet, looks like bots"
+        if vol <= 0 or 100 * organic / vol < c["min_organic_volume_pct"]:
+            return f"{100 * organic / vol if vol else 0:.0f}% real volume"
+        if num(t.get("organicScore")) < c["min_organic_score"]:
+            return f"organic score {num(t.get('organicScore')):.0f}"
+        if num(h.get("numNetBuyers")) <= 0:
+            return "no net buyers"
+        return None
+
+
+# 3 ─────────────────────────────────────────────────────────────────────────
+class RugCheck:
+    """Hates every coin by default: missing data is a no."""
+
+    BAD_EXT = ("permanentDelegate", "transferHook", "pausableConfig", "transferFeeConfig",
+               "defaultAccountState", "mintCloseAuthority", "confidentialTransferFeeConfig")
+
+    def __init__(self, cfg):
+        self.c = cfg
+
+    def reject(self, t):
+        try:
+            r = http("GET", f"https://api.rugcheck.xyz/v1/tokens/{t['id']}/report")
+        except (ApiDown, NoRoute) as e:
+            return f"no safety report ({e})"
+        try:
+            return self.judge(t, r)
+        except (KeyError, TypeError, AttributeError, ValueError) as e:
+            return f"safety report incomplete ({type(e).__name__})"
+
+    def judge(self, t, r):
+        c = self.c
+        if r["rugged"] is not False:
+            return "already rugged"
+        if r["mintAuthority"] is not None or r["token"]["mintAuthority"] is not None:
+            return "dev can print more coins"
+        if r["freezeAuthority"] is not None or r["token"]["freezeAuthority"] is not None:
+            return "dev can freeze your coins"
+        ext = r["token_extensions"] or {}
+        if ext.get("nonTransferable"):
+            return "can't be sold"
+        for k in self.BAD_EXT:
+            if ext.get(k):
+                return f"dangerous token setting: {k}"
+        if num(r["transferFee"]["pct"], 100) > 0:
+            return "takes a cut of every trade"
+        danger = [x["name"] for x in (r["risks"] or []) if x.get("level") == "danger"]
+        if danger:
+            return "danger flag: " + ", ".join(danger)
+        if float(r["score_normalised"]) > c["max_rug_score"]:
+            return f"risk score {r['score_normalised']}"
+        if int(r["totalHolders"]) < c["min_holders"]:
+            return f"only {r['totalHolders']} holders"
+        if num(r.get("graphInsidersDetected")) > 0:
+            return "insider wallets detected"
+
+        pools = {a for a, k in (r["knownAccounts"] or {}).items()
+                 if k.get("type") in ("AMM", "LOCKER")}
+        holders = [h for h in r["topHolders"] if h["owner"] not in pools]
+        if not holders:
+            return "holder list missing"
+        if any(h.get("insider") for h in holders):
+            return "insider in the top holders"
+        top10 = sum(float(h["pct"]) for h in holders[:10])
+        if top10 > c["max_top10_pct"]:
+            return f"top 10 wallets hold {top10:.0f}%"
+        made = num((t.get("audit") or {}).get("devMints"))
+        if made > c["max_dev_coins"]:
+            return f"dev wallet has launched {made:.0f} coins"
+        dev = num((t.get("audit") or {}).get("devBalancePercentage"))
+        if dev > c["max_dev_pct"]:
+            return f"dev holds {dev:.0f}%"
+
+        lps = [(num(m["lp"].get("quoteUSD")), num(m["lp"].get("lpLockedPct")))
+               for m in (r["markets"] or []) if m.get("lp")]
+        if not lps or max(lps)[1] < c["min_lp_locked_pct"]:
+            return "main pool isn't locked"
+        return None
+
+
+# 4 ─────────────────────────────────────────────────────────────────────────
+class Sizer:
+    """Picks the bet. Every open coin is assumed able to go to zero, so the
+    cost of open coins plus losses so far can never pass the loss limit."""
+
+    def __init__(self, cfg):
+        self.c = cfg
+
+    def budget(self, st):
+        return st["max_loss_sol"] + st["realized_sol"] - sum(
+            p["cost"] for p in st["positions"].values())
+
+    def size(self, st, cash, liquidity_usd, sol_usd):
+        if len(st["positions"]) >= self.c["max_open"]:
+            return 0.0
+        equity = cash + sum(p["value"] for p in st["positions"].values())
+        bet = min(equity * self.c["max_pct_per_coin"] / 100, cash, self.budget(st),
+                  0.01 * liquidity_usd / sol_usd)
+        return bet if bet >= self.c["min_bet_sol"] else 0.0
+
+
+# 5 ─────────────────────────────────────────────────────────────────────────
+class Executor:
+    """Places the order. The only agent with the wallet."""
+
+    def __init__(self, cfg):
+        self.c, self.live, self.key = cfg, cfg["mode"] == "live", None
+        if self.live:
+            from solders.keypair import Keypair
+            secret = os.environ.get("SOLANA_PRIVATE_KEY", "").strip()
+            if not secret:
+                raise SystemExit("Live mode needs the SOLANA_PRIVATE_KEY secret.")
+            try:
+                self.key = Keypair.from_base58_string(secret)
+            except Exception:  # never echo the key back in an error
+                raise SystemExit("SOLANA_PRIVATE_KEY isn't a valid private key.") from None
+            self.addr = str(self.key.pubkey())
+
+    def order(self, src, dst, raw, taker=False):
+        p = {"inputMint": src, "outputMint": dst, "amount": int(raw)}
+        if taker:
+            p["taker"] = self.addr
+        o = http("GET", f"{JUP}/swap/v2/order", params=p, headers=jup_headers())
+        if int(num(o.get("outAmount"))) <= 0:
+            raise NoRoute(o.get("errorMessage") or "no quote")
+        return o
+
+    def sol_usd(self):
+        return int(self.order(SOL, USDC, LAMPORTS)["outAmount"]) / 1e6
+
+    def value(self, mint, raw):
+        """SOL you'd really get for selling this whole position now."""
+        return int(self.order(mint, SOL, raw)["outAmount"]) / LAMPORTS
+
+    def round_trip_loss(self, mint, sol):
+        got = int(self.order(SOL, mint, sol * LAMPORTS)["outAmount"])
+        return 100 * (1 - self.value(mint, got) / sol)
+
+    def rpc(self, method, params):
+        url = os.environ.get("SOLANA_RPC_URL") or "https://api.mainnet-beta.solana.com"
+        try:
+            r = http("POST", url, json={"jsonrpc": "2.0", "id": 1, "method": method,
+                                        "params": params})
+        except NoRoute as e:
+            raise ApiDown(str(e)) from None
+        if "result" not in r:
+            raise ApiDown("wallet lookup failed")
+        return r["result"]["value"]
+
+    def cash(self, st):
+        if not self.live:
+            return st["cash_sol"]
+        bal = self.rpc("getBalance", [self.addr, {"commitment": "confirmed"}]) / LAMPORTS
+        return max(0.0, bal - self.c["fee_reserve_sol"])
+
+    def token_balance(self, mint):
+        rows = self.rpc("getTokenAccountsByOwner", [
+            self.addr, {"mint": mint}, {"encoding": "jsonParsed", "commitment": "confirmed"}])
+        return sum(int(x["account"]["data"]["parsed"]["info"]["tokenAmount"]["amount"])
+                   for x in rows)
+
+    def sign(self, tx_b64):
+        from solders.message import to_bytes_versioned
+        from solders.transaction import VersionedTransaction
+        tx = VersionedTransaction.from_bytes(base64.b64decode(tx_b64))
+        sigs = list(tx.signatures)
+        sigs[list(tx.message.account_keys).index(self.key.pubkey())] = \
+            self.key.sign_message(to_bytes_versioned(tx.message))
+        return base64.b64encode(bytes(VersionedTransaction.populate(tx.message, sigs))).decode()
+
+    def swap(self, src, dst, raw):
+        """Returns (raw_in, raw_out, network_fee_sol, signature)."""
+        if not self.live:
+            o = self.order(src, dst, raw)
+            fee = PAPER_BUY_FEE if src == SOL else PAPER_SELL_FEE
+            return int(raw), int(o["outAmount"]), fee, "paper"
+        o = self.order(src, dst, raw, taker=True)
+        if not o.get("transaction"):
+            raise TradeFailed(o.get("errorMessage") or "order refused")
+        fee = sum(num(o.get(k)) for k in ("signatureFeeLamports", "prioritizationFeeLamports",
+                                          "rentFeeLamports")) / LAMPORTS
+        # From here on, any error means "might have gone through" -> ApiDown.
+        body = {"signedTransaction": self.sign(o["transaction"]), "requestId": o["requestId"]}
+        if o.get("lastValidBlockHeight"):
+            body["lastValidBlockHeight"] = str(o["lastValidBlockHeight"])
+        try:
+            r = http("POST", f"{JUP}/swap/v2/execute", json=body, headers=jup_headers())
+        except NoRoute as e:
+            raise ApiDown(f"execute: {e}") from None
+        if r.get("status") != "Success":
+            raise ApiDown(f"order not confirmed (code {r.get('code')})")
+        got = int(num(r.get("totalOutputAmount") or r.get("outputAmountResult")))
+        if got <= 0:
+            raise ApiDown("fill size missing")
+        spent = int(num(r.get("totalInputAmount") or r.get("inputAmountResult"), raw)) or int(raw)
+        return spent, got, fee, r.get("signature", "")
+
+
+# 6 ─────────────────────────────────────────────────────────────────────────
+class StopGuard:
+    """Cuts the losers."""
+
+    def __init__(self, cfg):
+        self.c = cfg
+
+    def check(self, p, now):
+        ch = 100 * (p["value"] / p["cost"] - 1)
+        if ch <= -self.c["stop_loss_pct"]:
+            return f"stop loss ({ch:+.0f}%)"
+        if p.get("liq") and p.get("liq_now") is not None and \
+                p["liq_now"] < p["liq"] * (1 - self.c["pool_drain_pct"] / 100):
+            return f"pool draining ({ch:+.0f}%)"
+        if now - p["opened"] > self.c["max_hold_hours"] * 3600 and not p["half_sold"]:
+            return f"going nowhere ({ch:+.0f}%)"
+        return None
+
+
+# 7 ─────────────────────────────────────────────────────────────────────────
+class TakeProfit:
+    """Sells the winners: half at the target, the rest when it falls back from its high."""
+
+    def __init__(self, cfg):
+        self.c = cfg
+
+    def check(self, p):
+        ratio = p["value"] / p["cost"]
+        p["peak"] = max(p["peak"], ratio)
+        if not p["half_sold"]:
+            if 100 * (ratio - 1) >= self.c["take_half_at_pct"]:
+                return 0.5, f"take profit ({100 * (ratio - 1):+.0f}%)"
+        elif ratio <= p["peak"] * (1 - self.c["trail_pct"] / 100):
+            return 1.0, f"fell back from its high ({100 * (ratio - 1):+.0f}%)"
+        return None
+
+
+# 8 ─────────────────────────────────────────────────────────────────────────
+class Logger:
+    """Writes down every fill, and keeps the books."""
+
+    COLS = ["time", "side", "coin", "mint", "sol", "usd", "tokens_raw", "fee_sol",
+            "profit_sol", "reason", "signature"]
+
+    def __init__(self, mode, folder="data"):
+        os.makedirs(folder, exist_ok=True)
+        self.state_path = f"{folder}/state_{mode}.json"
+        self.fills_path = f"{folder}/fills_{mode}.csv"
+
+    def load(self):
+        if not os.path.exists(self.state_path):
+            return None
+        with open(self.state_path) as f:
+            return json.load(f)
+
+    def save(self, st):
+        tmp = self.state_path + ".tmp"
+        with open(tmp, "w") as f:
+            json.dump(st, f, indent=1)
+        os.replace(tmp, self.state_path)
+
+    def fill(self, **row):
+        new = not os.path.exists(self.fills_path)
+        with open(self.fills_path, "a", newline="") as f:
+            w = csv.DictWriter(f, self.COLS)
+            if new:
+                w.writeheader()
+            w.writerow({"time": f"{datetime.now(timezone.utc):%Y-%m-%d %H:%M:%S}", **row})
+        pnl = "" if row["profit_sol"] == "" else f", profit {row['profit_sol']:+.4f} SOL"
+        log("logger", f"{row['side']} {row['coin']} {row['sol']:.4f} SOL{pnl} - {row['reason']}")
+
+    def sync(self):
+        """Save the books to GitHub (only inside the workflow)."""
+        if os.environ.get("GIT_SYNC") != "1":
+            return
+        run = lambda *a: subprocess.run(["git", *a], capture_output=True, timeout=60).returncode
+        try:
+            run("add", "data")
+            if run("diff", "--cached", "--quiet") == 0:
+                return
+            run("commit", "-m", "bot: update books")
+            for _ in range(3):
+                if run("push") == 0:
+                    return
+                run("pull", "--rebase")
+            log("logger", "WARNING: couldn't save the books to GitHub")
+        except subprocess.TimeoutExpired:
+            log("logger", "WARNING: saving to GitHub timed out")
+
+
+# ────────────────────────────────────────────────────────────────────────────
+class DipRoom:
+    """Entry test: approved coins wait here for a pullback instead of being bought at once."""
+
+    def __init__(self, cfg):
+        self.c, self.coins = cfg, {}
+
+    def add(self, t):
+        self.coins.setdefault(t["id"], {"since": time.time(), "prices": []})
+
+    def ready(self, fresh):
+        now, out = time.time(), []
+        for mint in list(self.coins):
+            w, t = self.coins[mint], fresh.get(mint)
+            if now - w["since"] > self.c["dip_wait_minutes"] * 60:
+                del self.coins[mint]
+                continue
+            price = num(t.get("usdPrice")) if t else 0
+            if price <= 0:
+                continue
+            w["prices"] = [x for x in w["prices"] if now - x[0] <= 600] + [(now, price)]
+            drop = 100 * (1 - price / max(x[1] for x in w["prices"]))
+            m5 = t.get("stats5m") or {}
+            if drop > self.c["dip_max_pct"]:
+                log("dip", f"{t.get('symbol')}: fell {drop:.0f}%, too deep, dropped")
+                del self.coins[mint]
+            elif drop >= self.c["dip_min_pct"] and \
+                    num(m5.get("numSells")) <= 1.5 * num(m5.get("numBuys")):
+                out.append(t)
+        return out
+
+
+class Bot:
+    WATCH_EVERY, SCAN_EVERY, SYNC_EVERY = 10, 60, 900
+
+    def __init__(self, cfg, folder="data", dip=False):
+        if dip:  # the dip test can never touch real money
+            cfg = {**cfg, "mode": "paper"}
+        if cfg["mode"] not in ("paper", "live"):
+            raise SystemExit('mode must be "paper" or "live"')
+        if num(cfg["max_loss_usd"]) <= 0:
+            raise SystemExit("STOPPED: set max_loss_usd in config.json first. "
+                             "It's the most you're OK losing. No trades until then.")
+        self.c = cfg
+        self.scanner, self.volume, self.rug = Scanner(cfg), Volume(cfg), RugCheck(cfg)
+        self.sizer, self.executor = Sizer(cfg), Executor(cfg)
+        self.stop, self.profit = StopGuard(cfg), TakeProfit(cfg)
+        self.logger = Logger(cfg["mode"] + ("_dip" if dip else ""), folder)
+        self.dip = DipRoom(cfg) if dip else None
+        self.sol_usd = self.executor.sol_usd()
+        self.st = self.logger.load() or {
+            "cash_sol": cfg["paper_balance_usd"] / self.sol_usd, "realized_sol": 0.0,
+            "positions": {}, "cooldown": {}, "pending": None, "halted": False}
+        self.st.setdefault("bad_streak", 0)
+        self.st.setdefault("pause_until", 0)
+        # The dollar limit becomes SOL once, and only changes if you change it.
+        if self.st.get("max_loss_usd") != cfg["max_loss_usd"]:
+            self.st["max_loss_usd"] = cfg["max_loss_usd"]
+            self.st["max_loss_sol"] = cfg["max_loss_usd"] / self.sol_usd
+        self.last_watch, self.quit = 0.0, False
+        self.logger.save(self.st)
+
+    # buying
+    def buy(self, t):
+        mint, name = t["id"], t.get("symbol") or t["id"][:6]
+        cash = self.executor.cash(self.st)
+        sol = self.sizer.size(self.st, cash, num(t.get("liquidity")), self.sol_usd)
+        if not sol:
+            return False
+        loss = self.executor.round_trip_loss(mint, sol)
+        if loss > self.c["max_round_trip_loss_pct"]:
+            log("executor", f"{name}: buying and selling back would cost {loss:.1f}%, skipped")
+            return False
+        if self.executor.live:  # write the plan down before any money moves
+            before = self.executor.token_balance(mint)
+            self.st["pending"] = {"mint": mint, "name": name, "sol": sol, "before": before,
+                                  "at": time.time()}
+            self.logger.save(self.st)
+            self.logger.sync()
+        try:
+            spent, got, fee, sig = self.executor.swap(SOL, mint, sol * LAMPORTS)
+        except (NoRoute, TradeFailed) as e:  # refused before anything was sent
+            self.st["pending"] = None
+            self.logger.save(self.st)
+            log("executor", f"{name}: order refused ({e})")
+            return False
+        except ApiDown as e:
+            if self.executor.live:
+                log("executor", f"{name}: not sure the buy went through ({e}); "
+                                "no new buys until the wallet confirms")
+            return False
+        self.open(mint, name, spent / LAMPORTS, got, fee, sig, "passed all checks")
+        return True
+
+    def open(self, mint, name, sol, raw, fee, sig, reason):
+        if not self.executor.live:
+            self.st["cash_sol"] -= sol + fee
+        self.st["realized_sol"] -= fee
+        self.st["pending"] = None
+        self.st["positions"][mint] = {"name": name, "raw": raw, "cost": sol, "value": sol,
+                                      "peak": 1.0, "opened": time.time(), "half_sold": False,
+                                      "no_route_since": None, "sell_pending": None}
+        self.logger.save(self.st)
+        self.logger.fill(side="BUY", coin=name, mint=mint, sol=sol, usd=round(sol * self.sol_usd, 2),
+                         tokens_raw=raw, fee_sol=fee, profit_sol="", reason=reason, signature=sig)
+        self.logger.sync()
+
+    def resolve_pending(self):
+        p = self.st["pending"]
+        if not p:
+            return
+        got = self.executor.token_balance(p["mint"]) - p["before"]
+        if got > 0:
+            self.open(p["mint"], p["name"], p["sol"], got, 0.0, "", "buy confirmed late")
+        elif time.time() - p["at"] > 180:
+            log("executor", f"{p['name']}: the buy never landed")
+            self.st["pending"] = None
+            self.logger.save(self.st)
+
+    # selling
+    def sell(self, mint, fraction, reason):
+        p = self.st["positions"][mint]
+        if self.executor.live:
+            have = self.executor.token_balance(mint)
+            if p["sell_pending"] and have < p["raw"]:  # the earlier sell did land
+                sp = p["sell_pending"]
+                sold = p["raw"] - have
+                self.book_sale(mint, sold, sp["sol"] * min(1, sold / sp["raw"]), 0.0, "",
+                               sp["reason"] + " (amount estimated)", sp["fraction"])
+                return
+            if have == 0:
+                p["gone_since"] = p.get("gone_since") or time.time()
+                if time.time() - p["gone_since"] > 600:
+                    self.book_sale(mint, p["raw"], p["value"], 0.0, "",
+                                   "sold outside the bot (amount estimated)", 1.0)
+                    return
+                raise ApiDown("wallet shows none of this coin yet")
+            p["gone_since"] = None
+            p["raw"] = min(p["raw"], have)
+            p["sell_pending"] = None
+        raw = max(1, int(p["raw"] * fraction))
+        if self.executor.live:
+            p["sell_pending"] = {"raw": raw, "sol": p["value"] * raw / p["raw"],
+                                 "reason": reason, "fraction": fraction}
+            self.logger.save(self.st)
+        try:
+            sold, lamports, fee, sig = self.executor.swap(mint, SOL, raw)
+        except (NoRoute, TradeFailed):
+            p["sell_pending"] = None
+            raise
+        self.book_sale(mint, min(sold, p["raw"]), lamports / LAMPORTS, fee, sig, reason, fraction)
+
+    def book_sale(self, mint, sold, sol, fee, sig, reason, fraction):
+        p = self.st["positions"][mint]
+        cost = p["cost"] * sold / p["raw"]
+        profit = sol - cost - fee
+        self.st["realized_sol"] += profit
+        if not self.executor.live:
+            self.st["cash_sol"] += sol - fee
+        if fraction >= 1 or sold >= p["raw"]:
+            bad = reason.startswith(("stop loss", "pool draining", "rugged"))
+            self.st["bad_streak"] = self.st["bad_streak"] + 1 if bad else 0
+            if self.st["bad_streak"] >= self.c["max_stops_in_a_row"]:
+                self.st["bad_streak"] = 0
+                self.st["pause_until"] = time.time() + self.c["pause_hours"] * 3600
+                log("sizer", f"too many stops in a row, no buys for {self.c['pause_hours']}h")
+            del self.st["positions"][mint]
+            self.st["cooldown"][mint] = time.time() + self.c["cooldown_hours"] * 3600
+        else:
+            p["value"] *= 1 - sold / p["raw"]
+            p.update(raw=p["raw"] - sold, cost=p["cost"] - cost, half_sold=True, sell_pending=None)
+        self.logger.save(self.st)
+        self.logger.fill(side="SELL", coin=p["name"], mint=mint, sol=sol,
+                         usd=round(sol * self.sol_usd, 2), tokens_raw=sold, fee_sol=fee,
+                         profit_sol=round(profit, 6), reason=reason, signature=sig)
+        self.logger.sync()
+
+    def watch(self, force=False):
+        if not force and time.time() - self.last_watch < self.WATCH_EVERY:
+            return
+        self.last_watch = time.time()
+        try:
+            for mint, t in self.scanner.refresh(list(self.st["positions"])).items():
+                if num(t.get("liquidity")) > 0:
+                    p = self.st["positions"][mint]
+                    p["liq_now"] = num(t["liquidity"])
+                    p["liq"] = p.get("liq") or p["liq_now"]
+        except (ApiDown, NoRoute):
+            pass  # the price stop below still works without this
+        for mint in list(self.st["positions"]):
+            p = self.st["positions"][mint]
+            try:
+                p["value"] = self.executor.value(mint, p["raw"])
+                p["no_route_since"] = None
+                why = self.stop.check(p, time.time())
+                if why:
+                    self.sell(mint, 1.0, why)
+                    continue
+                hit = self.profit.check(p)
+                if hit:
+                    self.sell(mint, *hit)
+            except ApiDown as e:
+                log("stop-guard", f"{p['name']}: can't check or sell right now ({e}), retrying")
+            except (NoRoute, TradeFailed) as e:
+                p["no_route_since"] = p["no_route_since"] or time.time()
+                p["value"] = 0.0
+                log("stop-guard", f"{p['name']}: NO WAY TO SELL ({e})")
+                if time.time() - p["no_route_since"] > 1800:
+                    self.book_sale(mint, p["raw"], 0.0, 0.0, "", "rugged: unsellable for 30 min", 1.0)
+        self.logger.save(self.st)
+
+    # looking for coins
+    def hunt(self):
+        self.sol_usd = self.executor.sol_usd()
+        self.resolve_pending()
+        if self.st["halted"] or self.st["pending"]:
+            return
+        if len(self.st["positions"]) >= self.c["max_open"]:
+            return
+        if self.sizer.budget(self.st) < self.c["min_bet_sol"]:
+            if not self.st["positions"]:
+                self.st["halted"] = True
+                self.logger.save(self.st)
+                log("sizer", "LOSS LIMIT REACHED. No more buys.")
+            return
+        if time.time() < self.st["pause_until"]:
+            return
+        if self.dip:
+            for t in self.dip.ready(self.scanner.refresh(list(self.dip.coins))):
+                why = self.rug.reject(t)  # things can change while waiting
+                if why:
+                    log("rug-check", f"{t.get('symbol')}: no longer safe, {why}")
+                    del self.dip.coins[t["id"]]
+                elif self.buy(t):
+                    del self.dip.coins[t["id"]]
+        for t in self.scanner.scan():
+            if self.quit:
+                return
+            self.watch()
+            mint = t["id"]
+            if mint in self.st["positions"] or self.st["cooldown"].get(mint, 0) > time.time():
+                continue
+            name = t.get("symbol") or mint[:6]
+            why = self.volume.reject(t)
+            if why:
+                log("volume", f"{name}: no, {why}")
+                continue
+            why = self.rug.reject(t)
+            if why:
+                log("rug-check", f"{name}: no, {why}")
+                continue
+            if self.dip:
+                self.dip.add(t)
+                continue
+            self.buy(t)
+            if self.st["pending"] or len(self.st["positions"]) >= self.c["max_open"]:
+                return
+
+    def summary(self):
+        s = self.st
+        open_pl = sum(p["value"] - p["cost"] for p in s["positions"].values())
+        total = s["realized_sol"] + open_pl
+        return (f"{self.c['mode'].upper()} | closed {s['realized_sol']:+.4f} SOL | open {open_pl:+.4f} "
+                f"({len(s['positions'])} coins) | total {total:+.4f} SOL (${total * self.sol_usd:+.2f})")
+
+    def sell_all(self, tries=30, wait=10):
+        self.st["halted"] = True
+        self.logger.save(self.st)
+        for _ in range(tries):
+            try:
+                self.resolve_pending()
+            except ApiDown:
+                pass
+            for mint in list(self.st["positions"]):
+                try:
+                    p = self.st["positions"][mint]
+                    p["value"] = self.executor.value(mint, p["raw"])
+                    self.sell(mint, 1.0, "you hit sell all")
+                except (ApiDown, NoRoute, TradeFailed) as e:
+                    log("executor", f"still trying to sell: {e}")
+            if not self.st["positions"] and not self.st["pending"]:
+                break
+            time.sleep(wait)
+        if self.st["positions"] or self.st["pending"]:
+            log("executor", "WARNING: NOT everything sold. Sell the rest in your wallet app.")
+        log("logger", self.summary())
+        self.logger.sync()
+
+    def run(self, minutes):
+        for s in (signal.SIGINT, signal.SIGTERM):
+            signal.signal(s, lambda *_: setattr(self, "quit", True))
+        end, next_scan, next_sync = time.time() + minutes * 60, 0.0, time.time() + self.SYNC_EVERY
+        log("logger", self.summary() + (" | HALTED" if self.st["halted"] else ""))
+        while not self.quit and time.time() < end:
+            try:
+                self.watch()
+                if time.time() >= next_scan:
+                    next_scan = time.time() + self.SCAN_EVERY
+                    self.hunt()
+                    log("logger", self.summary())
+                if time.time() >= next_sync:
+                    next_sync = time.time() + self.SYNC_EVERY
+                    self.logger.sync()
+            except (ApiDown, NoRoute) as e:
+                log("bot", f"service problem ({e}), retrying")
+            time.sleep(1)
+        self.logger.save(self.st)
+        log("logger", self.summary())
+        self.logger.sync()
+
+
+if __name__ == "__main__":
+    a = argparse.ArgumentParser()
+    a.add_argument("--minutes", type=float, default=330)
+    a.add_argument("--action", choices=["run", "sell_all", "resume"], default="run")
+    a.add_argument("--dip", action="store_true", help="paper test of the buy-the-dip entry")
+    a = a.parse_args()
+    with open("config.json") as f:
+        bot = Bot(json.load(f), dip=a.dip)
+    if a.action == "sell_all":
+        bot.sell_all()
+    else:
+        if a.action == "resume":
+            bot.st.update(halted=False, pause_until=0)
+        bot.run(a.minutes)
