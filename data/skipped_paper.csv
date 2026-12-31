@@ -8,3 +8,7 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2026-12-31 14:24,2026-12-31 17:04,LAMPORT,D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun,volume,only 35 traders in the last hour,-35.0,stop loss
 2026-12-31 15:23,2026-12-31 17:10,2027,8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump,rug-check,insider wallets detected,-38.9,stop loss
 2026-12-31 14:31,2026-12-31 17:13,ZCAT,HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR,volume,only 90 traders in the last hour,-36.2,stop loss
+2026-12-31 14:26,2026-12-31 17:48,Snape,4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump,rug-check,insider wallets detected,47.3,take profit
+2026-12-31 17:35,2026-12-31 17:53,faucet,6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump,volume,4% real volume,-37.4,stop loss
+2026-12-31 17:06,2026-12-31 17:56,RUSHPAD,F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE,rug-check,insider wallets detected,-35.3,stop loss
+2026-12-31 14:22,2026-12-31 17:58,SKYNET,2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC,volume,5% real volume,-36.9,stop loss
