@@ -188,7 +188,7 @@
    "at": 1798727345.0062215,
    "price": 0.0003759142699084937,
    "liq": 29065.75183365528,
-   "peak": 1.0030643357196836,
+   "peak": 1.0637847589089777,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -248,7 +248,7 @@
    "at": 1798727770.7386656,
    "price": 0.0006717691091153029,
    "liq": 35177.67620519719,
-   "peak": 1.0,
+   "peak": 1.0163439099316876,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -404,7 +404,7 @@
    "at": 1798732138.191356,
    "price": 0.002125039390838826,
    "liq": 60610.26312532576,
-   "peak": 1.1025240897013602,
+   "peak": 1.1282155118842698,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -548,7 +548,7 @@
    "at": 1798734559.3540268,
    "price": 3.08410043481526e-05,
    "liq": 34413.992841268686,
-   "peak": 1.1689686046117456,
+   "peak": 1.1868758116968323,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -704,7 +704,7 @@
    "at": 1798736312.9574347,
    "price": 3.17830292379256e-05,
    "liq": 25264.234531854534,
-   "peak": 1.1512158653538545,
+   "peak": 1.1528980854778699,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -716,7 +716,7 @@
    "at": 1798736980.2898057,
    "price": 0.0021635972489664327,
    "liq": 553742.6715511571,
-   "peak": 1.0121855399137896,
+   "peak": 1.0243338195203735,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -752,7 +752,7 @@
    "at": 1798737282.2594006,
    "price": 0.0011833641584089686,
    "liq": 48226.73367848334,
-   "peak": 1.0026972558802347,
+   "peak": 1.0092972722646696,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -764,9 +764,9 @@
    "at": 1798737341.6514606,
    "price": 9.93855423944923e-05,
    "liq": 28698.770495579112,
-   "peak": 1.3562824589821796,
-   "banked": 0.0,
-   "left": 1.0,
+   "peak": 2886.756695424653,
+   "banked": 1443.3783477123266,
+   "left": 0.5,
    "missing": null
   },
   "2cjwzNgW15SfWkW19hFWea6DBXydtyaUhGAJavpwpump": {
@@ -812,7 +812,7 @@
    "at": 1798737946.2905838,
    "price": 0.00016970520921878452,
    "liq": 82146.81065622126,
-   "peak": 1.1199792565781461,
+   "peak": 1.1857811233435118,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -884,7 +884,7 @@
    "at": 1798739638.8327947,
    "price": 9.237605203334184e-06,
    "liq": 36937.30861518796,
-   "peak": 1.049125234518533,
+   "peak": 1.0788288858716888,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -896,7 +896,7 @@
    "at": 1798739760.4373097,
    "price": 0.00010550053703815028,
    "liq": 26522.693913417195,
-   "peak": 1.0,
+   "peak": 1.006464987866464,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -920,7 +920,7 @@
    "at": 1798739943.1701758,
    "price": 0.0004104030574564235,
    "liq": 31076.76559280396,
-   "peak": 1.0,
+   "peak": 1.0199091354117669,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -933,6 +933,54 @@
    "price": 0.00033821354706834757,
    "liq": 31684.21196152004,
    "peak": 1.0002714707649083,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null
+  },
+  "BP8RUdhLKBL2vgVXc3n7oTSZKWaQVbD8S6QcPaMVBAPo": {
+   "name": "FAFO",
+   "who": "volume",
+   "why": "only 8 traders in the last hour",
+   "at": 1798740243.9098568,
+   "price": 0.00018366929056438217,
+   "liq": 57380.88090951653,
+   "peak": 1.0011949277017183,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null
+  },
+  "CbcyNo7m1amFWqEQm2m4PLv1UNvpcL3C1Ujm6AkzpKoU": {
+   "name": "e/acc",
+   "who": "volume",
+   "why": "only 48 traders in the last hour",
+   "at": 1798740364.8055704,
+   "price": 0.0002425561323338631,
+   "liq": 61139.141241900106,
+   "peak": 1.0821639985069547,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null
+  },
+  "DVdWuNK8ncn79B6z8nCiwcNAiwyFcmBPfChgxJGTpump": {
+   "name": "4CHAN",
+   "who": "volume",
+   "why": "only 3 traders in the last hour",
+   "at": 1798740608.1698604,
+   "price": 1.8464411538005488e-05,
+   "liq": 59490.28851254701,
+   "peak": 1.0150615397502962,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null
+  },
+  "CSRRgTwf9o5KLgguS2M16aEAhV5PUUzfshrAAQ8opump": {
+   "name": "RETARDIO",
+   "who": "volume",
+   "why": "only 42 traders in the last hour",
+   "at": 1798740912.5193255,
+   "price": 0.0006629106034114871,
+   "liq": 84509.75380027144,
+   "peak": 1.0,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -1028,7 +1076,11 @@
   "6AVAUKa9uxQpruHZUinFECpXEh1usRVtzQWK8N2wpump": 1798739760.4373097,
   "79hQSeQtMsVLFH8vCT8LysFnJDqiwSxQyTA7cMVgyaHB": 1798739821.0625124,
   "DLGRpmkMGr7J4KD1xR5x2XjaGeQH64PLFQkyxNNSpump": 1798739943.1701758,
-  "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798740002.8603704
+  "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798740002.8603704,
+  "BP8RUdhLKBL2vgVXc3n7oTSZKWaQVbD8S6QcPaMVBAPo": 1798740243.9098568,
+  "CbcyNo7m1amFWqEQm2m4PLv1UNvpcL3C1Ujm6AkzpKoU": 1798740364.8055704,
+  "DVdWuNK8ncn79B6z8nCiwcNAiwyFcmBPfChgxJGTpump": 1798740608.1698604,
+  "CSRRgTwf9o5KLgguS2M16aEAhV5PUUzfshrAAQ8opump": 1798740912.5193255
  },
  "skipped_score": {
   "volume": {
@@ -1044,6 +1096,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798740087,
- "sol_usd": 59.336017
+ "saved_at": 1798740986,
+ "sol_usd": 59.38716
 }
