@@ -12,7 +12,6 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2026-12-31 17:35,2026-12-31 17:53,faucet,6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump,volume,4% real volume,-37.4,stop loss
 2026-12-31 17:06,2026-12-31 17:56,RUSHPAD,F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE,rug-check,insider wallets detected,-35.3,stop loss
 2026-12-31 14:22,2026-12-31 17:58,SKYNET,2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC,volume,5% real volume,-36.9,stop loss
-2026-12-31 17:15,2026-12-31 18:17,YOKAI,9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump,volume,only 43 traders in the last hour,144288.7,take profit
 2026-12-31 15:29,2026-12-31 18:20,SIR,9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump,volume,3% real volume,41.1,take profit
 2026-12-31 14:22,2026-12-31 18:22,INSTAR,9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump,volume,only 47 traders in the last hour,-31.8,time limit
 2026-12-31 14:22,2026-12-31 18:22,LAURA,CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH,volume,only 34 traders in the last hour,-15.9,time limit
@@ -41,3 +40,9 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2026-12-31 15:24,2026-12-31 19:24,Sakura,9sFGCTjEsBk78uC2bCdxtwuUM1aartbBhe8WQXwRpump,volume,only 3 traders in the last hour,-14.6,time limit
 2026-12-31 15:33,2026-12-31 19:33,QSI,h7qxhEicb24d8GzDvZakikZicsdwDEVyzwvKQjypump,volume,0% real volume,-8.1,time limit
 2026-12-31 15:34,2026-12-31 19:34,BRIAN,GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump,volume,only 42 traders in the last hour,-30.3,time limit
+2026-12-31 15:39,2026-12-31 19:40,OBLIT,6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR,volume,1% real volume,4.4,time limit
+2026-12-31 16:24,2026-12-31 19:40,OpiumBird,HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR,rug-check,insider wallets detected,-36.0,stop loss
+2026-12-31 15:41,2026-12-31 19:42,ZOGE,61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4,volume,4% real volume,-3.2,time limit
+2026-12-31 15:43,2026-12-31 19:44,MANIFEST,BCdwQBAn8dYB5YjTsoB6TdHAWokxv28k2oZUodERpump,volume,only 24 traders in the last hour,-22.9,time limit
+2026-12-31 15:47,2026-12-31 19:48,AMD,HjiBij1BcEwjcgPEb22K8y7imdgaf1kHGMHuEgcDpump,volume,only 31 traders in the last hour,-20.8,time limit
+2026-12-31 15:48,2026-12-31 19:49,FORK,EiQFPuw5zgXQpLk5XSqvMtKTWjf5xiLRZdHftseDpump,volume,only 47 traders in the last hour,3.9,time limit
