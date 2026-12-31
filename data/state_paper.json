@@ -13,30 +13,6 @@
   "sol": 0.0
  },
  "skipped": {
-  "h7qxhEicb24d8GzDvZakikZicsdwDEVyzwvKQjypump": {
-   "name": "QSI",
-   "who": "volume",
-   "why": "0% real volume",
-   "at": 1798731231.5373151,
-   "price": 0.0006800203876721914,
-   "liq": 39794.60886906652,
-   "peak": 1.115654055022466,
-   "banked": 0.0,
-   "left": 1.0,
-   "missing": null
-  },
-  "GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump": {
-   "name": "BRIAN",
-   "who": "volume",
-   "why": "only 42 traders in the last hour",
-   "at": 1798731291.2089772,
-   "price": 9.252757418757768e-06,
-   "liq": 20610585.145020258,
-   "peak": 1.0474989967491974,
-   "banked": 0.0,
-   "left": 1.0,
-   "missing": null
-  },
   "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": {
    "name": "OBLIT",
    "who": "volume",
@@ -704,7 +680,7 @@
    "at": 1798741757.5459485,
    "price": 0.00013843466982224625,
    "liq": 35513.56678723551,
-   "peak": 1.0053408360912632,
+   "peak": 1.014551797903713,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -848,7 +824,7 @@
    "at": 1798745450.788879,
    "price": 0.0003526703430401141,
    "liq": 43772.88078338372,
-   "peak": 1.0,
+   "peak": 1.0261879824921754,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -981,9 +957,9 @@
  },
  "skipped_score": {
   "volume": {
-   "n": 33,
+   "n": 35,
    "won": 5,
-   "sum": 143709.0
+   "sum": 143670.6
   },
   "rug-check": {
    "n": 7,
@@ -993,6 +969,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798745490,
- "sol_usd": 59.256327
+ "saved_at": 1798745709,
+ "sol_usd": 59.188606
 }
