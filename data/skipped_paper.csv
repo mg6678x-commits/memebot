@@ -50,3 +50,9 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2026-12-31 15:54,2026-12-31 19:55,Max,6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh,volume,5% real volume,-24.9,time limit
 2026-12-31 15:55,2026-12-31 19:55,MINI,Ax5dAamJPeuaLpFUzs9FdcpoUhHDcxyjPzxCJQidjups,volume,only 16 traders in the last hour,-19.8,time limit
 2026-12-31 16:01,2026-12-31 20:01,HOGE,FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump,volume,only 18 traders in the last hour,-12.2,time limit
+2026-12-31 16:07,2026-12-31 20:07,NIO,7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump,volume,only 63 traders in the last hour,-4.6,time limit
+2026-12-31 16:09,2026-12-31 20:09,unc,ACtfUWtgvaXrQGNMiohTusi5jcx5RJf5zwu9aAxkpump,volume,only 17 traders in the last hour,-6.2,time limit
+2026-12-31 16:10,2026-12-31 20:10,Jimothy,Ge87EtsjwRQbHaqQmKRno69RFTwh9bfSsm99XNxTpump,volume,only 48 traders in the last hour,-6.6,time limit
+2026-12-31 16:13,2026-12-31 20:13,Malfoid,6zzzG49KX5nksnqfogs31dwoMYSHaJXkropKbv1QZVga,volume,only 27 traders in the last hour,-12.9,time limit
+2026-12-31 16:15,2026-12-31 20:15,ヤギ,EU1MHvQvBoJ7DnLorurze1hwR2JWuyoKyAmkwymwpump,volume,only 0 traders in the last hour,-34.9,time limit
+2026-12-31 16:18,2026-12-31 20:18,POPCAT,7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,volume,"14 trades per wallet, looks like bots",-10.7,time limit
