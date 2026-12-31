@@ -12,12 +12,27 @@
   "trades": 0,
   "sol": 0.0
  },
- "skipped": {},
- "skipped_seen": {},
+ "skipped": {
+  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": {
+   "name": "SOLC",
+   "who": "rug-check",
+   "why": "dev wallet has launched 29 coins",
+   "at": 1798736594.6760225,
+   "price": 0.0018250460390909855,
+   "liq": 355806.48544461856,
+   "peak": 1.0,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null
+  }
+ },
+ "skipped_seen": {
+  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798736594.6760225
+ },
  "skipped_score": {},
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "wind_hour": 499648.0,
- "saved_at": 1798735589,
- "sol_usd": 59.26674
+ "wind_hour": 499649.0,
+ "saved_at": 1798736630,
+ "sol_usd": 59.282851
 }
