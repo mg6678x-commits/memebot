@@ -23,7 +23,8 @@
    "peak": 1.4302582346841188,
    "banked": 0.0,
    "left": 1.0,
-   "missing": null
+   "missing": null,
+   "last": 1.1974739507622747
   }
  },
  "skipped_seen": {
@@ -33,6 +34,6 @@
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
  "wind_hour": 499651.0,
- "saved_at": 1798745710,
- "sol_usd": 59.178669
+ "saved_at": 1798746650,
+ "sol_usd": 59.327044
 }
