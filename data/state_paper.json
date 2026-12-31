@@ -308,7 +308,7 @@
    "at": 1798727650.220671,
    "price": 0.003148236687718359,
    "liq": 1166267.8353875687,
-   "peak": 1.0151490075431955,
+   "peak": 1.0262672764449996,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -380,7 +380,7 @@
    "at": 1798729414.887554,
    "price": 0.0003101779622228215,
    "liq": 25639.51843637621,
-   "peak": 1.1448684388637533,
+   "peak": 1.4428748503274904,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -428,6 +428,66 @@
    "at": 1798730987.9976604,
    "price": 0.0003835502240492837,
    "liq": 31846.83363197709,
+   "peak": 1.1076233114858465,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null
+  },
+  "h7qxhEicb24d8GzDvZakikZicsdwDEVyzwvKQjypump": {
+   "name": "QSI",
+   "who": "volume",
+   "why": "0% real volume",
+   "at": 1798731231.5373151,
+   "price": 0.0006800203876721914,
+   "liq": 39794.60886906652,
+   "peak": 1.0045668272662314,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null
+  },
+  "GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump": {
+   "name": "BRIAN",
+   "who": "volume",
+   "why": "only 42 traders in the last hour",
+   "at": 1798731291.2089772,
+   "price": 9.252757418757768e-06,
+   "liq": 20610585.145020258,
+   "peak": 1.0,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null
+  },
+  "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": {
+   "name": "OBLIT",
+   "who": "volume",
+   "why": "1% real volume",
+   "at": 1798731592.6296053,
+   "price": 0.0005633497963458108,
+   "liq": 48632.03940542406,
+   "peak": 1.0241835726685964,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null
+  },
+  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": {
+   "name": "ZOGE",
+   "who": "volume",
+   "why": "4% real volume",
+   "at": 1798731713.4842396,
+   "price": 0.0018693943826599752,
+   "liq": 58960.79557148412,
+   "peak": 1.0014234438406409,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null
+  },
+  "BCdwQBAn8dYB5YjTsoB6TdHAWokxv28k2oZUodERpump": {
+   "name": "MANIFEST",
+   "who": "volume",
+   "why": "only 24 traders in the last hour",
+   "at": 1798731834.0894892,
+   "price": 0.0022002152883512636,
+   "liq": 104817.91521213119,
    "peak": 1.0,
    "banked": 0.0,
    "left": 1.0,
@@ -470,7 +530,12 @@
   "Fp4JkqEcKYKBKhb9iMu9NSDeo71HWgq2q9QtXaaKpump": 1798729536.6796405,
   "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798730626.2497656,
   "9sFGCTjEsBk78uC2bCdxtwuUM1aartbBhe8WQXwRpump": 1798730687.2767189,
-  "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798730987.9976604
+  "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798730987.9976604,
+  "h7qxhEicb24d8GzDvZakikZicsdwDEVyzwvKQjypump": 1798731231.5373151,
+  "GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump": 1798731291.2089772,
+  "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1798731592.6296053,
+  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798731713.4842396,
+  "BCdwQBAn8dYB5YjTsoB6TdHAWokxv28k2oZUodERpump": 1798731834.0894892
  },
  "skipped_score": {
   "volume": {
@@ -481,6 +546,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798731081,
- "sol_usd": 60.754999
+ "saved_at": 1798731988,
+ "sol_usd": 60.172903
 }
