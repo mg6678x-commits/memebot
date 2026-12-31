@@ -3,6 +3,7 @@
   "max_loss_usd": 10,
   "paper_balance_usd": 10,
 
+  "live_size_step": 1,
   "max_open": 3,
   "max_pct_per_coin": 20,
   "stop_loss_pct": 25,
@@ -40,5 +41,22 @@
   "max_dev_pct": 5,
   "max_rug_score": 30,
   "min_lp_locked_pct": 90,
-  "max_round_trip_loss_pct": 6
+  "max_round_trip_loss_pct": 6,
+
+  "second_wind": {
+    "min_liquidity_usd": 50000,
+    "min_volume_24h_usd": 100000,
+    "min_drop_pct": 30,
+    "max_drop_pct": 60,
+    "pool_pages": 5,
+    "max_candle_checks": 15,
+    "min_lp_locked_pct": 95,
+    "reject_insider_graph": false,
+    "min_traders_1h": 30,
+    "min_organic_score": 0,
+    "pool_drain_pct": 30,
+    "trail_pct": 30,
+    "max_hold_hours": 48,
+    "time_exit_always": true
+  }
 }

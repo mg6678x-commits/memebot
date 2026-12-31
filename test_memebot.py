@@ -106,9 +106,44 @@ def test_dip_room():
     assert not d.ready(f(60)) and not d.coins
 def test_dip_is_always_paper(tmp_path, monkeypatch):
     monkeypatch.setattr(m, "Executor", lambda c: FakeEx())
-    b = m.Bot({**CFG, "mode": "live"}, str(tmp_path), dip=True)
+    b = m.Bot({**CFG, "mode": "live"}, str(tmp_path), strategy="dip")
     assert b.c["mode"] == "paper" and b.logger.fills_path.endswith("fills_paper_dip.csv")
 def test_copycat_dropped(monkeypatch):
     a, b = {**coin("a"), "symbol": "X"}, {**coin("b"), "symbol": "x", "liquidity": 5}
     monkeypatch.setattr(m, "http", lambda *x, **k: [a, b]); monkeypatch.setattr(m.Scanner, "reject", lambda s, t: None)
     assert [t["id"] for t in m.Scanner(CFG).scan()] == ["a"]
+
+NOW = 1_800_000_000 // 3600 * 3600 + 120
+def rows(close=60, vol=300, high6=55):
+    r = [[NOW // 3600 * 3600 - 3600 * (40 - i), 50, 100 if i == 0 else high6 - 1, 40, 50, 100] for i in range(40)]
+    r[-1] = [r[-1][0], 50, close, 50, close, vol]; return r
+def wind(): return m.WindScanner({**CFG, **CFG["second_wind"]}, lambda s: None)
+def test_wind_trigger():
+    w = wind(); assert w.trigger(rows(), NOW) is None
+    assert "doubled" in w.trigger(rows(vol=150), NOW)
+    assert "6-hour" in w.trigger(rows(close=52), NOW)
+    assert "under its high" in w.trigger(rows(close=80), NOW)
+    assert "last hour" in w.trigger(rows()[:-1], NOW)
+def test_wind_keeps_your_rules(tmp_path, monkeypatch):
+    monkeypatch.setattr(m, "Executor", lambda c: FakeEx())
+    b = m.Bot({**CFG, "mode": "live"}, str(tmp_path), strategy="wind")
+    assert b.c["mode"] == "paper" and (b.c["stop_loss_pct"], b.c["max_pct_per_coin"], b.c["max_open"]) == (25, 20, 3)
+def skip(bot, price=1.0): bot.skipped.add({**coin(), "usdPrice": price}, "volume", "x")
+def upd(bot, price, liq=1e6): bot.skipped.update(lambda ms: {i: {"id": i, "usdPrice": price, "liquidity": liq} for i in ms})
+def test_skipped_loser_and_winner(bot):
+    skip(bot); upd(bot, .9); assert bot.st["skipped"]; upd(bot, .7)
+    assert bot.st["skipped_score"]["volume"] == {"n": 1, "won": 0, "sum": -40.0}
+    bot.st["skipped_seen"].clear(); skip(bot); upd(bot, 1.5); upd(bot, 3); upd(bot, 2)
+    assert bot.st["skipped_score"]["volume"]["won"] == 1 and bot.st["skipped_score"]["volume"]["sum"] == pytest.approx(-40 + 65)
+def test_skipped_rug_is_total_loss(bot):
+    skip(bot); upd(bot, 1, liq=10); assert bot.st["skipped_score"]["volume"]["sum"] == -100
+def test_skipped_glitch_ignored(bot):
+    skip(bot); bot.skipped.update(lambda ms: {}); assert bot.st["skipped"]["A"]["missing"] is None
+def test_ladder():
+    st = {"ladder": {"step": 1, "trades": 0, "sol": 0.0}}
+    z = m.Sizer({**CFG, "mode": "live", "live_size_step": 3}); assert z.ladder(st) == .25
+    st["ladder"].update(trades=20, sol=-.1); assert z.ladder(st) == .25
+    st["ladder"].update(sol=.1); assert z.ladder(st) == .5 and z.ladder(st) == .5
+    st["ladder"].update(trades=20, sol=.1); assert z.ladder(st) == 1
+    z.c["live_size_step"] = 1; assert z.ladder(st) == .25
+    assert m.Sizer(CFG).ladder(st) == 1

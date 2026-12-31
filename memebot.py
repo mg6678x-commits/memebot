@@ -3,7 +3,7 @@
 Only the Executor ever holds the wallet. The other seven agents have no way to
 place an order.
 """
-import argparse, base64, csv, json, os, signal, subprocess, time
+import argparse, base64, csv, json, os, random, signal, statistics, subprocess, time
 from datetime import datetime, timezone
 
 import requests
@@ -118,6 +118,110 @@ class Scanner:
         return None
 
 
+class WindScanner(Scanner):
+    """Second Wind: coins 1-30 days old that fell 30-60%, kept their pool, and are waking up."""
+
+    LISTS = tuple(f"{a}/{b}" for a in ("toptrending", "toptraded", "toporganicscore")
+                  for b in ("1h", "6h", "24h"))
+    GECKO = "https://api.geckoterminal.com/api/v2/networks/solana"
+
+    def __init__(self, cfg, nap):
+        super().__init__(cfg)
+        self.nap, self.last_call = nap, 0.0  # nap keeps the stops watched while we wait
+
+    def gecko(self, path, **params):
+        for wait in (13, 60):  # free limit: ~5 calls a minute; one slower retry if refused
+            self.nap(max(0, self.last_call + wait - time.time()))
+            self.last_call = time.time()
+            try:
+                return http("GET", self.GECKO + path, params=params)
+            except ApiDown:
+                if wait == 60:
+                    raise
+
+    def scan(self):
+        mints = set()
+        for page in range(1, self.c["pool_pages"] + 1):
+            try:
+                rows = self.gecko("/dexes/pumpswap/pools", page=page, sort="h24_volume_usd_desc")
+                mints |= {x["relationships"]["base_token"]["data"]["id"].split("_", 1)[1]
+                          for x in rows["data"]}
+            except (ApiDown, NoRoute, KeyError, TypeError, IndexError) as e:
+                log("scanner", f"pool list page {page} unavailable: {e}")
+        coins, mints = {}, sorted(mints)
+        for name in self.LISTS:
+            try:
+                for t in http("GET", f"{JUP}/tokens/v2/{name}", params={"limit": 100},
+                              headers=jup_headers()):
+                    coins[t["id"]] = t
+            except (ApiDown, NoRoute) as e:
+                log("scanner", f"{name} unavailable: {e}")
+        for i in range(0, len(mints), 50):
+            try:
+                coins.update(self.refresh(mints[i:i + 50]))
+            except (ApiDown, NoRoute) as e:
+                log("scanner", f"coin details unavailable: {e}")
+        good = [t for t in coins.values() if self.reject(t) is None]
+        good.sort(key=self.volume24, reverse=True)
+        log("scanner", f"{len(coins)} coins seen, {len(good)} the right age and size")
+        return good[:self.c["max_candle_checks"]]
+
+    @staticmethod
+    def volume24(t):
+        d = t.get("stats24h") or {}
+        return num(d.get("buyVolume")) + num(d.get("sellVolume"))
+
+    def reject(self, t):
+        c = self.c
+        if not (t.get("launchpad") or "meme" in (t.get("tags") or [])):
+            return "not a memecoin"
+        try:
+            born = datetime.fromisoformat(t["firstPool"]["createdAt"].replace("Z", "+00:00"))
+        except (KeyError, TypeError, ValueError, AttributeError):
+            return "age unknown"
+        days = (datetime.now(timezone.utc) - born).total_seconds() / 86400
+        if not 1 <= days <= 30:
+            return "wrong age"
+        if num(t.get("liquidity")) < c["min_liquidity_usd"]:
+            return "pool too small"
+        if self.volume24(t) < c["min_volume_24h_usd"]:
+            return "too quiet"
+        return None
+
+    def candles(self, mint):
+        """Closed 1h candles, oldest first: [start, open, high, low, close, volume]."""
+        pools = http("GET", f"https://api.dexscreener.com/tokens/v1/solana/{mint}")
+        if not pools:
+            raise NoRoute("no pool found")
+        pool = max(pools, key=lambda p: num((p.get("liquidity") or {}).get("usd")))
+        rows = self.gecko(f"/pools/{pool['pairAddress']}/ohlcv/hour", limit=170,
+                          currency="usd", token=mint)["data"]["attributes"]["ohlcv_list"]
+        this_hour = time.time() // 3600 * 3600
+        return sorted([float(v) for v in x] for x in rows if x[0] < this_hour)
+
+    def btc_ok(self):
+        k = http("GET", "https://data-api.binance.vision/api/v3/klines",
+                 params={"symbol": "BTCUSDT", "interval": "1h", "limit": 2})[0]
+        return float(k[4]) / float(k[1]) - 1 >= -0.03
+
+    def trigger(self, rows, now=None):
+        """None = the setup is there. Otherwise what is missing."""
+        c, now = self.c, now or time.time()
+        if len(rows) < 25:
+            return "not enough history"
+        last, before = rows[-1], rows[:-1]
+        if last[0] != now // 3600 * 3600 - 3600:
+            return "no trades last hour"
+        drop = 100 * (1 - last[4] / max(x[2] for x in rows[-168:]))
+        if not c["min_drop_pct"] <= drop <= c["max_drop_pct"]:
+            return f"{drop:.0f}% under its high"
+        if last[4] <= max(x[2] for x in before[-6:]):
+            return "hasn't broken its 6-hour high"
+        if last[5] < 2 * statistics.median(x[5] for x in before[-24:]):
+            return "volume hasn't doubled"
+        return None
+
+
 # 2 ─────────────────────────────────────────────────────────────────────────
 class Volume:
     """Spots fake buyers."""
@@ -187,7 +291,7 @@ class RugCheck:
             return f"risk score {r['score_normalised']}"
         if int(r["totalHolders"]) < c["min_holders"]:
             return f"only {r['totalHolders']} holders"
-        if num(r.get("graphInsidersDetected")) > 0:
+        if c.get("reject_insider_graph", True) and num(r.get("graphInsidersDetected")) > 0:
             return "insider wallets detected"
 
         pools = {a for a, k in (r["knownAccounts"] or {}).items()
@@ -226,12 +330,28 @@ class Sizer:
         return st["max_loss_sol"] + st["realized_sol"] - sum(
             p["cost"] for p in st["positions"].values())
 
+    def ladder(self, st):
+        """Real money starts at 25% size, then 50%, then full. A step up needs you to raise
+        live_size_step AND 20 closed trades in profit on the current step."""
+        if self.c["mode"] != "live":
+            return 1.0
+        lad = st["ladder"]
+        want = min(3, max(1, int(self.c["live_size_step"])))
+        if want < lad["step"] or (want > lad["step"] and lad["trades"] >= 20 and lad["sol"] > 0):
+            lad.update(step=want if want < lad["step"] else lad["step"] + 1, trades=0, sol=0.0)
+            log("sizer", f"now on size step {lad['step']} of 3")
+        return {1: 0.25, 2: 0.5, 3: 1.0}[lad["step"]]
+
     def size(self, st, cash, liquidity_usd, sol_usd):
         if len(st["positions"]) >= self.c["max_open"]:
             return 0.0
         equity = cash + sum(p["value"] for p in st["positions"].values())
-        bet = min(equity * self.c["max_pct_per_coin"] / 100, cash, self.budget(st),
-                  0.01 * liquidity_usd / sol_usd)
+        cap = equity * self.c["max_pct_per_coin"] / 100
+        share = self.ladder(st)
+        want = cap * share
+        if share < 1:  # small steps use the smallest sensible bet, never above the 20% cap
+            want = min(cap, max(want, self.c["min_bet_sol"]))
+        bet = min(want, cash, self.budget(st), 0.01 * liquidity_usd / sol_usd)
         return bet if bet >= self.c["min_bet_sol"] else 0.0
 
 
@@ -346,7 +466,8 @@ class StopGuard:
         if p.get("liq") and p.get("liq_now") is not None and \
                 p["liq_now"] < p["liq"] * (1 - self.c["pool_drain_pct"] / 100):
             return f"pool draining ({ch:+.0f}%)"
-        if now - p["opened"] > self.c["max_hold_hours"] * 3600 and not p["half_sold"]:
+        if now - p["opened"] > self.c["max_hold_hours"] * 3600 and (
+                not p["half_sold"] or self.c.get("time_exit_always")):
             return f"going nowhere ({ch:+.0f}%)"
         return None
 
@@ -413,9 +534,10 @@ class Logger:
             if run("diff", "--cached", "--quiet") == 0:
                 return
             run("commit", "-m", "bot: update books")
-            for _ in range(3):
+            for _ in range(6):  # three wallets save to the same repo
                 if run("push") == 0:
                     return
+                time.sleep(random.uniform(0, 3))
                 run("pull", "--rebase")
             log("logger", "WARNING: couldn't save the books to GitHub")
         except subprocess.TimeoutExpired:
@@ -423,11 +545,93 @@ class Logger:
 
 
 # ────────────────────────────────────────────────────────────────────────────
+class Skipped:
+    """Follows coins we said no to, with the same exits, to see if each no was right.
+    Uses listed prices plus a flat guess at costs, so it's rougher than the paper wallets."""
+
+    COLS = ["skipped_at", "closed_at", "coin", "mint", "who_said_no", "why", "result_pct", "exit"]
+    COST_PCT, MAX_OPEN = 10.0, 150  # ~10% round trip on a $2 bet
+
+    def __init__(self, cfg, st, path):
+        self.c, self.st, self.path = cfg, st, path
+        st.setdefault("skipped", {})
+        st.setdefault("skipped_seen", {})
+        st.setdefault("skipped_score", {})
+
+    def add(self, t, who, why):
+        now, mint = time.time(), t["id"]
+        seen = self.st["skipped_seen"]
+        for k in [k for k, v in seen.items() if now - v > 86400]:
+            del seen[k]
+        price = num(t.get("usdPrice"))
+        if mint in seen or price <= 0 or len(self.st["skipped"]) >= self.MAX_OPEN:
+            return
+        seen[mint] = now
+        self.st["skipped"][mint] = {"name": t.get("symbol") or mint[:6], "who": who, "why": why,
+                                    "at": now, "price": price, "liq": num(t.get("liquidity")),
+                                    "peak": 1.0, "banked": 0.0, "left": 1.0, "missing": None}
+
+    def update(self, refresh):
+        mints = list(self.st["skipped"])
+        for i in range(0, len(mints), 50):
+            batch = mints[i:i + 50]
+            try:
+                fresh = refresh(batch)
+            except (ApiDown, NoRoute):
+                continue
+            if not fresh:
+                continue  # looks like a glitch on their side, not dead coins
+            for m in batch:
+                self.step(m, fresh.get(m))
+
+    def step(self, mint, t):
+        x, c, now = self.st["skipped"][mint], self.c, time.time()
+        price = num(t.get("usdPrice")) if t else 0
+        if price <= 0:
+            x["missing"] = x["missing"] or now
+            if now - x["missing"] > 1800:
+                self.close(mint, 0.0, "vanished")
+            return
+        x["missing"] = None
+        r = price / x["price"]
+        if x["liq"] and num(t.get("liquidity")) < 1000:
+            return self.close(mint, 0.0, "pool gone")
+        x["peak"] = max(x["peak"], r)
+        if r <= 1 - c["stop_loss_pct"] / 100:
+            return self.close(mint, r, "stop loss")
+        if x["left"] == 1 and r >= 1 + c["take_half_at_pct"] / 100:
+            x["banked"], x["left"] = r / 2, 0.5
+        elif x["left"] < 1 and r <= x["peak"] * (1 - c["trail_pct"] / 100):
+            return self.close(mint, r, "take profit")
+        if now - x["at"] > c["max_hold_hours"] * 3600 and (
+                x["left"] == 1 or c.get("time_exit_always")):
+            self.close(mint, r, "time limit")
+
+    def close(self, mint, r, how):
+        x = self.st["skipped"].pop(mint)
+        pct = max(-100.0, round(100 * (x["banked"] + x["left"] * r - 1) - self.COST_PCT, 1))
+        s = self.st["skipped_score"].setdefault(x["who"], {"n": 0, "won": 0, "sum": 0.0})
+        s["n"] += 1
+        s["won"] += pct > 0
+        s["sum"] += pct
+        new, ts = not os.path.exists(self.path), lambda v: f"{datetime.fromtimestamp(v, timezone.utc):%Y-%m-%d %H:%M}"
+        with open(self.path, "a", newline="") as f:
+            w = csv.writer(f)
+            if new:
+                w.writerow(self.COLS)
+            w.writerow([ts(x["at"]), ts(time.time()), x["name"], mint, x["who"], x["why"], pct, how])
+
+    def summary(self):
+        done = ", ".join(f"{w}: {s['n']} skipped, {s['won']} would have won, avg {s['sum'] / s['n']:+.0f}%"
+                         for w, s in self.st["skipped_score"].items())
+        return f"following {len(self.st['skipped'])} skipped coins. {done or 'none finished yet'}"
+
+
 class DipRoom:
     """Entry test: approved coins wait here for a pullback instead of being bought at once."""
 
     def __init__(self, cfg):
-        self.c, self.coins = cfg, {}
+        self.c, self.coins, self.on_skip = cfg, {}, lambda *a: None
 
     def add(self, t):
         self.coins.setdefault(t["id"], {"since": time.time(), "prices": []})
@@ -438,6 +642,8 @@ class DipRoom:
             w, t = self.coins[mint], fresh.get(mint)
             if now - w["since"] > self.c["dip_wait_minutes"] * 60:
                 del self.coins[mint]
+                if t:
+                    self.on_skip(t, "dip", "never dipped")
                 continue
             price = num(t.get("usdPrice")) if t else 0
             if price <= 0:
@@ -447,6 +653,7 @@ class DipRoom:
             m5 = t.get("stats5m") or {}
             if drop > self.c["dip_max_pct"]:
                 log("dip", f"{t.get('symbol')}: fell {drop:.0f}%, too deep, dropped")
+                self.on_skip(t, "dip", f"fell {drop:.0f}%")
                 del self.coins[mint]
             elif drop >= self.c["dip_min_pct"] and \
                     num(m5.get("numSells")) <= 1.5 * num(m5.get("numBuys")):
@@ -457,19 +664,23 @@ class DipRoom:
 class Bot:
     WATCH_EVERY, SCAN_EVERY, SYNC_EVERY = 10, 60, 900
 
-    def __init__(self, cfg, folder="data", dip=False):
-        if dip:  # the dip test can never touch real money
+    def __init__(self, cfg, folder="data", strategy="main"):
+        if strategy != "main":  # the test wallets can never touch real money
             cfg = {**cfg, "mode": "paper"}
+        if strategy == "wind":
+            cfg = {**cfg, **cfg["second_wind"]}
+        dip, self.wind = strategy == "dip", strategy == "wind"
         if cfg["mode"] not in ("paper", "live"):
             raise SystemExit('mode must be "paper" or "live"')
         if num(cfg["max_loss_usd"]) <= 0:
             raise SystemExit("STOPPED: set max_loss_usd in config.json first. "
                              "It's the most you're OK losing. No trades until then.")
         self.c = cfg
-        self.scanner, self.volume, self.rug = Scanner(cfg), Volume(cfg), RugCheck(cfg)
+        self.scanner = WindScanner(cfg, self.nap) if self.wind else Scanner(cfg)
+        self.volume, self.rug = Volume(cfg), RugCheck(cfg)
         self.sizer, self.executor = Sizer(cfg), Executor(cfg)
         self.stop, self.profit = StopGuard(cfg), TakeProfit(cfg)
-        self.logger = Logger(cfg["mode"] + ("_dip" if dip else ""), folder)
+        self.logger = Logger(cfg["mode"] + ("" if strategy == "main" else "_" + strategy), folder)
         self.dip = DipRoom(cfg) if dip else None
         self.sol_usd = self.executor.sol_usd()
         self.st = self.logger.load() or {
@@ -477,12 +688,23 @@ class Bot:
             "positions": {}, "cooldown": {}, "pending": None, "halted": False}
         self.st.setdefault("bad_streak", 0)
         self.st.setdefault("pause_until", 0)
+        self.st.setdefault("ladder", {"step": 1, "trades": 0, "sol": 0.0})
+        self.skipped = Skipped(cfg, self.st, self.logger.fills_path.replace("fills_", "skipped_"))
+        if self.dip:
+            self.dip.on_skip = self.skipped.add
         # The dollar limit becomes SOL once, and only changes if you change it.
         if self.st.get("max_loss_usd") != cfg["max_loss_usd"]:
             self.st["max_loss_usd"] = cfg["max_loss_usd"]
             self.st["max_loss_sol"] = cfg["max_loss_usd"] / self.sol_usd
         self.last_watch, self.quit = 0.0, False
         self.logger.save(self.st)
+
+    def nap(self, seconds):
+        """Wait without taking our eyes off open coins."""
+        end = time.time() + seconds
+        while time.time() < end and not self.quit:
+            self.watch()
+            time.sleep(min(1, max(0, end - time.time())))
 
     # buying
     def buy(self, t):
@@ -494,6 +716,7 @@ class Bot:
         loss = self.executor.round_trip_loss(mint, sol)
         if loss > self.c["max_round_trip_loss_pct"]:
             log("executor", f"{name}: buying and selling back would cost {loss:.1f}%, skipped")
+            self.skipped.add(t, "executor", f"round trip cost {loss:.1f}%")
             return False
         if self.executor.live:  # write the plan down before any money moves
             before = self.executor.token_balance(mint)
@@ -579,10 +802,12 @@ class Bot:
         cost = p["cost"] * sold / p["raw"]
         profit = sol - cost - fee
         self.st["realized_sol"] += profit
+        self.st["ladder"]["sol"] += profit
         if not self.executor.live:
             self.st["cash_sol"] += sol - fee
         if fraction >= 1 or sold >= p["raw"]:
             bad = reason.startswith(("stop loss", "pool draining", "rugged"))
+            self.st["ladder"]["trades"] += 1
             self.st["bad_streak"] = self.st["bad_streak"] + 1 if bad else 0
             if self.st["bad_streak"] >= self.c["max_stops_in_a_row"]:
                 self.st["bad_streak"] = 0
@@ -633,6 +858,51 @@ class Bot:
                     self.book_sale(mint, p["raw"], 0.0, 0.0, "", "rugged: unsellable for 30 min", 1.0)
         self.logger.save(self.st)
 
+    def wind_hunt(self):
+        """Once an hour, right after the candle closes."""
+        hour = time.time() // 3600
+        if self.st.get("wind_hour") == hour or time.time() % 3600 < 60:
+            return
+        self.st["wind_hour"] = hour
+        if not self.scanner.btc_ok():
+            log("scanner", "BTC fell over 3% in the last hour, sitting this one out")
+            return
+        for t in self.scanner.scan():
+            if self.quit:
+                return
+            mint, name = t["id"], t.get("symbol") or t["id"][:6]
+            if mint in self.st["positions"] or self.st["cooldown"].get(mint, 0) > time.time():
+                continue
+            try:
+                rows = self.scanner.candles(mint)
+                why = self.scanner.trigger(rows)
+            except (ApiDown, NoRoute, KeyError, TypeError, ValueError) as e:
+                log("scanner", f"{name}: no price history ({e})")
+                continue
+            if why:
+                log("scanner", f"{name}: waiting, {why}")
+                continue
+            t = self.scanner.refresh([mint]).get(mint) or t
+            if num(t.get("usdPrice")) > rows[-1][4] * 1.05:
+                log("scanner", f"{name}: already ran past the signal")
+                self.skipped.add(t, "scanner", "ran past the signal")
+                continue
+            if self.approve(t):
+                self.buy(t)
+            if len(self.st["positions"]) >= self.c["max_open"]:
+                return
+
+    def approve(self, t):
+        name = t.get("symbol") or t["id"][:6]
+        for who, agent in (("volume", self.volume), ("rug-check", self.rug)):
+            why = agent.reject(t)
+            if why:
+                log(who, f"{name}: no, {why}")
+                if not self.dip:  # the main wallet already follows these for the dip test
+                    self.skipped.add(t, who, why)
+                return False
+        return True
+
     # looking for coins
     def hunt(self):
         self.sol_usd = self.executor.sol_usd()
@@ -649,11 +919,14 @@ class Bot:
             return
         if time.time() < self.st["pause_until"]:
             return
+        if self.wind:
+            return self.wind_hunt()
         if self.dip:
             for t in self.dip.ready(self.scanner.refresh(list(self.dip.coins))):
                 why = self.rug.reject(t)  # things can change while waiting
                 if why:
                     log("rug-check", f"{t.get('symbol')}: no longer safe, {why}")
+                    self.skipped.add(t, "rug-check", why)
                     del self.dip.coins[t["id"]]
                 elif self.buy(t):
                     del self.dip.coins[t["id"]]
@@ -664,14 +937,7 @@ class Bot:
             mint = t["id"]
             if mint in self.st["positions"] or self.st["cooldown"].get(mint, 0) > time.time():
                 continue
-            name = t.get("symbol") or mint[:6]
-            why = self.volume.reject(t)
-            if why:
-                log("volume", f"{name}: no, {why}")
-                continue
-            why = self.rug.reject(t)
-            if why:
-                log("rug-check", f"{name}: no, {why}")
+            if not self.approve(t):
                 continue
             if self.dip:
                 self.dip.add(t)
@@ -721,9 +987,11 @@ class Bot:
                 if time.time() >= next_scan:
                     next_scan = time.time() + self.SCAN_EVERY
                     self.hunt()
+                    self.skipped.update(self.scanner.refresh)
                     log("logger", self.summary())
                 if time.time() >= next_sync:
                     next_sync = time.time() + self.SYNC_EVERY
+                    log("logger", self.skipped.summary())
                     self.logger.sync()
             except (ApiDown, NoRoute) as e:
                 log("bot", f"service problem ({e}), retrying")
@@ -737,10 +1005,11 @@ if __name__ == "__main__":
     a = argparse.ArgumentParser()
     a.add_argument("--minutes", type=float, default=330)
     a.add_argument("--action", choices=["run", "sell_all", "resume"], default="run")
-    a.add_argument("--dip", action="store_true", help="paper test of the buy-the-dip entry")
+    a.add_argument("--strategy", choices=["main", "dip", "wind"], default="main",
+                   help="dip and wind are paper-only tests")
     a = a.parse_args()
     with open("config.json") as f:
-        bot = Bot(json.load(f), dip=a.dip)
+        bot = Bot(json.load(f), strategy=a.strategy)
     if a.action == "sell_all":
         bot.sell_all()
     else:

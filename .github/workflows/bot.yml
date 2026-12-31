@@ -31,7 +31,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        entry: ["", "--dip"]   # main bot, and the paper-only dip test
+        strategy: [main, dip, wind]   # dip and wind are paper-only tests
     steps:
       - uses: actions/checkout@v4
         with:
@@ -43,10 +43,10 @@ jobs:
       - run: |
           git config user.name memebot
           git config user.email memebot@users.noreply.github.com
-          exec python memebot.py --action "$ACTION" ${{ matrix.entry }}
+          exec python memebot.py --action "$ACTION" --strategy ${{ matrix.strategy }}
         env:
           ACTION: ${{ inputs.action || 'run' }}
           GIT_SYNC: "1"
-          SOLANA_PRIVATE_KEY: ${{ matrix.entry == '' && secrets.SOLANA_PRIVATE_KEY || '' }}
+          SOLANA_PRIVATE_KEY: ${{ matrix.strategy == 'main' && secrets.SOLANA_PRIVATE_KEY || '' }}
           JUPITER_API_KEY: ${{ secrets.JUPITER_API_KEY }}
           SOLANA_RPC_URL: ${{ secrets.SOLANA_RPC_URL }}
