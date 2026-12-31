@@ -5,3 +5,6 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2026-12-31 14:22,2026-12-31 16:12,AINN,kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump,volume,6% real volume,-35.8,stop loss
 2026-12-31 14:35,2026-12-31 16:32,BEAT,3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump,volume,only 38 traders in the last hour,-35.1,stop loss
 2026-12-31 16:25,2026-12-31 16:56,$LEANBOY,5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump,volume,3% real volume,-51.8,stop loss
+2026-12-31 14:24,2026-12-31 17:04,LAMPORT,D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun,volume,only 35 traders in the last hour,-35.0,stop loss
+2026-12-31 15:23,2026-12-31 17:10,2027,8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump,rug-check,insider wallets detected,-38.9,stop loss
+2026-12-31 14:31,2026-12-31 17:13,ZCAT,HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR,volume,only 90 traders in the last hour,-36.2,stop loss
