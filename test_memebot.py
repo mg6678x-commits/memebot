@@ -153,3 +153,18 @@ def test_rescore_drops_broken_rows(bot):
     skip(bot); upd(bot, .7)
     with open(bot.skipped.path, "a") as f: f.write("x,y,YOKAI,m,volume,w,144288.7,take profit\n")
     bot.skipped.rescore(); assert bot.st["skipped_score"] == {"volume": {"n": 1, "won": 0, "sum": -40.0}}
+def test_wind_scan_survives_refusals(monkeypatch):
+    """Jupiter refuses the first try of everything: the full pool list must still be looked up."""
+    waits, seen, asked = [], set(), []
+    w = m.WindScanner({**CFG, **CFG["second_wind"]}, waits.append)
+    monkeypatch.setattr(w, "gecko", lambda path, page, **k: {"data": [
+        {"relationships": {"base_token": {"data": {"id": f"solana_m{page}_{i}"}}}} for i in range(20)]})
+    def flaky(method, url, params=None, **k):
+        key = url + str(params)
+        if key not in seen:
+            seen.add(key); raise m.ApiDown("HTTP 429")
+        if "search" in url:
+            asked.extend(params["query"].split(","))
+        return []
+    monkeypatch.setattr(m, "http", flaky)
+    assert w.scan() == [] and len(asked) == 100 and waits.count(20) == 11

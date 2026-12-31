@@ -129,6 +129,16 @@ class WindScanner(Scanner):
         super().__init__(cfg)
         self.nap, self.last_call = nap, 0.0  # nap keeps the stops watched while we wait
 
+    def patient(self, call):
+        """Jupiter refuses quick bursts, so leave a gap and try again after a longer one."""
+        for wait in (3, 20, 60):
+            self.nap(wait)
+            try:
+                return call()
+            except ApiDown:
+                if wait == 60:
+                    raise
+
     def gecko(self, path, **params):
         for wait in (13, 60):  # free limit: ~5 calls a minute; one slower retry if refused
             self.nap(max(0, self.last_call + wait - time.time()))
@@ -151,14 +161,14 @@ class WindScanner(Scanner):
         coins, mints = {}, sorted(mints)
         for name in self.LISTS:
             try:
-                for t in http("GET", f"{JUP}/tokens/v2/{name}", params={"limit": 100},
-                              headers=jup_headers()):
+                for t in self.patient(lambda: http("GET", f"{JUP}/tokens/v2/{name}",
+                                                   params={"limit": 100}, headers=jup_headers())):
                     coins[t["id"]] = t
             except (ApiDown, NoRoute) as e:
                 log("scanner", f"{name} unavailable: {e}")
         for i in range(0, len(mints), 50):
             try:
-                coins.update(self.refresh(mints[i:i + 50]))
+                coins.update(self.patient(lambda: self.refresh(mints[i:i + 50])))
             except (ApiDown, NoRoute) as e:
                 log("scanner", f"coin details unavailable: {e}")
         good = [t for t in coins.values() if self.reject(t) is None]
