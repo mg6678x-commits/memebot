@@ -12,3 +12,21 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2026-12-31 17:35,2026-12-31 17:53,faucet,6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump,volume,4% real volume,-37.4,stop loss
 2026-12-31 17:06,2026-12-31 17:56,RUSHPAD,F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE,rug-check,insider wallets detected,-35.3,stop loss
 2026-12-31 14:22,2026-12-31 17:58,SKYNET,2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC,volume,5% real volume,-36.9,stop loss
+2026-12-31 17:15,2026-12-31 18:17,YOKAI,9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump,volume,only 43 traders in the last hour,144288.7,take profit
+2026-12-31 15:29,2026-12-31 18:20,SIR,9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump,volume,3% real volume,41.1,take profit
+2026-12-31 14:22,2026-12-31 18:22,INSTAR,9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump,volume,only 47 traders in the last hour,-31.8,time limit
+2026-12-31 14:22,2026-12-31 18:22,LAURA,CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH,volume,only 34 traders in the last hour,-15.9,time limit
+2026-12-31 14:22,2026-12-31 18:22,OPCAT,BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH,volume,only 10 traders in the last hour,-28.9,time limit
+2026-12-31 14:22,2026-12-31 18:22,SOLC,9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC,rug-check,insider wallets detected,6.8,time limit
+2026-12-31 14:22,2026-12-31 18:22,P27,5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump,volume,"19 trades per wallet, looks like bots",-9.5,time limit
+2026-12-31 14:22,2026-12-31 18:22,MASK,HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7,volume,only 24 traders in the last hour,-19.4,time limit
+2026-12-31 14:22,2026-12-31 18:22,JTVO,9VY2rDbtsBmTsBxoRF8hWSEUKGqnoQoe9V6W3JnjNgfm,volume,only 30 traders in the last hour,-24.4,time limit
+2026-12-31 14:23,2026-12-31 18:23,Jotchua,BcHEaaTCvycPwwsJ9yQTXdHP9X2gCLkznDbZ8VySpump,volume,only 47 traders in the last hour,-17.3,time limit
+2026-12-31 14:24,2026-12-31 18:24,Punch,NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump,volume,only 96 traders in the last hour,-19.2,time limit
+2026-12-31 14:24,2026-12-31 18:24,RWA,G8aVC4nk5oPWzTHp4PDm3kAuixCebv9WRQMD93h9pump,volume,only 5 traders in the last hour,-9.2,time limit
+2026-12-31 14:25,2026-12-31 18:25,IMAGINE,EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump,rug-check,insider wallets detected,-26.9,time limit
+2026-12-31 14:25,2026-12-31 18:25,JIMMY,38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump,volume,only 55 traders in the last hour,-2.3,time limit
+2026-12-31 14:26,2026-12-31 18:26,A47,CN162nCPpq3DxPCyKLbAvEJeB1aCxsnVTEG4ZU8vpump,volume,only 19 traders in the last hour,-16.7,time limit
+2026-12-31 14:27,2026-12-31 18:27,three,FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump,volume,8% real volume,-25.4,time limit
+2026-12-31 14:29,2026-12-31 18:29,LEAN,B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111,volume,only 33 traders in the last hour,9.4,time limit
+2026-12-31 14:30,2026-12-31 18:30,Cheese,5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump,rug-check,insider wallets detected,-32.8,time limit
