@@ -92,7 +92,7 @@
    "at": 1798726922.748526,
    "price": 0.0008718205036780155,
    "liq": 45335.73484199974,
-   "peak": 1.064627457709525,
+   "peak": 1.1082983183530486,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -104,7 +104,7 @@
    "at": 1798726922.748542,
    "price": 0.0001313609510496312,
    "liq": 60114.257943227094,
-   "peak": 1.015048809953558,
+   "peak": 1.0189636060630656,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -140,7 +140,7 @@
    "at": 1798726983.260589,
    "price": 0.0013031314955273725,
    "liq": 107945.04492227947,
-   "peak": 1.014240581163173,
+   "peak": 1.019040709435224,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -152,7 +152,7 @@
    "at": 1798727043.6956167,
    "price": 0.0006762058614085835,
    "liq": 45130.75930643357,
-   "peak": 1.0059202059159458,
+   "peak": 1.0063871904533985,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -224,7 +224,7 @@
    "at": 1798727163.894187,
    "price": 0.000590777212974689,
    "liq": 49815.97934922176,
-   "peak": 1.0670942359678117,
+   "peak": 1.2424254764284355,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -356,7 +356,19 @@
    "at": 1798728133.9607198,
    "price": 0.00043369688621979093,
    "liq": 68702.3873790282,
-   "peak": 1.0,
+   "peak": 1.0275448236848501,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null
+  },
+  "8t5C4AWDg4CroMChxdo7rG2e8nJM31QG2GG7Czx9X7x2": {
+   "name": "SNDK",
+   "who": "volume",
+   "why": "only 2 traders in the last hour",
+   "at": 1798728446.4736154,
+   "price": 0.00038956039915552477,
+   "liq": 26196.5000065149,
+   "peak": 1.012783503728552,
    "banked": 0.0,
    "left": 1.0,
    "missing": null
@@ -392,7 +404,8 @@
   "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1798727709.4855042,
   "6xsghHvAe5a6NAcCriVsyeWbDYoHn9xNsx4sGfVwpump": 1798727770.7386656,
   "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1798727829.8508606,
-  "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798728133.9607198
+  "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798728133.9607198,
+  "8t5C4AWDg4CroMChxdo7rG2e8nJM31QG2GG7Czx9X7x2": 1798728446.4736154
  },
  "skipped_score": {
   "volume": {
@@ -402,5 +415,7 @@
   }
  },
  "max_loss_usd": 10,
- "max_loss_sol": 0.15994887777947964
+ "max_loss_sol": 0.15994887777947964,
+ "saved_at": 1798729282,
+ "sol_usd": 61.480404
 }
