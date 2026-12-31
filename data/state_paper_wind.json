@@ -1,0 +1,21 @@
+{
+ "cash_sol": 0.15994887777947964,
+ "realized_sol": 0.0,
+ "positions": {},
+ "cooldown": {},
+ "pending": null,
+ "halted": false,
+ "bad_streak": 0,
+ "pause_until": 0,
+ "ladder": {
+  "step": 1,
+  "trades": 0,
+  "sol": 0.0
+ },
+ "skipped": {},
+ "skipped_seen": {},
+ "skipped_score": {},
+ "max_loss_usd": 10,
+ "max_loss_sol": 0.15994887777947964,
+ "wind_hour": 499646.0
+}
