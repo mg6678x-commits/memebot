@@ -3,3 +3,4 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2026-12-31 14:22,2026-12-31 15:54,FIONA,B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump,volume,only 22 traders in the last hour,20.9,take profit
 2026-12-31 15:03,2026-12-31 16:10,SAM,EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE,volume,3% real volume,39.2,take profit
 2026-12-31 14:22,2026-12-31 16:12,AINN,kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump,volume,6% real volume,-35.8,stop loss
+2026-12-31 14:35,2026-12-31 16:32,BEAT,3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump,volume,only 38 traders in the last hour,-35.1,stop loss
