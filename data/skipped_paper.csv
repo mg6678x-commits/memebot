@@ -262,3 +262,5 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 17:36,2027-01-01 21:10,HUSS,3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump,volume,only 79 traders in the last hour,-35.0,stop loss
 2027-01-01 17:55,2027-01-01 21:13,AMD,HjiBij1BcEwjcgPEb22K8y7imdgaf1kHGMHuEgcDpump,volume,only 32 traders in the last hour,38.7,take profit
 2027-01-01 21:05,2027-01-01 21:14,FEELSGOOD,HgcxVs6kJhPAaGqnPNGaa7zYgNT49hJrLufiqcNMuYZT,volume,only 12 traders in the last hour,-35.6,stop loss
+2027-01-01 17:20,2027-01-01 21:20,jellyjelly,FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump,volume,only 57 traders in the last hour,-11.8,time limit
+2027-01-01 18:15,2027-01-01 21:22,OpiumBird,HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR,volume,6% real volume,-36.7,stop loss
