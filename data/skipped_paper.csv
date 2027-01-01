@@ -137,3 +137,7 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2026-12-31 22:30,2027-01-01 02:30,LTC,DffdPtAKvnP91k9Ct6QvZ8TwVvWbJ6CxRtGNGNh9pump,volume,only 8 traders in the last hour,10.6,time limit
 2026-12-31 22:31,2027-01-01 02:31,CODEC,69LjZUUzxj3Cb3Fxeo1X4QpYEQTboApkhXTysPpbpump,volume,only 25 traders in the last hour,-11.6,time limit
 2026-12-31 22:34,2027-01-01 02:34,EMBER,5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6,volume,only 26 traders in the last hour,-12.5,time limit
+2026-12-31 22:38,2027-01-01 02:38,Digi,AUdUEc98MGfEHJiJfCgMaW8gKdcfNDio8BFzGKBwjztC,volume,only 79 traders in the last hour,-7.1,time limit
+2027-01-01 01:32,2027-01-01 02:39,SF,Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS,volume,4% real volume,-36.6,stop loss
+2026-12-31 22:43,2027-01-01 02:43,Achi,7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump,volume,only 6 traders in the last hour,-4.3,time limit
+2026-12-31 22:49,2027-01-01 02:49,EXFIL,6FhVPctYg363pQbs4iSvqyHe2cJzfsvFD96gePy6pump,volume,only 30 traders in the last hour,-16.9,time limit
