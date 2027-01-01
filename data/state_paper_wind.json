@@ -24,16 +24,30 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0588768364835095
+   "last": 1.132578852055404
+  },
+  "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": {
+   "name": "SAM",
+   "who": "scanner",
+   "why": "ran past the signal",
+   "at": 1798808620.233787,
+   "price": 0.0004433223297311163,
+   "liq": 54754.53071545498,
+   "peak": 1.0,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null,
+   "last": 0.9688192338996916
   }
  },
  "skipped_seen": {
-  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798736594.6760225
+  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798736594.6760225,
+  "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798808620.233787
  },
  "skipped_score": {},
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "wind_hour": 499668.0,
- "saved_at": 1798807912,
- "sol_usd": 60.520369
+ "wind_hour": 499669.0,
+ "saved_at": 1798808810,
+ "sol_usd": 60.826129
 }
