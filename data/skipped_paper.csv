@@ -206,3 +206,4 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 11:58,2027-01-01 15:58,CCC,GWKw27d8mYA2TnnrE5jDdksEVCmMsGnDsi6FzqWgVmHq,volume,only 15 traders in the last hour,0.5,time limit
 2027-01-01 13:29,2027-01-01 16:12,LAMPOS,B5oAjYPNThvwAt1igYfpRt2ojTGBgUvfKEX777fQpump,volume,only 11 traders in the last hour,-46.0,stop loss
 2027-01-01 15:49,2027-01-01 16:16,DIABLO,A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump,volume,4% real volume,49.3,take profit
+2027-01-01 12:33,2027-01-01 16:33,NINJACAT,9CPfv7rc6vxBd3jtovmZtf5Zy8bdvssv8c4BwzbGk147,volume,only 4 traders in the last hour,-18.6,time limit

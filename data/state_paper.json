@@ -13,19 +13,6 @@
   "sol": 0.0
  },
  "skipped": {
-  "9CPfv7rc6vxBd3jtovmZtf5Zy8bdvssv8c4BwzbGk147": {
-   "name": "NINJACAT",
-   "who": "volume",
-   "why": "only 4 traders in the last hour",
-   "at": 1798806830.6713762,
-   "price": 0.00022476584574753213,
-   "liq": 25170.091629504874,
-   "peak": 1.0050144013898294,
-   "banked": 0.0,
-   "left": 1.0,
-   "missing": null,
-   "last": 0.9386529007136857
-  },
   "6vVfbQVRSXcfyQamPqCzcqmA86vCzb2d7B7gmDDqpump": {
    "name": "UPTOBER",
    "who": "volume",
@@ -37,7 +24,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9346038424998482
+   "last": 0.9377133294502725
   },
   "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": {
    "name": "Poppy",
@@ -50,7 +37,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9206048566736118
+   "last": 1.0297632268285632
   },
   "GSp4qePZUHBtt5f4gE6AsRC9JUUqeZEJLeN2JZxLpump": {
    "name": "VEIL",
@@ -76,7 +63,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9823662790387745
+   "last": 0.9887335604250086
   },
   "6NwarBvDkXhByqVp2Qkq5i9XbtA2B3Bwe8SWGu9vpump": {
    "name": "Cupsey",
@@ -85,11 +72,11 @@
    "at": 1798810287.3964887,
    "price": 0.0027167214392460753,
    "liq": 118621.7953830585,
-   "peak": 1.0154025653566003,
+   "peak": 1.02602095078588,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0154025653566003
+   "last": 1.0180794382717433
   },
   "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": {
    "name": "Pois",
@@ -102,7 +89,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9984735622697243
+   "last": 0.9806359702563153
   },
   "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": {
    "name": "P=NIS",
@@ -154,7 +141,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9764666798973016
+   "last": 0.983576464925358
   },
   "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": {
    "name": "JIMMY",
@@ -167,7 +154,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0650654047736214
+   "last": 1.0309503465866763
   },
   "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": {
    "name": "CBUCKS",
@@ -180,7 +167,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9707004945563529
+   "last": 0.9873596966723196
   },
   "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": {
    "name": "OPCAT",
@@ -193,7 +180,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.121873377519862
+   "last": 1.148856677037734
   },
   "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111": {
    "name": "LEAN",
@@ -206,7 +193,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.8863663295731492
+   "last": 0.878185740401874
   },
   "6xsghHvAe5a6NAcCriVsyeWbDYoHn9xNsx4sGfVwpump": {
    "name": "XCOL",
@@ -219,7 +206,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0347296722308488
+   "last": 0.9757100331685828
   },
   "9VY2rDbtsBmTsBxoRF8hWSEUKGqnoQoe9V6W3JnjNgfm": {
    "name": "JTVO",
@@ -232,7 +219,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9163184681016185
+   "last": 0.9326580094474737
   },
   "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": {
    "name": "AINN",
@@ -245,7 +232,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9698381773343326
+   "last": 0.9513574299407154
   },
   "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": {
    "name": "Pilly",
@@ -258,7 +245,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0576852783239947
+   "last": 1.0160068758019587
   },
   "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": {
    "name": "LAURA",
@@ -271,7 +258,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0924066374480894
+   "last": 1.0653002743599573
   },
   "E4Ap4icMLwKot8rkkTbq5JkS5kZxt5XCE3yfxbzYBjHx": {
    "name": "BTC",
@@ -280,11 +267,11 @@
    "at": 1798815186.2870548,
    "price": 0.00025848056531878766,
    "liq": 26056.56920204734,
-   "peak": 1.002909547695638,
+   "peak": 1.0071919542205392,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.002909547695638
+   "last": 1.0071919542205392
   },
   "F7pB3ZdfBnyFw2LRHydWEn9BmhEa5XihXLjhySFRpump": {
    "name": "NOTHING",
@@ -293,11 +280,11 @@
    "at": 1798815246.8159003,
    "price": 0.00011505603764190215,
    "liq": 25533.99898201908,
-   "peak": 1.0003677351914917,
+   "peak": 1.0611319401382564,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0003677351914917
+   "last": 1.0611319401382564
   },
   "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump": {
    "name": "Snape",
@@ -310,7 +297,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.8986387044782196
+   "last": 0.8035858595116391
   },
   "C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump": {
    "name": "BTC",
@@ -323,7 +310,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0873766753264118
+   "last": 1.1092266641000934
   },
   "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": {
    "name": "SAM",
@@ -336,7 +323,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.8598408349734855
+   "last": 0.8517018206751644
   },
   "HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7": {
    "name": "MASK",
@@ -345,11 +332,11 @@
    "at": 1798816154.143613,
    "price": 0.008923839533546984,
    "liq": 309958.5641213909,
-   "peak": 1.0199643206618765,
+   "peak": 1.023362279974232,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9156925668063267
+   "last": 1.0212297278566211
   },
   "4MPGEXpxmi51CC1y57uP6rJ3SKUPvtca8m3tzLgQcBLV": {
    "name": "DEPLAY",
@@ -362,7 +349,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.8482195468491404
+   "last": 0.8049785915189304
   },
   "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR": {
    "name": "ZCAT",
@@ -375,7 +362,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9509158649887309
+   "last": 0.9605842552374643
   },
   "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": {
    "name": "LAMPORT",
@@ -388,7 +375,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9421753412913725
+   "last": 0.9053348667084701
   },
   "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": {
    "name": "SIR",
@@ -401,7 +388,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.963126868303767
+   "last": 0.8344617070820793
   },
   "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": {
    "name": "OBLIT",
@@ -410,11 +397,11 @@
    "at": 1798818031.9036288,
    "price": 0.00043378166860113176,
    "liq": 40802.98599805296,
-   "peak": 1.0407749423333645,
+   "peak": 1.045247249882408,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0407749423333645
+   "last": 0.9529133515858369
   },
   "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC": {
    "name": "PLAY",
@@ -423,11 +410,11 @@
    "at": 1798818395.451849,
    "price": 0.0003772214267279363,
    "liq": 25917.17822401084,
-   "peak": 1.0,
+   "peak": 1.091393717323682,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.8991990338945215
+   "last": 1.0345814400712101
   },
   "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": {
    "name": "2027",
@@ -440,7 +427,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9380931471729378
+   "last": 0.8183374498663125
   },
   "9mNjA6BizTwpvd4DS3o7BjwZ6aPM9DC2jLHS7JFGbonk": {
    "name": "Scam",
@@ -453,7 +440,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.084660347414484
+   "last": 1.092186052717448
   },
   "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": {
    "name": "BEAT",
@@ -466,7 +453,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.154294847252803
+   "last": 1.136182321361319
   },
   "EiQFPuw5zgXQpLk5XSqvMtKTWjf5xiLRZdHftseDpump": {
    "name": "FORK",
@@ -479,7 +466,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9752954720985386
+   "last": 0.9799610554917676
   },
   "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": {
    "name": "IMAGINE",
@@ -492,7 +479,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0016701719114478
+   "last": 0.9826600437699452
   },
   "Ckit5s1Cpc3RdMh1HrhfW2nAy4PnkkgjXgXMeykbpump": {
    "name": "XONA",
@@ -501,11 +488,11 @@
    "at": 1798819844.6689394,
    "price": 0.0005104918894639127,
    "liq": 27439.59985210194,
-   "peak": 1.0,
+   "peak": 1.0138418283915647,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0
+   "last": 1.0138418283915647
   },
   "9i3NFMa9pqR3suCUhyX3nQE1dy6i5wXafDtppUxYpump": {
    "name": "CATCOIN",
@@ -518,7 +505,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.7646549230201125
+   "last": 0.7740620041340157
   },
   "dTzEP9JU2NRDPuWtM32gaVKip2fTHBqjheU1APBpump": {
    "name": "BITTY",
@@ -527,11 +514,11 @@
    "at": 1798820147.6874344,
    "price": 0.0008288843998829737,
    "liq": 62903.24209848252,
-   "peak": 1.0,
+   "peak": 1.0134685960503524,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0
+   "last": 1.0134685960503524
   },
   "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": {
    "name": "POPCAT",
@@ -540,22 +527,53 @@
    "at": 1798820328.7114718,
    "price": 0.0344670273168877,
    "liq": 2969083.512246649,
-   "peak": 1.007516620750419,
+   "peak": 1.011639801830078,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0049998744454396
+   "last": 1.006235738049836
+  },
+  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": {
+   "name": "ZOGE",
+   "who": "volume",
+   "why": "3% real volume",
+   "at": 1798820933.6408234,
+   "price": 0.002038358687977745,
+   "liq": 61600.0819346615,
+   "peak": 1.0,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null,
+   "last": 0.9290681904535436
+  },
+  "h7qxhEicb24d8GzDvZakikZicsdwDEVyzwvKQjypump": {
+   "name": "QSI",
+   "who": "rug-check",
+   "why": "top 10 wallets hold 39%",
+   "at": 1798820934.1285264,
+   "price": 0.0007938625841061441,
+   "liq": 42905.74353381288,
+   "peak": 1.0003165756853136,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null,
+   "last": 0.9839435358332674
+  },
+  "5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS": {
+   "name": "DOGEOLO",
+   "who": "volume",
+   "why": "only 37 traders in the last hour",
+   "at": 1798821417.7343419,
+   "price": 0.0004143182788757256,
+   "liq": 39799.91491972776,
+   "peak": 1.0,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null,
+   "last": 1.0
   }
  },
  "skipped_seen": {
-  "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798734257.2477438,
-  "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798734317.41196,
-  "CUg7AzWL5p8imZVqqdjEPgRhUsXAkBMW5JxkSJ9fpump": 1798734559.3540268,
-  "3wtGGWZ8wLWW6BqtC5rxmkHdqvM62atUcGTH4cw3pump": 1798734619.8509338,
-  "C1mBfBoDkwWfd6uTFZp62ARHLjeVp3bDpCDMfMZtPngE": 1798734740.82012,
-  "8PzFWyLpCVEmbZmVJcaRTU5r69XKJx1rd7YGpWvnpump": 1798734861.1072083,
-  "5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS": 1798734921.9691439,
-  "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": 1798734921.969229,
   "BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W": 1798735227.4959264,
   "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump": 1798735526.5421586,
   "FNxVZo25dGerP4Tw49f4aHg9xac5qw1FER9F7EzK9cTs": 1798735888.5118072,
@@ -743,13 +761,16 @@
   "Ckit5s1Cpc3RdMh1HrhfW2nAy4PnkkgjXgXMeykbpump": 1798819844.6689394,
   "9i3NFMa9pqR3suCUhyX3nQE1dy6i5wXafDtppUxYpump": 1798820026.4920497,
   "dTzEP9JU2NRDPuWtM32gaVKip2fTHBqjheU1APBpump": 1798820147.6874344,
-  "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": 1798820328.7114718
+  "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": 1798820328.7114718,
+  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798820933.6408234,
+  "h7qxhEicb24d8GzDvZakikZicsdwDEVyzwvKQjypump": 1798820934.1285264,
+  "5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS": 1798821417.7343419
  },
  "skipped_score": {
   "volume": {
-   "n": 196,
+   "n": 197,
    "won": 18,
-   "sum": -2296.7000000000003
+   "sum": -2315.3
   },
   "rug-check": {
    "n": 11,
@@ -759,6 +780,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798820532,
- "sol_usd": 60.846739
+ "saved_at": 1798821430,
+ "sol_usd": 60.637713
 }
