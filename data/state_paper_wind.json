@@ -24,7 +24,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.1038310993524434
+   "last": 1.1251313523775
   },
   "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": {
    "name": "SAM",
@@ -37,7 +37,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.04071514014217
+   "last": 0.9389999468400761
   }
  },
  "skipped_seen": {
@@ -48,6 +48,6 @@
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
  "wind_hour": 499670.0,
- "saved_at": 1798812447,
- "sol_usd": 60.868186
+ "saved_at": 1798813352,
+ "sol_usd": 60.937534
 }
