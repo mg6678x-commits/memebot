@@ -214,3 +214,6 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 13:08,2027-01-01 17:08,Poppy,6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8,volume,only 92 traders in the last hour,-12.1,time limit
 2027-01-01 13:11,2027-01-01 17:11,VEIL,GSp4qePZUHBtt5f4gE6AsRC9JUUqeZEJLeN2JZxLpump,volume,only 7 traders in the last hour,8.6,time limit
 2027-01-01 13:14,2027-01-01 17:14,GOAT,CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump,volume,only 68 traders in the last hour,-11.4,time limit
+2027-01-01 14:55,2027-01-01 17:24,Snape,4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump,rug-check,insider wallets detected,-35.1,stop loss
+2027-01-01 13:31,2027-01-01 17:32,Cupsey,6NwarBvDkXhByqVp2Qkq5i9XbtA2B3Bwe8SWGu9vpump,volume,only 33 traders in the last hour,-3.7,time limit
+2027-01-01 16:52,2027-01-01 17:32,GG,FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump,volume,4% real volume,-36.3,stop loss
