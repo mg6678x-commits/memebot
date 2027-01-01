@@ -24,7 +24,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0205461545558225
+   "last": 1.0242042728249026
   },
   "SV151D5pjygAKA8aJJcKzm4wFnRX5G92Fye94jQJk7g": {
    "name": "SV151",
@@ -50,7 +50,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9829563694778493
+   "last": 0.9397692824646272
   },
   "7ypCq2CJ4fnbtS3z2B1W1UT2he5E3u7Md6Gy1ri7uGrQ": {
    "name": "ANT",
@@ -115,7 +115,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.027699009650093
+   "last": 1.0065544414214525
   },
   "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": {
    "name": "baton",
@@ -128,7 +128,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.023508880749406
+   "last": 1.0143008933407378
   },
   "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": {
    "name": "$1",
@@ -141,7 +141,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9821172827182848
+   "last": 0.9881065454047221
   },
   "6hgDrnAtYRCEF4kj3QMFRdVWTbdETDxo98MFM4nspump": {
    "name": "CHIM",
@@ -154,7 +154,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0982093480504274
+   "last": 1.1135932519282725
   },
   "HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump": {
    "name": "Marvin",
@@ -163,11 +163,11 @@
    "at": 1798792290.0267084,
    "price": 6.227270689820378e-05,
    "liq": 36581.816862589556,
-   "peak": 1.055538596494953,
+   "peak": 1.062415732601363,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.055538596494953
+   "last": 1.062415732601363
   },
   "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump": {
    "name": "arc",
@@ -176,11 +176,11 @@
    "at": 1798794229.0719786,
    "price": 0.029477668490595993,
    "liq": 11140307.18131539,
-   "peak": 1.000155601360969,
+   "peak": 1.0018976707773057,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9911899939997795
+   "last": 0.9946948237092091
   }
  },
  "skipped_seen": {
@@ -395,6 +395,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798794417,
- "sol_usd": 60.257549
+ "saved_at": 1798795317,
+ "sol_usd": 60.257258
 }
