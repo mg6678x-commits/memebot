@@ -124,3 +124,7 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2026-12-31 21:25,2027-01-01 01:25,snowball,Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump,volume,only 6 traders in the last hour,-14.6,time limit
 2026-12-31 21:28,2027-01-01 01:28,LC,43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump,volume,only 9 traders in the last hour,-12.0,time limit
 2026-12-31 21:30,2027-01-01 01:30,FLOAT,Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr,volume,only 59 traders in the last hour,-10.0,time limit
+2026-12-31 23:48,2027-01-01 01:44,PEPEF,4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump,rug-check,insider wallets detected,-38.7,stop loss
+2026-12-31 21:45,2027-01-01 01:45,PsyopAnime,2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump,volume,only 23 traders in the last hour,-16.4,time limit
+2026-12-31 21:45,2027-01-01 01:45,PENGUIN,8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump,volume,1% real volume,-17.5,time limit
+2026-12-31 21:47,2027-01-01 01:47,WhiteWhale,a3W4qutoEJA4232T2gwZUfgYJTetr96pU4SJMwppump,volume,only 15 traders in the last hour,-11.2,time limit
