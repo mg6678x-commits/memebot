@@ -63,7 +63,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.009416845632639
+   "last": 1.0091312231559446
   },
   "B32ocrADBEo1XHsGVnxqP81SaK2NiZkQmmAoTnmT8Ybu": {
    "name": "BANKROLL",
@@ -102,7 +102,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.94872964778701
+   "last": 0.963650808595897
   },
   "5tCju6YNxHq5zrA6tGndr6F7TK42mpUFmeE31cSFpump": {
    "name": "swordcat",
@@ -115,7 +115,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9697299044272848
+   "last": 0.981843051908381
   },
   "C7heQqfNzdMbUFQwcHkL9FvdwsFsDRBnfwZDDyWYCLTZ": {
    "name": "$COLLAT",
@@ -180,7 +180,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9127320057834524
+   "last": 1.0063798857772401
   },
   "6W8FHYE6jnw1dktabRRiZpQRQFPSFhTeLczdvBNPzVeo": {
    "name": "Goku",
@@ -206,7 +206,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.947164271741906
+   "last": 0.9205415827545623
   },
   "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU": {
    "name": "TA",
@@ -219,7 +219,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.8203271887722315
+   "last": 0.7955771192068227
   },
   "8wxkvAfEns76yBzu4MnbV7VnXWjg3iDPA9uwAQ6cpump": {
    "name": "SOLANGELES",
@@ -232,7 +232,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9833692277439421
+   "last": 0.9621477873819726
   },
   "GMzuntWYJLpNuCizrSR7ZXggiMdDzTNiEmSNHHunpump": {
    "name": "dreams",
@@ -271,7 +271,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0415152578060995
+   "last": 1.0435479063689312
   },
   "SV151D5pjygAKA8aJJcKzm4wFnRX5G92Fye94jQJk7g": {
    "name": "SV151",
@@ -284,7 +284,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0088157619745357
+   "last": 1.0088063790642214
   },
   "AAR6yj8rCv79Efb5K887EdZGoRD9v8oyfzq9Miq59cZq": {
    "name": "PELICAN",
@@ -293,11 +293,11 @@
    "at": 1798782266.37851,
    "price": 0.00019853123431024856,
    "liq": 376037594.57929724,
-   "peak": 1.0348057854776287,
+   "peak": 1.0398127130883439,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0348057854776287
+   "last": 1.0398127130883439
   },
   "7ypCq2CJ4fnbtS3z2B1W1UT2he5E3u7Md6Gy1ri7uGrQ": {
    "name": "ANT",
@@ -306,11 +306,11 @@
    "at": 1798782448.2672896,
    "price": 0.00038653784039628284,
    "liq": 42387.14514391086,
-   "peak": 1.0,
+   "peak": 1.0041001984356217,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0
+   "last": 1.0041001984356217
   }
  },
  "skipped_seen": {
@@ -514,6 +514,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798782679,
- "sol_usd": 59.822138
+ "saved_at": 1798783578,
+ "sol_usd": 59.843589
 }
