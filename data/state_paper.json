@@ -12,7 +12,7 @@
    "half_sold": false,
    "no_route_since": null,
    "sell_pending": null,
-   "liq_now": 50071.20984394034,
+   "liq_now": 50071.20984394035,
    "liq": 54382.35396338534
   }
  },
@@ -38,7 +38,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.1720539515559363
+   "last": 1.173774157902533
   },
   "F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE": {
    "name": "RUSHPAD",
@@ -51,7 +51,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.8875531914813966
+   "last": 0.8862986916742446
   },
   "AGazYig7A8Co6ZapAPterBRLitdiP6AAaWiPH8jWLend": {
    "name": "LENDR",
@@ -77,7 +77,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9107197494720599
+   "last": 0.9196827918331861
   },
   "BcHEaaTCvycPwwsJ9yQTXdHP9X2gCLkznDbZ8VySpump": {
    "name": "Jotchua",
@@ -103,7 +103,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9065407493023618
+   "last": 0.906443464972105
   },
   "Fp4JkqEcKYKBKhb9iMu9NSDeo71HWgq2q9QtXaaKpump": {
    "name": "paws",
@@ -142,7 +142,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9129997404552711
+   "last": 0.8854053482674712
   },
   "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory": {
    "name": "PIE",
@@ -181,7 +181,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0323194088831293
+   "last": 1.0384415267691998
   },
   "2cjwzNgW15SfWkW19hFWea6DBXydtyaUhGAJavpwpump": {
    "name": "RGB",
@@ -220,7 +220,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9444093449662075
+   "last": 0.9050576815325465
   },
   "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": {
    "name": "NIO",
@@ -229,11 +229,11 @@
    "at": 1798838783.850419,
    "price": 0.000535336123048154,
    "liq": 124369.86782834062,
-   "peak": 1.3193835504802607,
+   "peak": 1.3534585382115822,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.2413698364143702
+   "last": 1.3304637863069138
   },
   "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": {
    "name": "AgenC",
@@ -246,7 +246,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.8329832838970633
+   "last": 0.831706478022148
   },
   "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": {
    "name": "BROK",
@@ -259,7 +259,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.8909473854353703
+   "last": 0.8840324324196747
   },
   "DVdWuNK8ncn79B6z8nCiwcNAiwyFcmBPfChgxJGTpump": {
    "name": "4CHAN",
@@ -324,7 +324,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9766270781607714
+   "last": 0.9765601428981476
   },
   "7gKKy2p1SaMkRFPX7caF96YpfuMMpDj82ZpjaffuvaU5": {
    "name": "PARK",
@@ -337,7 +337,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0236598895941402
+   "last": 1.0319095376328447
   },
   "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": {
    "name": "KM",
@@ -350,7 +350,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9620963776976258
+   "last": 0.9713961003878947
   },
   "A13oRB9FFaiUjfi6LdCg6p9ka1u8SfGkUFs4SKvPpump": {
    "name": "TOAD",
@@ -372,11 +372,11 @@
    "at": 1798844470.6768212,
    "price": 0.00010768882410269753,
    "liq": 28218.981569579257,
-   "peak": 1.0390319523214322,
+   "peak": 1.0673413612846339,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0390319523214322
+   "last": 1.0673413612846339
   },
   "8YbjB38by48i9bLEJjnGNqjF19PszHawPixmrtBZYVkQ": {
    "name": "LP",
@@ -586,6 +586,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798845192,
- "sol_usd": 58.732787
+ "saved_at": 1798845492,
+ "sol_usd": 58.408661
 }
