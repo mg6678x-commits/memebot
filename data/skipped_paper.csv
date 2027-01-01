@@ -210,3 +210,4 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 15:46,2027-01-01 16:40,2027,8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump,rug-check,insider wallets detected,-35.4,stop loss
 2027-01-01 12:40,2027-01-01 16:41,UPTOBER,6vVfbQVRSXcfyQamPqCzcqmA86vCzb2d7B7gmDDqpump,volume,only 12 traders in the last hour,-16.2,time limit
 2027-01-01 15:04,2027-01-01 16:44,SAM,EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE,rug-check,insider wallets detected,-35.2,stop loss
+2027-01-01 16:13,2027-01-01 16:58,CATCOIN,9i3NFMa9pqR3suCUhyX3nQE1dy6i5wXafDtppUxYpump,volume,only 1 traders in the last hour,-39.2,stop loss
