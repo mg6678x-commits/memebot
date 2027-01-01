@@ -165,3 +165,5 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 02:17,2027-01-01 06:17,RETARDIO,6ogzHhzdrQr9Pgv6hZ2MNze7UrzBMAFyBBWUYp1Fhitx,volume,only 32 traders in the last hour,-10.9,time limit
 2027-01-01 02:18,2027-01-01 06:18,ODALL,BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR,volume,only 9 traders in the last hour,-9.1,time limit
 2027-01-01 06:06,2027-01-01 06:19,AGENT4,GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump,volume,3% real volume,-36.4,stop loss
+2027-01-01 02:22,2027-01-01 06:22,BANKROLL,B32ocrADBEo1XHsGVnxqP81SaK2NiZkQmmAoTnmT8Ybu,volume,only 4 traders in the last hour,-14.7,time limit
+2027-01-01 02:25,2027-01-01 06:25,testicle,4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump,volume,only 44 traders in the last hour,-9.4,time limit
