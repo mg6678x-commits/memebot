@@ -241,3 +241,4 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 15:18,2027-01-01 19:19,ZCAT,HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR,volume,only 50 traders in the last hour,-14.1,time limit
 2027-01-01 15:21,2027-01-01 19:22,LAMPORT,D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun,volume,only 41 traders in the last hour,-13.5,time limit
 2027-01-01 17:04,2027-01-01 19:26,Max,6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh,volume,1% real volume,-35.2,stop loss
+2027-01-01 15:40,2027-01-01 19:41,OBLIT,6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR,volume,4% real volume,12.1,time limit
