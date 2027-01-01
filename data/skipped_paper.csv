@@ -178,3 +178,5 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 03:36,2027-01-01 07:36,Goku,6W8FHYE6jnw1dktabRRiZpQRQFPSFhTeLczdvBNPzVeo,volume,only 8 traders in the last hour,1.9,time limit
 2027-01-01 04:00,2027-01-01 08:01,ANSEM,5JVfKqoLSpjfBVzuxjXCzKb3RjfTSaQzsDuyPq7zpump,volume,only 14 traders in the last hour,-16.7,time limit
 2027-01-01 04:15,2027-01-01 08:16,SOLANGELES,8wxkvAfEns76yBzu4MnbV7VnXWjg3iDPA9uwAQ6cpump,volume,only 11 traders in the last hour,-13.8,time limit
+2027-01-01 07:39,2027-01-01 08:27,DEWAR,GuVRiNCjVGodq94dnxREcbgYwYxY4fFgM91Cqz2V11WT,volume,only 45 traders in the last hour,-35.6,stop loss
+2027-01-01 04:27,2027-01-01 08:28,dreams,GMzuntWYJLpNuCizrSR7ZXggiMdDzTNiEmSNHHunpump,volume,only 59 traders in the last hour,-12.1,time limit

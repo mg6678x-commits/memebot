@@ -13,19 +13,6 @@
   "sol": 0.0
  },
  "skipped": {
-  "GMzuntWYJLpNuCizrSR7ZXggiMdDzTNiEmSNHHunpump": {
-   "name": "dreams",
-   "who": "volume",
-   "why": "only 59 traders in the last hour",
-   "at": 1798777660.0923963,
-   "price": 0.0027887544862674686,
-   "liq": 141838.9147624037,
-   "peak": 1.0103880400252434,
-   "banked": 0.0,
-   "left": 1.0,
-   "missing": null,
-   "last": 0.973971808270309
-  },
   "6UtY9iTZMQQ5QZVrbzFnNaJntV7oySm9k97mvwnuZcxr": {
    "name": "NEARKAT",
    "who": "volume",
@@ -50,7 +37,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0374363624213696
+   "last": 1.0287930306538484
   },
   "SV151D5pjygAKA8aJJcKzm4wFnRX5G92Fye94jQJk7g": {
    "name": "SV151",
@@ -76,7 +63,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.938857955842174
+   "last": 0.924295824736328
   },
   "7ypCq2CJ4fnbtS3z2B1W1UT2he5E3u7Md6Gy1ri7uGrQ": {
    "name": "ANT",
@@ -111,11 +98,11 @@
    "at": 1798786867.8837774,
    "price": 0.00017719215422700558,
    "liq": 33521.719140721965,
-   "peak": 1.0095413165176628,
+   "peak": 1.0100500336740423,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0095413165176628
+   "last": 1.0100500336740423
   },
   "CXiFtcydRwRXhDp6YgUkzvjUvASFdbxHNRQfMCBfpump": {
    "name": "Ignore",
@@ -130,19 +117,6 @@
    "missing": null,
    "last": 0.9807566665883123
   },
-  "GuVRiNCjVGodq94dnxREcbgYwYxY4fFgM91Cqz2V11WT": {
-   "name": "DEWAR",
-   "who": "volume",
-   "why": "only 45 traders in the last hour",
-   "at": 1798789197.39869,
-   "price": 0.0003588783585630641,
-   "liq": 25858.146318771676,
-   "peak": 1.0116286212554966,
-   "banked": 0.0,
-   "left": 1.0,
-   "missing": null,
-   "last": 0.8143015971839239
-  },
   "412ECWXN3jGbd1kn8ck7eeupWttkmrFkNm9JqfAzpump": {
    "name": "shiit",
    "who": "volume",
@@ -154,7 +128,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.014724443815291
+   "last": 1.0244944566672103
   },
   "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": {
    "name": "baton",
@@ -163,11 +137,11 @@
    "at": 1798790713.9235718,
    "price": 0.005476274255200291,
    "liq": 458253.4722152605,
-   "peak": 1.0329660524379396,
+   "peak": 1.0337495626246065,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.021867385378808
+   "last": 1.0124547901376255
   },
   "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": {
    "name": "$1",
@@ -176,11 +150,11 @@
    "at": 1798790774.39347,
    "price": 0.0010179982807332346,
    "liq": 154084.38289195808,
-   "peak": 1.0,
+   "peak": 1.0007154898121773,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9949760933905321
+   "last": 0.9838491228247525
   },
   "6hgDrnAtYRCEF4kj3QMFRdVWTbdETDxo98MFM4nspump": {
    "name": "CHIM",
@@ -189,11 +163,24 @@
    "at": 1798791260.0516875,
    "price": 0.005720995520305608,
    "liq": 77468.86384643104,
-   "peak": 1.0389350206710222,
+   "peak": 1.0477258102432438,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0389350206710222
+   "last": 1.0472262590727361
+  },
+  "HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump": {
+   "name": "Marvin",
+   "who": "volume",
+   "why": "only 4 traders in the last hour",
+   "at": 1798792290.0267084,
+   "price": 6.227270689820378e-05,
+   "liq": 36581.816862589556,
+   "peak": 1.055538596494953,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null,
+   "last": 1.055538596494953
   }
  },
  "skipped_seen": {
@@ -390,13 +377,14 @@
   "412ECWXN3jGbd1kn8ck7eeupWttkmrFkNm9JqfAzpump": 1798789743.034213,
   "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1798790713.9235718,
   "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798790774.39347,
-  "6hgDrnAtYRCEF4kj3QMFRdVWTbdETDxo98MFM4nspump": 1798791260.0516875
+  "6hgDrnAtYRCEF4kj3QMFRdVWTbdETDxo98MFM4nspump": 1798791260.0516875,
+  "HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump": 1798792290.0267084
  },
  "skipped_score": {
   "volume": {
-   "n": 168,
+   "n": 170,
    "won": 16,
-   "sum": -2005.9
+   "sum": -2053.6
   },
   "rug-check": {
    "n": 11,
@@ -406,6 +394,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798791714,
- "sol_usd": 60.076989
+ "saved_at": 1798792616,
+ "sol_usd": 60.206855
 }
