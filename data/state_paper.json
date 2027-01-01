@@ -37,7 +37,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0287930306538484
+   "last": 1.0286328716387045
   },
   "SV151D5pjygAKA8aJJcKzm4wFnRX5G92Fye94jQJk7g": {
    "name": "SV151",
@@ -72,11 +72,11 @@
    "at": 1798782448.2672896,
    "price": 0.00038653784039628284,
    "liq": 42387.14514391086,
-   "peak": 1.0177786541171003,
+   "peak": 1.0278246118369314,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9585713365385683
+   "last": 1.0278246118369314
   },
   "8hnMfF4XL717GVwzDmvqjJvULozKW6w7BhHFABjvHje4": {
    "name": "simulator",
@@ -85,11 +85,11 @@
    "at": 1798785655.954408,
    "price": 0.00020871628842362996,
    "liq": 75547.92254831793,
-   "peak": 1.0046358764684873,
+   "peak": 1.0119999954468144,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9854146641562248
+   "last": 1.0119999954468144
   },
   "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump": {
    "name": "Aliens",
@@ -102,7 +102,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0100500336740423
+   "last": 1.00305221811145
   },
   "CXiFtcydRwRXhDp6YgUkzvjUvASFdbxHNRQfMCBfpump": {
    "name": "Ignore",
@@ -128,7 +128,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0244944566672103
+   "last": 1.027699009650093
   },
   "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": {
    "name": "baton",
@@ -137,11 +137,11 @@
    "at": 1798790713.9235718,
    "price": 0.005476274255200291,
    "liq": 458253.4722152605,
-   "peak": 1.0337495626246065,
+   "peak": 1.0371839828708214,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0124547901376255
+   "last": 1.0104313720975078
   },
   "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": {
    "name": "$1",
@@ -154,7 +154,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9838491228247525
+   "last": 0.9826574156824359
   },
   "6hgDrnAtYRCEF4kj3QMFRdVWTbdETDxo98MFM4nspump": {
    "name": "CHIM",
@@ -163,11 +163,11 @@
    "at": 1798791260.0516875,
    "price": 0.005720995520305608,
    "liq": 77468.86384643104,
-   "peak": 1.0477258102432438,
+   "peak": 1.1298238909066456,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0472262590727361
+   "last": 1.1298238909066456
   },
   "HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump": {
    "name": "Marvin",
@@ -394,6 +394,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798792616,
- "sol_usd": 60.206855
+ "saved_at": 1798793516,
+ "sol_usd": 60.206259
 }
