@@ -24,7 +24,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.132578852055404
+   "last": 1.1670781847035523
   },
   "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": {
    "name": "SAM",
@@ -33,11 +33,11 @@
    "at": 1798808620.233787,
    "price": 0.0004433223297311163,
    "liq": 54754.53071545498,
-   "peak": 1.0,
+   "peak": 1.042063868056184,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9688192338996916
+   "last": 0.9475960076627452
   }
  },
  "skipped_seen": {
@@ -48,6 +48,6 @@
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
  "wind_hour": 499669.0,
- "saved_at": 1798808810,
- "sol_usd": 60.826129
+ "saved_at": 1798809744,
+ "sol_usd": 60.852931
 }
