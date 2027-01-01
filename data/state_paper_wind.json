@@ -24,7 +24,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.1128756333555148
+   "last": 1.1504089789189116
   }
  },
  "skipped_seen": {
@@ -33,7 +33,7 @@
  "skipped_score": {},
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "wind_hour": 499659.0,
- "saved_at": 1798775467,
- "sol_usd": 59.997562
+ "wind_hour": 499660.0,
+ "saved_at": 1798776368,
+ "sol_usd": 59.966875
 }
