@@ -6,12 +6,14 @@
    "name": "SENSE",
    "raw": 1144797387,
    "cost": 0.031989775,
-   "value": 0.031989775,
+   "value": 0.030942412,
    "peak": 1.0,
    "opened": 1798832182.67045,
    "half_sold": false,
    "no_route_since": null,
-   "sell_pending": null
+   "sell_pending": null,
+   "liq_now": 54031.18859711146,
+   "liq": 54382.35396338534
   }
  },
  "cooldown": {},
@@ -32,11 +34,11 @@
    "at": 1798818031.9036288,
    "price": 0.00043378166860113176,
    "liq": 40802.98599805296,
-   "peak": 1.222517505072836,
+   "peak": 1.2467434837345723,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.222517505072836
+   "last": 1.2078032474253466
   },
   "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC": {
    "name": "PLAY",
@@ -49,7 +51,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.8864057185310967
+   "last": 0.9016451087928156
   },
   "9mNjA6BizTwpvd4DS3o7BjwZ6aPM9DC2jLHS7JFGbonk": {
    "name": "Scam",
@@ -75,7 +77,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.038547904606057
+   "last": 1.0170062765133687
   },
   "EiQFPuw5zgXQpLk5XSqvMtKTWjf5xiLRZdHftseDpump": {
    "name": "FORK",
@@ -101,7 +103,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9930180177888069
+   "last": 0.9746867148906367
   },
   "Ckit5s1Cpc3RdMh1HrhfW2nAy4PnkkgjXgXMeykbpump": {
    "name": "XONA",
@@ -140,7 +142,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9063228351093396
+   "last": 0.9109742403357752
   },
   "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": {
    "name": "ZOGE",
@@ -153,7 +155,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.8322131113935882
+   "last": 0.822869221082891
   },
   "h7qxhEicb24d8GzDvZakikZicsdwDEVyzwvKQjypump": {
    "name": "QSI",
@@ -166,7 +168,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.1587958160320115
+   "last": 1.176019201067127
   },
   "5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS": {
    "name": "DOGEOLO",
@@ -179,7 +181,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.1785054333702092
+   "last": 1.155525595908581
   },
   "5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump": {
    "name": "P27",
@@ -192,7 +194,7 @@
    "banked": 0.7521289661072883,
    "left": 0.5,
    "missing": null,
-   "last": 1.4246629565791207
+   "last": 1.373612138552057
   },
   "3WPep4ufaToK1aS5s8BL9inzeUrt4DYaQCiic6ZkkC1U": {
    "name": "GIKO",
@@ -218,7 +220,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9647541113836913
+   "last": 1.1183570148750936
   },
   "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": {
    "name": "Punch",
@@ -231,7 +233,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9842064370710975
+   "last": 0.962988240522061
   },
   "8PzFWyLpCVEmbZmVJcaRTU5r69XKJx1rd7YGpWvnpump": {
    "name": "Percolator",
@@ -257,7 +259,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9968368049802946
+   "last": 0.9920604629024276
   },
   "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": {
    "name": "SAKURA",
@@ -283,7 +285,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0071083859419365
+   "last": 1.004518623144164
   },
   "Yd2WuFb2dBiiSbtY4m5kwBpfPdzLVtQaAUPv1ThqUmB": {
    "name": "STATS",
@@ -309,7 +311,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0044776532026634
+   "last": 1.0238985985171933
   },
   "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump": {
    "name": "HUSS",
@@ -322,7 +324,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.8617354415850335
+   "last": 0.8589798222321434
   },
   "CUg7AzWL5p8imZVqqdjEPgRhUsXAkBMW5JxkSJ9fpump": {
    "name": "Huss",
@@ -344,11 +346,11 @@
    "at": 1798825288.8421774,
    "price": 6.112551755860358e-05,
    "liq": 33102.54472631024,
-   "peak": 1.0120999384129976,
+   "peak": 1.0198575964580374,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0099611445156085
+   "last": 1.0198575964580374
   },
   "3B1ijcocM5EDga6XxQ7JLW7weocQPWWjuhBYG8Vepump": {
    "name": "BP",
@@ -387,7 +389,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9966432937261595
+   "last": 0.9946481899793946
   },
   "HjiBij1BcEwjcgPEb22K8y7imdgaf1kHGMHuEgcDpump": {
    "name": "AMD",
@@ -413,7 +415,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.851689946427453
+   "last": 0.8306485559066911
   },
   "DNhQZ1CE9qZ2FNrVhsCXwQJ2vZG8ufZkcYakTS5Jpump": {
    "name": "ZAUTH",
@@ -439,7 +441,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.930700531885364
+   "last": 0.9130582080522438
   },
   "32CdQdBUxbCsLy5AUHWmyidfwhgGUr9N573NBUrDpump": {
    "name": "maxxing",
@@ -465,7 +467,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.994653768741514
+   "last": 0.9985989195795468
   },
   "6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv": {
    "name": "zANT",
@@ -517,7 +519,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.1894399176743158
+   "last": 1.1561326217807577
   },
   "6zzzG49KX5nksnqfogs31dwoMYSHaJXkropKbv1QZVga": {
    "name": "Malfoid",
@@ -543,7 +545,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0052513849637201
+   "last": 0.992899563181336
   },
   "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump": {
    "name": "SX3",
@@ -556,7 +558,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0177671743885675
+   "last": 1.0095661473589994
   },
   "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech": {
    "name": "INFR",
@@ -582,7 +584,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9954020776976797
+   "last": 0.9762278491130039
   },
   "EfgEGG9PxLhyk1wqtqgGnwgfVC7JYic3vC9BCWLvpump": {
    "name": "GYAT",
@@ -608,7 +610,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.8611709230176993
+   "last": 0.9526204260288811
   },
   "CTMV7yXV1mpucM7svPEtmVFBB8g6hqHGVPczmbYrj9Jb": {
    "name": "URANUS",
@@ -634,11 +636,10 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9756890562545913
+   "last": 0.9712765600366918
   }
  },
  "skipped_seen": {
-  "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798745837.8790755,
   "83WuTBUf1vMDShCZyMD2PrDbd5ZY9DZVQd6vpfy1pump": 1798745960.1746042,
   "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump": 1798746019.7534308,
   "76EDL5qNcte2ZH29quTaFzagXjWAEY83CATEjyA6pump": 1798746442.7924528,
@@ -832,6 +833,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798832182,
- "sol_usd": 60.724045
+ "saved_at": 1798832268,
+ "sol_usd": 60.768944
 }
