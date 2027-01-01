@@ -13,19 +13,6 @@
   "sol": 0.0
  },
  "skipped": {
-  "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump": {
-   "name": "Buttcoin",
-   "who": "volume",
-   "why": "only 66 traders in the last hour",
-   "at": 1798781056.1814775,
-   "price": 0.006398926910651937,
-   "liq": 364543.09634135803,
-   "peak": 1.058255551268899,
-   "banked": 0.0,
-   "left": 1.0,
-   "missing": null,
-   "last": 1.0242042728249026
-  },
   "SV151D5pjygAKA8aJJcKzm4wFnRX5G92Fye94jQJk7g": {
    "name": "SV151",
    "who": "volume",
@@ -50,7 +37,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9397692824646272
+   "last": 0.913816112613864
   },
   "7ypCq2CJ4fnbtS3z2B1W1UT2he5E3u7Md6Gy1ri7uGrQ": {
    "name": "ANT",
@@ -89,7 +76,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.00305221811145
+   "last": 0.9909092590999271
   },
   "CXiFtcydRwRXhDp6YgUkzvjUvASFdbxHNRQfMCBfpump": {
    "name": "Ignore",
@@ -115,7 +102,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0065544414214525
+   "last": 1.0059894732461852
   },
   "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": {
    "name": "baton",
@@ -124,11 +111,11 @@
    "at": 1798790713.9235718,
    "price": 0.005476274255200291,
    "liq": 458253.4722152605,
-   "peak": 1.0371839828708214,
+   "peak": 1.0430092525646075,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0143008933407378
+   "last": 1.0430092525646075
   },
   "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": {
    "name": "$1",
@@ -141,7 +128,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9881065454047221
+   "last": 0.9889491995078783
   },
   "6hgDrnAtYRCEF4kj3QMFRdVWTbdETDxo98MFM4nspump": {
    "name": "CHIM",
@@ -150,11 +137,11 @@
    "at": 1798791260.0516875,
    "price": 0.005720995520305608,
    "liq": 77468.86384643104,
-   "peak": 1.1298238909066456,
+   "peak": 1.146202756131082,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.1135932519282725
+   "last": 1.146202756131082
   },
   "HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump": {
    "name": "Marvin",
@@ -163,11 +150,11 @@
    "at": 1798792290.0267084,
    "price": 6.227270689820378e-05,
    "liq": 36581.816862589556,
-   "peak": 1.062415732601363,
+   "peak": 1.0637220694248337,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.062415732601363
+   "last": 1.0637220694248337
   },
   "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump": {
    "name": "arc",
@@ -180,7 +167,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9946948237092091
+   "last": 0.9915715210946192
   }
  },
  "skipped_seen": {
@@ -383,9 +370,9 @@
  },
  "skipped_score": {
   "volume": {
-   "n": 171,
+   "n": 172,
    "won": 16,
-   "sum": -2058.5
+   "sum": -2066.1
   },
   "rug-check": {
    "n": 11,
@@ -395,6 +382,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798795317,
- "sol_usd": 60.257258
+ "saved_at": 1798796217,
+ "sol_usd": 60.39436
 }
