@@ -13,19 +13,6 @@
   "sol": 0.0
  },
  "skipped": {
-  "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump": {
-   "name": "arc",
-   "who": "volume",
-   "why": "only 78 traders in the last hour",
-   "at": 1798794229.0719786,
-   "price": 0.029477668490595993,
-   "liq": 11140307.18131539,
-   "peak": 1.0018976707773057,
-   "banked": 0.0,
-   "left": 1.0,
-   "missing": null,
-   "last": 0.9821176840767205
-  },
   "6i3oFRo48Xbnu7B9YH5DgypHRvsr47GagoJhSvs4pump": {
    "name": "Other",
    "who": "volume",
@@ -50,7 +37,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9862963424566719
+   "last": 0.9827449089009097
   },
   "2GXmB95pGD3pHV4mzNq7YsmyiEmVYWQLptbwYqgdpump": {
    "name": "WNTV",
@@ -76,7 +63,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0446173137220756
+   "last": 1.0326200908474013
   },
   "D42TjMjz5H7toPu5md5KBXreZkCSdZMEfLQwmBhJXvb1": {
    "name": "Pok\u00e9mon",
@@ -167,7 +154,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9968254822478841
+   "last": 0.9849222924682715
   }
  },
  "skipped_seen": {
@@ -381,9 +368,9 @@
  },
  "skipped_score": {
   "volume": {
-   "n": 183,
+   "n": 184,
    "won": 16,
-   "sum": -2176.2
+   "sum": -2189.0
   },
   "rug-check": {
    "n": 11,
@@ -393,6 +380,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798807921,
- "sol_usd": 60.520357
+ "saved_at": 1798808814,
+ "sol_usd": 60.826116
 }
