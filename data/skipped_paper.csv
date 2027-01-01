@@ -227,3 +227,8 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 14:33,2027-01-01 18:34,CBUCKS,DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump,volume,only 18 traders in the last hour,-16.8,time limit
 2027-01-01 14:34,2027-01-01 18:35,OPCAT,BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH,volume,only 12 traders in the last hour,-0.2,time limit
 2027-01-01 14:34,2027-01-01 18:35,LEAN,B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111,volume,only 36 traders in the last hour,-23.5,time limit
+2027-01-01 14:36,2027-01-01 18:37,XCOL,6xsghHvAe5a6NAcCriVsyeWbDYoHn9xNsx4sGfVwpump,volume,only 27 traders in the last hour,-16.7,time limit
+2027-01-01 14:39,2027-01-01 18:40,JTVO,9VY2rDbtsBmTsBxoRF8hWSEUKGqnoQoe9V6W3JnjNgfm,volume,only 22 traders in the last hour,25.2,time limit
+2027-01-01 14:42,2027-01-01 18:42,AINN,kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump,volume,4% real volume,-24.2,time limit
+2027-01-01 14:43,2027-01-01 18:43,Pilly,5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump,volume,2% real volume,-10.4,time limit
+2027-01-01 16:55,2027-01-01 18:45,Opium,AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump,volume,2% real volume,-35.2,stop loss
