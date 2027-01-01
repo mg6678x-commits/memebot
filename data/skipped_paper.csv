@@ -203,3 +203,4 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 14:40,2027-01-01 15:04,MARGARET,2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump,volume,7% real volume,-35.1,stop loss
 2027-01-01 11:07,2027-01-01 15:08,MITCH,FDEF2U9geiWS7sdGPCUo2r1wGswkJr2mmVTECiH6pump,volume,only 5 traders in the last hour,-9.9,time limit
 2027-01-01 11:17,2027-01-01 15:17,WASTED,GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump,volume,only 6 traders in the last hour,-15.7,time limit
+2027-01-01 11:58,2027-01-01 15:58,CCC,GWKw27d8mYA2TnnrE5jDdksEVCmMsGnDsi6FzqWgVmHq,volume,only 15 traders in the last hour,0.5,time limit
