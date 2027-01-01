@@ -13,45 +13,6 @@
   "sol": 0.0
  },
  "skipped": {
-  "4SnKwnz6DyagftnFqdxsvWvehrcbEDhxmmXNQk2Jpump": {
-   "name": "Joby",
-   "who": "volume",
-   "why": "only 25 traders in the last hour",
-   "at": 1798797199.633586,
-   "price": 0.0005371240995186909,
-   "liq": 37828.75858606898,
-   "peak": 1.0543035233318743,
-   "banked": 0.0,
-   "left": 1.0,
-   "missing": null,
-   "last": 1.0118795837315306
-  },
-  "2GXmB95pGD3pHV4mzNq7YsmyiEmVYWQLptbwYqgdpump": {
-   "name": "WNTV",
-   "who": "volume",
-   "why": "only 1 traders in the last hour",
-   "at": 1798797381.5843081,
-   "price": 0.0014772527223649837,
-   "liq": 47185.125938786805,
-   "peak": 1.0498485666485942,
-   "banked": 0.0,
-   "left": 1.0,
-   "missing": null,
-   "last": 1.0388070391095638
-  },
-  "8XtRWb4uAAJFMP4QQhoYYCWR6XXb7ybcCdiqPwz9s5WS": {
-   "name": "ALON",
-   "who": "volume",
-   "why": "only 44 traders in the last hour",
-   "at": 1798797684.919222,
-   "price": 0.0013768964690762508,
-   "liq": 193157.3071943897,
-   "peak": 1.0519876935735586,
-   "banked": 0.0,
-   "left": 1.0,
-   "missing": null,
-   "last": 1.0436187983903917
-  },
   "D42TjMjz5H7toPu5md5KBXreZkCSdZMEfLQwmBhJXvb1": {
    "name": "Pok\u00e9mon",
    "who": "volume",
@@ -63,7 +24,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9417132283863529
+   "last": 0.9355871480609078
   },
   "Bz7Nx1F3Mti1BVS7ZAVDLSKGEaejufxvX2DPdjpf8PqT": {
    "name": "CHIPPY",
@@ -76,7 +37,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0119692715940998
+   "last": 1.0023815426210738
   },
   "FDEF2U9geiWS7sdGPCUo2r1wGswkJr2mmVTECiH6pump": {
    "name": "MITCH",
@@ -102,7 +63,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9211137194298249
+   "last": 0.9418879096161248
   },
   "GWKw27d8mYA2TnnrE5jDdksEVCmMsGnDsi6FzqWgVmHq": {
    "name": "CCC",
@@ -128,7 +89,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9114333873540008
+   "last": 0.9425975817591603
   },
   "6vVfbQVRSXcfyQamPqCzcqmA86vCzb2d7B7gmDDqpump": {
    "name": "UPTOBER",
@@ -141,7 +102,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9268209093771648
+   "last": 0.9309946537178376
   },
   "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": {
    "name": "Poppy",
@@ -154,7 +115,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.1777743556030111
+   "last": 1.1047860481898244
   },
   "GSp4qePZUHBtt5f4gE6AsRC9JUUqeZEJLeN2JZxLpump": {
    "name": "VEIL",
@@ -163,11 +124,11 @@
    "at": 1798809075.6052532,
    "price": 0.0001553193072913966,
    "liq": 39215.20579067606,
-   "peak": 1.0800506331937105,
+   "peak": 1.0927554793543588,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0800506331937105
+   "last": 1.0927554793543588
   },
   "CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump": {
    "name": "GOAT",
@@ -180,7 +141,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9791317023932613
+   "last": 0.9771377749975392
   },
   "B5oAjYPNThvwAt1igYfpRt2ojTGBgUvfKEX777fQpump": {
    "name": "LAMPOS",
@@ -193,7 +154,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.824840683048881
+   "last": 0.8646116818471881
   },
   "6NwarBvDkXhByqVp2Qkq5i9XbtA2B3Bwe8SWGu9vpump": {
    "name": "Cupsey",
@@ -206,7 +167,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9831469083140918
+   "last": 0.9913061909752593
   },
   "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": {
    "name": "Pois",
@@ -215,11 +176,37 @@
    "at": 1798810591.4594722,
    "price": 8.607153698004296e-05,
    "liq": 47188.46713224072,
-   "peak": 1.0004651134927462,
+   "peak": 1.0406115905721665,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0004651134927462
+   "last": 1.0406115905721665
+  },
+  "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": {
+   "name": "P=NIS",
+   "who": "volume",
+   "why": "only 2 traders in the last hour",
+   "at": 1798811617.973112,
+   "price": 1.4190030067952893e-05,
+   "liq": 30324.035685420367,
+   "peak": 1.0,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null,
+   "last": 1.0
+  },
+  "syQqkspvb2PRr1meJ5pJDmhgxwc4hUou2TMjjrTmeta": {
+   "name": "GANG",
+   "who": "volume",
+   "why": "only 9 traders in the last hour",
+   "at": 1798812282.8470156,
+   "price": 0.04453251661007125,
+   "liq": 108138.18102088467,
+   "peak": 1.0,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null,
+   "last": 0.9993173597190649
   }
  },
  "skipped_seen": {
@@ -435,13 +422,15 @@
   "CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump": 1798809257.320014,
   "B5oAjYPNThvwAt1igYfpRt2ojTGBgUvfKEX777fQpump": 1798810166.8462634,
   "6NwarBvDkXhByqVp2Qkq5i9XbtA2B3Bwe8SWGu9vpump": 1798810287.3964887,
-  "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1798810591.4594722
+  "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1798810591.4594722,
+  "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1798811617.973112,
+  "syQqkspvb2PRr1meJ5pJDmhgxwc4hUou2TMjjrTmeta": 1798812282.8470156
  },
  "skipped_score": {
   "volume": {
-   "n": 185,
+   "n": 188,
    "won": 16,
-   "sum": -2193.3
+   "sum": -2213.6000000000004
   },
   "rug-check": {
    "n": 11,
@@ -451,6 +440,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798811530,
- "sol_usd": 60.988477
+ "saved_at": 1798812429,
+ "sol_usd": 60.868171
 }
