@@ -20,11 +20,11 @@
    "at": 1798785655.954408,
    "price": 0.00020871628842362996,
    "liq": 75547.92254831793,
-   "peak": 1.0152172819202658,
+   "peak": 1.0271230991330358,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0152172819202658
+   "last": 1.0101715854053577
   },
   "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump": {
    "name": "Aliens",
@@ -63,7 +63,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.00602043900927
+   "last": 1.0083185723813413
   },
   "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": {
    "name": "baton",
@@ -72,11 +72,11 @@
    "at": 1798790713.9235718,
    "price": 0.005476274255200291,
    "liq": 458253.4722152605,
-   "peak": 1.0430092525646075,
+   "peak": 1.0440498938675402,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.032602105851415
+   "last": 1.0357849868926463
   },
   "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": {
    "name": "$1",
@@ -89,7 +89,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9812575971432387
+   "last": 0.9793077786559783
   },
   "6hgDrnAtYRCEF4kj3QMFRdVWTbdETDxo98MFM4nspump": {
    "name": "CHIM",
@@ -98,11 +98,11 @@
    "at": 1798791260.0516875,
    "price": 0.005720995520305608,
    "liq": 77468.86384643104,
-   "peak": 1.1725065930651,
+   "peak": 1.2155021939571202,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.1725065930651
+   "last": 1.2009470143813803
   },
   "HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump": {
    "name": "Marvin",
@@ -128,7 +128,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9768365885046849
+   "last": 0.9764854573287235
   },
   "6i3oFRo48Xbnu7B9YH5DgypHRvsr47GagoJhSvs4pump": {
    "name": "Other",
@@ -150,11 +150,11 @@
    "at": 1798797199.633586,
    "price": 0.0005371240995186909,
    "liq": 37828.75858606898,
-   "peak": 1.0158821444025354,
+   "peak": 1.0239536102806677,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0158821444025354
+   "last": 1.0239536102806677
   },
   "2GXmB95pGD3pHV4mzNq7YsmyiEmVYWQLptbwYqgdpump": {
    "name": "WNTV",
@@ -167,7 +167,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0203860274540748
+   "last": 1.0168881899056736
   },
   "8XtRWb4uAAJFMP4QQhoYYCWR6XXb7ybcCdiqPwz9s5WS": {
    "name": "ALON",
@@ -180,7 +180,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.006739960302004
+   "last": 1.0094923085234555
   },
   "D42TjMjz5H7toPu5md5KBXreZkCSdZMEfLQwmBhJXvb1": {
    "name": "Pok\u00e9mon",
@@ -413,6 +413,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798798918,
- "sol_usd": 60.749896
+ "saved_at": 1798799819,
+ "sol_usd": 60.674426
 }
