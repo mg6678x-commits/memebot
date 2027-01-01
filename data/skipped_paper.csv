@@ -243,3 +243,6 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 17:04,2027-01-01 19:26,Max,6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh,volume,1% real volume,-35.2,stop loss
 2027-01-01 15:40,2027-01-01 19:41,OBLIT,6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR,volume,4% real volume,12.1,time limit
 2027-01-01 15:46,2027-01-01 19:47,PLAY,5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC,volume,only 78 traders in the last hour,-22.3,time limit
+2027-01-01 15:47,2027-01-01 19:48,Scam,9mNjA6BizTwpvd4DS3o7BjwZ6aPM9DC2jLHS7JFGbonk,volume,only 14 traders in the last hour,-1.5,time limit
+2027-01-01 15:49,2027-01-01 19:50,BEAT,3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump,volume,only 25 traders in the last hour,-7.7,time limit
+2027-01-01 15:49,2027-01-01 19:50,FORK,EiQFPuw5zgXQpLk5XSqvMtKTWjf5xiLRZdHftseDpump,volume,only 49 traders in the last hour,-9.2,time limit
