@@ -266,3 +266,5 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 18:15,2027-01-01 21:22,OpiumBird,HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR,volume,6% real volume,-36.7,stop loss
 2027-01-01 17:24,2027-01-01 21:24,SAKURA,EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump,volume,only 27 traders in the last hour,-20.3,time limit
 2027-01-01 17:25,2027-01-01 21:25,SOLC,9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC,rug-check,insider wallets detected,-27.6,time limit
+2027-01-01 21:04,2027-01-01 21:30,Volume,D7UmaKGPsVLit1tv2hAAFsK7gaTfcp3ew3KAfFnrpump,volume,only 45 traders in the last hour,-36.6,stop loss
+2027-01-01 17:32,2027-01-01 21:32,STATS,Yd2WuFb2dBiiSbtY4m5kwBpfPdzLVtQaAUPv1ThqUmB,volume,only 12 traders in the last hour,-13.9,time limit
