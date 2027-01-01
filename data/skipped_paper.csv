@@ -283,3 +283,6 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 18:27,2027-01-01 22:27,zANT,6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv,volume,only 4 traders in the last hour,-5.8,time limit
 2027-01-01 18:31,2027-01-01 22:31,FIONA,B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump,volume,only 23 traders in the last hour,-12.3,time limit
 2027-01-01 18:39,2027-01-01 22:39,BERN,CKfatsPMUf8SkiURsDXs7eK6GWb4Jsd6UDbs7twMCWxo,volume,only 1 traders in the last hour,-10.2,time limit
+2027-01-01 18:48,2027-01-01 22:49,Malfoid,6zzzG49KX5nksnqfogs31dwoMYSHaJXkropKbv1QZVga,volume,only 97 traders in the last hour,-2.5,time limit
+2027-01-01 19:05,2027-01-01 22:49,INFR,AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech,volume,only 40 traders in the last hour,-35.1,stop loss
+2027-01-01 21:29,2027-01-01 22:51,Gato,55A3VxMBfzw6uSe64zms5iMPw9k6kx9WzzusbCU6pump,volume,only 23 traders in the last hour,-35.0,stop loss
