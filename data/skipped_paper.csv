@@ -253,3 +253,4 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 16:18,2027-01-01 20:19,POPCAT,7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,volume,"24 trades per wallet, looks like bots",-18.1,time limit
 2027-01-01 16:28,2027-01-01 20:29,ZOGE,61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4,volume,3% real volume,-29.8,time limit
 2027-01-01 16:28,2027-01-01 20:29,QSI,h7qxhEicb24d8GzDvZakikZicsdwDEVyzwvKQjypump,rug-check,top 10 wallets hold 39%,5.7,time limit
+2027-01-01 16:36,2027-01-01 20:37,DOGEOLO,5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS,volume,only 37 traders in the last hour,5.8,time limit
