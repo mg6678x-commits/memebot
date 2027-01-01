@@ -160,3 +160,8 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 04:06,2027-01-01 05:23,free,no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump,volume,3% real volume,19.2,take profit
 2027-01-01 01:36,2027-01-01 05:37,WROON100,7QP7K91e4VXAUUHJNvPmyaa8FEXbvFZP9EBCuQB3pump,volume,only 0 traders in the last hour,-13.1,time limit
 2027-01-01 01:49,2027-01-01 05:50,CLAUDIA,2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM,volume,7% real volume,-9.2,time limit
+2027-01-01 02:06,2027-01-01 06:06,BAGSPAY,H8WTvo3ZXSYHJAcYqzCforbG8coR1FDAX2kHFfqHBAGS,volume,only 3 traders in the last hour,-11.6,time limit
+2027-01-01 02:15,2027-01-01 06:15,HeavyPulp,8G5ayEsJF4Q7FEWEGeF4jtnUWZBEKCqhySTFQf9Ppump,volume,only 42 traders in the last hour,-2.0,time limit
+2027-01-01 02:17,2027-01-01 06:17,RETARDIO,6ogzHhzdrQr9Pgv6hZ2MNze7UrzBMAFyBBWUYp1Fhitx,volume,only 32 traders in the last hour,-10.9,time limit
+2027-01-01 02:18,2027-01-01 06:18,ODALL,BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR,volume,only 9 traders in the last hour,-9.1,time limit
+2027-01-01 06:06,2027-01-01 06:19,AGENT4,GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump,volume,3% real volume,-36.4,stop loss
