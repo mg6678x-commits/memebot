@@ -50,7 +50,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9857508990660341
+   "last": 0.9808548992399818
   },
   "9JK2U7aEkp3tWaFNuaJowWRgNys5DVaKGxWk73VT5ray": {
    "name": "NUMMUS",
@@ -111,11 +111,11 @@
    "at": 1798764809.5930305,
    "price": 0.0004143655808014023,
    "liq": 42603.669811258755,
-   "peak": 1.8705865886983366,
+   "peak": 2.0653990181504387,
    "banked": 0.7826062785170225,
    "left": 0.5,
    "missing": null,
-   "last": 1.7992234520208532
+   "last": 2.0653990181504387
   },
   "DFMt2FyLpB6ekPNAzVErLXgpSnJ9CRf1VnxBAkTLpump": {
    "name": "FTR",
@@ -128,7 +128,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.039415388315813
+   "last": 1.119200183660444
   },
   "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": {
    "name": "TROLL",
@@ -137,11 +137,11 @@
    "at": 1798765654.6956322,
    "price": 0.02830079738683618,
    "liq": 1056477.919083104,
-   "peak": 1.0275152728000743,
+   "peak": 1.0281712929451072,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0215398960934723
+   "last": 1.0281712929451072
   },
   "6kNNgyrdvjkRC8eRGQqx5sLfZG2jTmg3NCFmkX2hYP4j": {
    "name": "SOMETHING",
@@ -154,7 +154,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.012444458515101
+   "last": 1.0024825789551222
   },
   "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9": {
    "name": "GIGA",
@@ -167,7 +167,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0761223945361933
+   "last": 1.072188288873087
   },
   "BRrc4qh3t1wpE97FETgea1DEefu8A95Cu3g9vcN5pump": {
    "name": "YAJUCOIN",
@@ -206,7 +206,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.990652030019316
+   "last": 0.9980617822564496
   },
   "H8WTvo3ZXSYHJAcYqzCforbG8coR1FDAX2kHFfqHBAGS": {
    "name": "BAGSPAY",
@@ -219,7 +219,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9568988563061954
+   "last": 0.9448716719335617
   },
   "8G5ayEsJF4Q7FEWEGeF4jtnUWZBEKCqhySTFQf9Ppump": {
    "name": "HeavyPulp",
@@ -254,11 +254,11 @@
    "at": 1798769903.5931687,
    "price": 0.0005033290555654143,
    "liq": 25245.035494958578,
-   "peak": 1.014203430952789,
+   "peak": 1.0530298169925336,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.014203430952789
+   "last": 1.0530298169925336
   },
   "B32ocrADBEo1XHsGVnxqP81SaK2NiZkQmmAoTnmT8Ybu": {
    "name": "BANKROLL",
@@ -284,7 +284,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0207209103583026
+   "last": 1.0010399810702977
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "name": "mihao",
@@ -297,7 +297,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0066357959089351
+   "last": 1.035198654253789
   },
   "5tCju6YNxHq5zrA6tGndr6F7TK42mpUFmeE31cSFpump": {
    "name": "swordcat",
@@ -310,7 +310,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9786446383996543
+   "last": 0.9752379118417155
   },
   "C7heQqfNzdMbUFQwcHkL9FvdwsFsDRBnfwZDDyWYCLTZ": {
    "name": "$COLLAT",
@@ -336,7 +336,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0006998241436333
+   "last": 1.0012058625646614
   },
   "Fh7mLxtPAysdvHcMcJ37A3vc6WvBVh7JVDwxmwk6pump": {
    "name": "GBACK",
@@ -349,7 +349,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0081489095500789
+   "last": 0.991287719133324
   },
   "A8C3xuqscfmyLrte3VmTqrAq8kgMASius9AFNANwpump": {
    "name": "FWOG",
@@ -362,7 +362,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9822836160389468
+   "last": 0.9870247369551042
   },
   "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump": {
    "name": "BLOOD",
@@ -375,7 +375,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9431949737050914
+   "last": 1.0476747044366588
   },
   "6W8FHYE6jnw1dktabRRiZpQRQFPSFhTeLczdvBNPzVeo": {
    "name": "Goku",
@@ -384,11 +384,11 @@
    "at": 1798774564.543434,
    "price": 0.0004358417829875362,
    "liq": 30024.035933902687,
-   "peak": 1.0,
+   "peak": 1.117124392612004,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0
+   "last": 1.117124392612004
   }
  },
  "skipped_seen": {
@@ -582,6 +582,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798774574,
- "sol_usd": 59.974875
+ "saved_at": 1798775476,
+ "sol_usd": 59.977594
 }
