@@ -200,3 +200,4 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 10:01,2027-01-01 14:01,ALON,8XtRWb4uAAJFMP4QQhoYYCWR6XXb7ybcCdiqPwz9s5WS,volume,only 44 traders in the last hour,-5.4,time limit
 2027-01-01 10:10,2027-01-01 14:10,Pokémon,D42TjMjz5H7toPu5md5KBXreZkCSdZMEfLQwmBhJXvb1,volume,only 7 traders in the last hour,-16.4,time limit
 2027-01-01 10:43,2027-01-01 14:44,CHIPPY,Bz7Nx1F3Mti1BVS7ZAVDLSKGEaejufxvX2DPdjpf8PqT,volume,only 2 traders in the last hour,-9.8,time limit
+2027-01-01 14:40,2027-01-01 15:04,MARGARET,2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump,volume,7% real volume,-35.1,stop loss
