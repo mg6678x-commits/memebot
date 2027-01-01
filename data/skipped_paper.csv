@@ -217,3 +217,5 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 14:55,2027-01-01 17:24,Snape,4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump,rug-check,insider wallets detected,-35.1,stop loss
 2027-01-01 13:31,2027-01-01 17:32,Cupsey,6NwarBvDkXhByqVp2Qkq5i9XbtA2B3Bwe8SWGu9vpump,volume,only 33 traders in the last hour,-3.7,time limit
 2027-01-01 16:52,2027-01-01 17:32,GG,FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump,volume,4% real volume,-36.3,stop loss
+2027-01-01 13:36,2027-01-01 17:37,Pois,CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump,volume,only 10 traders in the last hour,-1.5,time limit
+2027-01-01 15:35,2027-01-01 17:44,SIR,9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump,rug-check,insider wallets detected,-36.8,stop loss
