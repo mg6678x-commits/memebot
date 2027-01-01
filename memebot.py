@@ -14,6 +14,8 @@ JUP = "https://api.jup.ag"
 LAMPORTS = 1_000_000_000
 # Paper-only guess at network costs (Jupiter's own fee is already in its quotes).
 PAPER_BUY_FEE, PAPER_SELL_FEE = 0.0025, 0.0005
+DEPOSIT = 0.00203928        # SOL Solana holds for each coin's account; you get it back when the empty account is closed
+TOKEN_PROGRAMS = ("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA", "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb")
 
 
 class ApiDown(Exception):
@@ -424,6 +426,37 @@ class Executor:
             self.addr, {"mint": mint}, {"encoding": "jsonParsed", "commitment": "confirmed"}])
         return sum(int(x["account"]["data"]["parsed"]["info"]["tokenAmount"]["amount"])
                    for x in rows)
+
+    def close_empty(self, mint):
+        """After everything of a coin is sold: close its empty account so Solana returns the deposit. Returns SOL got back.
+        Only ever touches this wallet's own accounts that hold zero, and the deposit can only go to this same wallet."""
+        if not self.live:
+            return DEPOSIT
+        from solders.hash import Hash
+        from solders.instruction import AccountMeta, Instruction
+        from solders.message import Message
+        from solders.pubkey import Pubkey
+        from solders.transaction import Transaction
+        me, back = self.key.pubkey(), 0
+        rows = self.rpc("getTokenAccountsByOwner", [
+            self.addr, {"mint": mint}, {"encoding": "jsonParsed", "commitment": "confirmed"}])
+        todo = []
+        for x in rows:
+            info, prog = x["account"]["data"]["parsed"]["info"], x["account"]["owner"]
+            if int(info["tokenAmount"]["amount"]) == 0 and info["owner"] == self.addr and prog in TOKEN_PROGRAMS:
+                todo.append(Instruction(Pubkey.from_string(prog), bytes([9]), [       # 9 = CloseAccount
+                    AccountMeta(Pubkey.from_string(x["pubkey"]), False, True), AccountMeta(me, False, True), AccountMeta(me, True, False)]))
+                back += x["account"]["lamports"]
+        if not todo:
+            return 0.0
+        block = Hash.from_string(self.rpc("getLatestBlockhash", [{"commitment": "confirmed"}])["blockhash"])
+        tx = Transaction([self.key], Message.new_with_blockhash(todo, me, block), block)
+        url = os.environ.get("SOLANA_RPC_URL") or "https://api.mainnet-beta.solana.com"
+        r = http("POST", url, json={"jsonrpc": "2.0", "id": 1, "method": "sendTransaction", "params": [
+            base64.b64encode(bytes(tx)).decode(), {"encoding": "base64", "preflightCommitment": "confirmed"}]})
+        if "result" not in r:
+            raise ApiDown("could not close the empty account")
+        return back / LAMPORTS
 
     def sign(self, tx_b64):
         from solders.message import to_bytes_versioned
@@ -850,6 +883,16 @@ class Bot:
                 log("sizer", f"too many stops in a row, no buys for {self.c['pause_hours']}h")
             del self.st["positions"][mint]
             self.st["cooldown"][mint] = time.time() + self.c["cooldown_hours"] * 3600
+            try:
+                got = self.executor.close_empty(mint) if sol > 0 else 0.0     # a coin that could not be sold is still in there
+            except Exception as e:  # the coin is already sold; a deposit left behind must never stop the bot
+                log("executor", f"{p['name']}: deposit not returned yet ({type(e).__name__})")
+                got = 0.0
+            profit += got
+            self.st["realized_sol"] += got
+            self.st["ladder"]["sol"] += got
+            if not self.executor.live:
+                self.st["cash_sol"] += got
         else:
             p["value"] *= 1 - sold / p["raw"]
             p.update(raw=p["raw"] - sold, cost=p["cost"] - cost, half_sold=True, sell_pending=None)

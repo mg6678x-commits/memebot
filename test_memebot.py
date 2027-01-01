@@ -168,3 +168,31 @@ def test_wind_scan_survives_refusals(monkeypatch):
         return []
     monkeypatch.setattr(m, "http", flaky)
     assert w.scan() == [] and len(asked) == 100 and waits.count(20) == 11
+
+def test_deposit_comes_back_after_a_full_sale_only(bot):
+    bot.executor.close_empty = lambda mint: m.DEPOSIT
+    bot.buy(coin()); raw = bot.st["positions"]["A"]["raw"]
+    bot.book_sale("A", raw // 2, .1, 0, "", "half", .5); assert bot.st["realized_sol"] == pytest.approx(0, abs=1e-6)
+    bot.book_sale("A", bot.st["positions"]["A"]["raw"], .1, 0, "", "rest", 1.0)
+    assert bot.st["realized_sol"] == pytest.approx(m.DEPOSIT, abs=1e-6) and bot.st["cash_sol"] == pytest.approx(1 + m.DEPOSIT, abs=1e-6)
+    bot.buy(coin("B")); cost = bot.st["positions"]["B"]["cost"]; bot.book_sale("B", bot.st["positions"]["B"]["raw"], 0, 0, "", "cannot be sold", 1.0)
+    assert bot.st["realized_sol"] == pytest.approx(m.DEPOSIT - cost, abs=1e-6)
+def test_close_only_touches_our_own_empty_accounts(monkeypatch):
+    solders = pytest.importorskip("solders")
+    from solders.keypair import Keypair
+    from solders.transaction import Transaction
+    import base64
+    me, sent = Keypair(), []
+    monkeypatch.setenv("SOLANA_PRIVATE_KEY", str(me))                     # a throwaway key made for this test
+    ex = m.Executor({**CFG, "mode": "live"})
+    acc = lambda amount, owner=None: {"pubkey": str(Keypair().pubkey()), "account": {"lamports": 2039280, "owner": m.TOKEN_PROGRAMS[0],
+          "data": {"parsed": {"info": {"owner": owner or ex.addr, "tokenAmount": {"amount": str(amount)}}}}}}
+    rows = [acc(0), acc(5), acc(0, str(Keypair().pubkey()))]
+    monkeypatch.setattr(ex, "rpc", lambda method, p: rows if method == "getTokenAccountsByOwner" else {"blockhash": "1" * 32})
+    monkeypatch.setattr(m, "http", lambda *a, **k: sent.append(k["json"]) or {"result": "sig"})
+    assert ex.close_empty("mint") == pytest.approx(.00203928)
+    tx = Transaction.from_bytes(base64.b64decode(sent[0]["params"][0])); msg = tx.message
+    assert sent[0]["method"] == "sendTransaction" and len(msg.instructions) == 1 and bytes(msg.instructions[0].data) == bytes([9])
+    keys = [str(msg.account_keys[i]) for i in msg.instructions[0].accounts]
+    assert keys == [rows[0]["pubkey"], ex.addr, ex.addr]
+    rows[:] = [acc(5)]; assert ex.close_empty("mint") == 0 and len(sent) == 1
