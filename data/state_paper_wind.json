@@ -24,7 +24,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9909644073323043
+   "last": 0.9886334392387399
   },
   "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": {
    "name": "Max",
@@ -37,7 +37,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.8850629426716762
+   "last": 0.8520229127719271
   }
  },
  "skipped_seen": {
@@ -60,6 +60,6 @@
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
  "wind_hour": 499699.0,
- "saved_at": 1798918757,
- "sol_usd": 57.378039
+ "saved_at": 1798919666,
+ "sol_usd": 57.390707
 }
