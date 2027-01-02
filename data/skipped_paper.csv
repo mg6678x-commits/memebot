@@ -302,3 +302,5 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 21:42,2027-01-02 00:23,AgenC,5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump,volume,0% real volume,-35.4,stop loss
 2027-01-01 20:25,2027-01-02 00:26,HOTBOT,8nnaeWCw8mUypcGAgbmSuzAT85uWx4UN12adDrMhXrGF,volume,only 5 traders in the last hour,-11.9,time limit
 2027-01-01 20:31,2027-01-02 00:32,SKYNET,2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC,rug-check,dangerous token setting: transferFeeConfig,-17.8,time limit
+2027-01-01 20:40,2027-01-02 00:41,PIE,aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory,volume,only 12 traders in the last hour,-17.8,time limit
+2027-01-01 20:50,2027-01-02 00:50,ZSHIB,2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv,volume,only 12 traders in the last hour,-19.7,time limit
