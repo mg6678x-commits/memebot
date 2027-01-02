@@ -324,3 +324,7 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 23:36,2027-01-02 03:37,LOOKSMAX,GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump,volume,only 29 traders in the last hour,-9.5,time limit
 2027-01-01 23:42,2027-01-02 03:43,EMBER,5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6,volume,only 86 traders in the last hour,-23.4,time limit
 2027-01-01 23:51,2027-01-02 03:52,TSUKI,463SK47VkB7uE7XenTHKiVcMtxRsfNE2X4Q9wByaURVA,volume,only 21 traders in the last hour,-15.1,time limit
+2027-01-02 01:22,2027-01-02 03:54,SI-01,F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump,volume,only 11 traders in the last hour,-38.4,stop loss
+2027-01-01 23:55,2027-01-02 03:56,three,FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump,volume,1% real volume,-13.0,time limit
+2027-01-02 03:57,2027-01-02 04:03,LiveWar,4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump,volume,3% real volume,-43.4,stop loss
+2027-01-02 03:18,2027-01-02 04:05,Cheese,5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump,volume,5% real volume,-36.2,stop loss
