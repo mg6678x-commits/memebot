@@ -28,19 +28,6 @@
    "missing": null,
    "last": 1.6057089391581438
   },
-  "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": {
-   "name": "GRIFFAIN",
-   "who": "volume",
-   "why": "only 42 traders in the last hour",
-   "at": 1798868320.5814633,
-   "price": 0.008082751549653886,
-   "liq": 550381.9167212318,
-   "peak": 1.0322155769589956,
-   "banked": 0.0,
-   "left": 1.0,
-   "missing": null,
-   "last": 0.9811043823556411
-  },
   "3qq54YqAKG3TcrwNHXFSpMCWoL8gmMuPceJ4FG9npump": {
    "name": "CLANKER",
    "who": "volume",
@@ -78,7 +65,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.2935384407762835
+   "last": 1.281631169031818
   },
   "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump": {
    "name": "POLYBEAR",
@@ -91,7 +78,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9562823254456896
+   "last": 0.9523444755147804
   },
   "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm": {
    "name": "KLED",
@@ -105,10 +92,22 @@
    "left": 1.0,
    "missing": null,
    "last": 0.9924922216408766
+  },
+  "6FhVPctYg363pQbs4iSvqyHe2cJzfsvFD96gePy6pump": {
+   "name": "EXFIL",
+   "who": "volume",
+   "why": "only 3 traders in the last hour",
+   "at": 1798882735.3103597,
+   "price": 0.00012612646267159286,
+   "liq": 42288.71988008145,
+   "peak": 1.0,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null,
+   "last": 1.0
   }
  },
  "skipped_seen": {
-  "6i3oFRo48Xbnu7B9YH5DgypHRvsr47GagoJhSvs4pump": 1798796835.8284779,
   "4SnKwnz6DyagftnFqdxsvWvehrcbEDhxmmXNQk2Jpump": 1798797199.633586,
   "2GXmB95pGD3pHV4mzNq7YsmyiEmVYWQLptbwYqgdpump": 1798797381.5843081,
   "8XtRWb4uAAJFMP4QQhoYYCWR6XXb7ybcCdiqPwz9s5WS": 1798797684.919222,
@@ -298,13 +297,14 @@
   "CSRRgTwf9o5KLgguS2M16aEAhV5PUUzfshrAAQ8opump": 1798877402.4864542,
   "71Jvq4Epe2FCJ7JFSF7jLXdNk1Wy4Bhqd9iL6bEFELvg": 1798879644.3600826,
   "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump": 1798880189.5875618,
-  "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm": 1798881825.929274
+  "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm": 1798881825.929274,
+  "6FhVPctYg363pQbs4iSvqyHe2cJzfsvFD96gePy6pump": 1798882735.3103597
  },
  "skipped_score": {
   "volume": {
-   "n": 359,
+   "n": 360,
    "won": 34,
-   "sum": -4618.999999999999
+   "sum": -4630.899999999999
   },
   "rug-check": {
    "n": 20,
@@ -314,6 +314,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798882722,
- "sol_usd": 57.524572
+ "saved_at": 1798883622,
+ "sol_usd": 57.437977
 }
