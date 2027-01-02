@@ -26,20 +26,7 @@
    "banked": 0.7602864664053952,
    "left": 0.5,
    "missing": null,
-   "last": 1.886812727064604
-  },
-  "CSRRgTwf9o5KLgguS2M16aEAhV5PUUzfshrAAQ8opump": {
-   "name": "RETARDIO",
-   "who": "volume",
-   "why": "only 10 traders in the last hour",
-   "at": 1798877402.4864542,
-   "price": 0.0006406135461509816,
-   "liq": 83052.86655654722,
-   "peak": 1.002109189461666,
-   "banked": 0.0,
-   "left": 1.0,
-   "missing": null,
-   "last": 0.9365073741421192
+   "last": 1.8945957988267053
   },
   "71Jvq4Epe2FCJ7JFSF7jLXdNk1Wy4Bhqd9iL6bEFELvg": {
    "name": "GOR",
@@ -52,7 +39,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.2673466565880442
+   "last": 1.24118864541051
   },
   "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump": {
    "name": "POLYBEAR",
@@ -65,7 +52,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.8277130099920856
+   "last": 0.8477668483431804
   },
   "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm": {
    "name": "KLED",
@@ -74,11 +61,11 @@
    "at": 1798881825.929274,
    "price": 0.014869456665711957,
    "liq": 312486.8459328028,
-   "peak": 1.0,
+   "peak": 1.00189801166949,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9831137888433582
+   "last": 1.00189801166949
   },
   "6FhVPctYg363pQbs4iSvqyHe2cJzfsvFD96gePy6pump": {
    "name": "EXFIL",
@@ -104,7 +91,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0322286828637035
+   "last": 1.0377051877807912
   },
   "6yjNqPzTSanBWSa6dxVEgTjePXBrZ2FoHLDQwYwEsyM6": {
    "name": "Chud",
@@ -130,7 +117,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9929111754157538
+   "last": 0.9804665645578842
   },
   "9yZ5Ru8pbmJZ6Q2DKLCGXkaLNwkm83cnJ4QCw4PFpump": {
    "name": "wobbles",
@@ -169,7 +156,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9872759142227588
+   "last": 0.9926603027914316
   },
   "DLGRpmkMGr7J4KD1xR5x2XjaGeQH64PLFQkyxNNSpump": {
    "name": "TCG",
@@ -182,7 +169,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0566175063512022
+   "last": 1.052494785166075
   },
   "AWGCDT2gd8JadbYbYyZy1iKxfWokPNgrEQoU24zUpump": {
    "name": "Clude",
@@ -195,7 +182,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0
+   "last": 0.9789420658048626
   },
   "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": {
    "name": "BIRB",
@@ -204,11 +191,11 @@
    "at": 1798889777.265199,
    "price": 0.08447286795610891,
    "liq": 1233784.894973995,
-   "peak": 1.0048124634932813,
+   "peak": 1.014743301730476,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0024114298256794
+   "last": 1.0119503735146493
   },
   "6hgDrnAtYRCEF4kj3QMFRdVWTbdETDxo98MFM4nspump": {
    "name": "CHIM",
@@ -221,7 +208,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9962039843569789
+   "last": 0.9944312172672477
   },
   "BCdwQBAn8dYB5YjTsoB6TdHAWokxv28k2oZUodERpump": {
    "name": "MANIFEST",
@@ -234,7 +221,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0000351412025745
+   "last": 0.9785023034461592
   },
   "5JVfKqoLSpjfBVzuxjXCzKb3RjfTSaQzsDuyPq7zpump": {
    "name": "ANSEM",
@@ -247,7 +234,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0
+   "last": 0.9561759952784736
   },
   "Cy1GS2FqefgaMbi45UunrUzin1rfEmTUYnomddzBpump": {
    "name": "MOBY",
@@ -260,7 +247,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9891433209751777
+   "last": 0.9860047069625364
   },
   "HnKkzR1YtFbUUxM6g3iVRS2RY68KHhGV7bNdfF1GCsJB": {
    "name": "KAMA",
@@ -269,11 +256,11 @@
    "at": 1798891591.2275486,
    "price": 0.00036045446834372325,
    "liq": 28103.69164656581,
-   "peak": 1.0,
+   "peak": 1.0070132591462466,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0
+   "last": 1.0070132591462466
   }
  },
  "skipped_seen": {
@@ -477,9 +464,9 @@
  },
  "skipped_score": {
   "volume": {
-   "n": 361,
+   "n": 362,
    "won": 34,
-   "sum": -4638.399999999999
+   "sum": -4654.699999999999
   },
   "rug-check": {
    "n": 20,
@@ -489,6 +476,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798891735,
- "sol_usd": 57.587898
+ "saved_at": 1798892642,
+ "sol_usd": 57.688042
 }
