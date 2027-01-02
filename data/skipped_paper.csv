@@ -436,3 +436,6 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-02 16:02,2027-01-02 20:03,SIR,9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump,volume,8% real volume,-14.8,time limit
 2027-01-02 16:03,2027-01-02 20:04,OBLIT,6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR,volume,only 86 traders in the last hour,-10.6,time limit
 2027-01-02 16:12,2027-01-02 20:13,JIMMY,38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump,volume,only 36 traders in the last hour,-5.1,time limit
+2027-01-02 16:29,2027-01-02 20:30,QSI,h7qxhEicb24d8GzDvZakikZicsdwDEVyzwvKQjypump,volume,0% real volume,-15.9,time limit
+2027-01-02 20:19,2027-01-02 20:36,OILCAT,6KzS7itzv2KUw7vQ9uSm85rx8JhMmyMazifwjYUApump,volume,5% real volume,-49.1,stop loss
+2027-01-02 16:37,2027-01-02 20:38,DOGEOLO,5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS,volume,only 15 traders in the last hour,-27.7,time limit
