@@ -26,7 +26,7 @@
    "banked": 0.7602864664053952,
    "left": 0.5,
    "missing": null,
-   "last": 1.5959823750645388
+   "last": 1.6074934122093767
   },
   "3qq54YqAKG3TcrwNHXFSpMCWoL8gmMuPceJ4FG9npump": {
    "name": "CLANKER",
@@ -65,7 +65,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.2893816937327343
+   "last": 1.266567194027842
   },
   "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump": {
    "name": "POLYBEAR",
@@ -78,7 +78,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9261908450563844
+   "last": 0.9171556719760469
   },
   "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm": {
    "name": "KLED",
@@ -91,7 +91,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.986730583728476
+   "last": 0.9878584945802447
   },
   "6FhVPctYg363pQbs4iSvqyHe2cJzfsvFD96gePy6pump": {
    "name": "EXFIL",
@@ -104,7 +104,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0
+   "last": 0.9856615697642855
   },
   "ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump": {
    "name": "Slingoor",
@@ -113,11 +113,11 @@
    "at": 1798883703.8624146,
    "price": 0.00010751050288821107,
    "liq": 65655.96317552561,
-   "peak": 1.0149818169119744,
+   "peak": 1.0212435460590388,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0149818169119744
+   "last": 0.9844872778445883
   }
  },
  "skipped_seen": {
@@ -324,6 +324,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798885424,
- "sol_usd": 57.579017
+ "saved_at": 1798886325,
+ "sol_usd": 57.551873
 }
