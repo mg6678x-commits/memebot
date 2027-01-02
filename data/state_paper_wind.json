@@ -20,11 +20,11 @@
    "at": 1798869891.9068124,
    "price": 0.001703933255160063,
    "liq": 154586.5576103364,
-   "peak": 1.439962606563879,
+   "peak": 1.461947296173842,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.1854714775797663
+   "last": 1.461947296173842
   },
   "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": {
    "name": "Max",
@@ -37,7 +37,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.8581081320790694
+   "last": 0.8226077684226424
   }
  },
  "skipped_seen": {
@@ -60,6 +60,6 @@
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
  "wind_hour": 499700.0,
- "saved_at": 1798921460,
- "sol_usd": 57.492439
+ "saved_at": 1798922367,
+ "sol_usd": 57.631775
 }
