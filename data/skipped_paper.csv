@@ -376,3 +376,5 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-02 04:13,2027-01-02 08:14,CREATE,8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump,volume,3% real volume,-27.4,time limit
 2027-01-02 06:06,2027-01-02 08:25,Willow,8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump,volume,3% real volume,-36.3,stop loss
 2027-01-02 04:29,2027-01-02 08:30,FTR,DFMt2FyLpB6ekPNAzVErLXgpSnJ9CRf1VnxBAkTLpump,volume,only 7 traders in the last hour,-18.6,time limit
+2027-01-02 05:25,2027-01-02 09:25,ABTC,ERs7y4nMGLFVmHcXyDxiS7iDKpp4jWHz2VUuE2gxpump,volume,only 13 traders in the last hour,-26.2,time limit
+2027-01-02 05:26,2027-01-02 09:26,PENGUIN,8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump,volume,only 40 traders in the last hour,-15.7,time limit
