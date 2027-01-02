@@ -347,3 +347,9 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-02 01:43,2027-01-02 05:43,PINO,6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump,volume,only 69 traders in the last hour,-18.7,time limit
 2027-01-02 01:44,2027-01-02 05:44,FLOAT,Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr,volume,only 83 traders in the last hour,-6.0,time limit
 2027-01-02 05:39,2027-01-02 05:46,BRIAN,GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump,volume,only 46 traders in the last hour,-37.0,stop loss
+2027-01-02 01:54,2027-01-02 05:54,SI,DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP,volume,only 60 traders in the last hour,-10.1,time limit
+2027-01-02 02:00,2027-01-02 06:00,HOGE,FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump,volume,only 18 traders in the last hour,-13.1,time limit
+2027-01-02 02:00,2027-01-02 06:00,ETCHY,GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH,volume,only 57 traders in the last hour,-11.4,time limit
+2027-01-02 02:04,2027-01-02 06:04,CLAUDIA,2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM,rug-check,insider wallets detected,-2.7,time limit
+2027-01-02 01:12,2027-01-02 06:05,FLOYDAI,J7tYmq2JnQPvxyhcXpCDrvJnc9R5ts8rv7tgVHDPsw7U,volume,only 8 traders in the last hour,82.6,take profit
+2027-01-02 02:06,2027-01-02 06:06,fone,CTPoyCwkjMvoJwU4xvZZqoD8tiYk6yDchySiN5gGpump,volume,only 17 traders in the last hour,-11.5,time limit
