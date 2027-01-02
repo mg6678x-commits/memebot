@@ -26,33 +26,7 @@
    "banked": 0.7602864664053952,
    "left": 0.5,
    "missing": null,
-   "last": 1.604019646524067
-  },
-  "DffdPtAKvnP91k9Ct6QvZ8TwVvWbJ6CxRtGNGNh9pump": {
-   "name": "LTC",
-   "who": "volume",
-   "why": "only 8 traders in the last hour",
-   "at": 1798860307.5266845,
-   "price": 0.000759015831155389,
-   "liq": 182073.6136886298,
-   "peak": 1.0,
-   "banked": 0.0,
-   "left": 1.0,
-   "missing": null,
-   "last": 0.9004649150450691
-  },
-  "BP8RUdhLKBL2vgVXc3n7oTSZKWaQVbD8S6QcPaMVBAPo": {
-   "name": "FAFO",
-   "who": "volume",
-   "why": "only 16 traders in the last hour",
-   "at": 1798860670.8693218,
-   "price": 0.00018100891501476388,
-   "liq": 56327.174836563514,
-   "peak": 1.0510121136177006,
-   "banked": 0.0,
-   "left": 1.0,
-   "missing": null,
-   "last": 1.002449772168969
+   "last": 1.6069722922795335
   },
   "DDmGnuvroxVrb7CSyjYcezFU8gnAfhKasg4ZZezmpump": {
    "name": "AMD",
@@ -104,7 +78,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0735798577484248
+   "last": 1.220820066244903
   },
   "DFMt2FyLpB6ekPNAzVErLXgpSnJ9CRf1VnxBAkTLpump": {
    "name": "FTR",
@@ -117,7 +91,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9936164312717208
+   "last": 0.9701634685514468
   },
   "ERs7y4nMGLFVmHcXyDxiS7iDKpp4jWHz2VUuE2gxpump": {
    "name": "ABTC",
@@ -156,7 +130,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9750070468928842
+   "last": 0.9776039227177785
   },
   "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump": {
    "name": "Willow",
@@ -169,7 +143,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0753152787716802
+   "last": 0.961815216272667
   }
  },
  "skipped_seen": {
@@ -369,9 +343,9 @@
  },
  "skipped_score": {
   "volume": {
-   "n": 349,
+   "n": 351,
    "won": 34,
-   "sum": -4427.099999999999
+   "sum": -4456.9
   },
   "rug-check": {
    "n": 20,
@@ -381,6 +355,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798874617,
- "sol_usd": 57.531667
+ "saved_at": 1798875515,
+ "sol_usd": 57.313877
 }
