@@ -12,10 +12,24 @@
   "trades": 0,
   "sol": 0.0
  },
- "skipped": {},
+ "skipped": {
+  "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": {
+   "name": "AINN",
+   "who": "scanner",
+   "why": "ran past the signal",
+   "at": 1798869891.9068124,
+   "price": 0.001703933255160063,
+   "liq": 154586.5576103364,
+   "peak": 1.0694697144856946,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null,
+   "last": 1.0596607989798628
+  }
+ },
  "skipped_seen": {
-  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798736594.6760225,
-  "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798808620.233787
+  "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798808620.233787,
+  "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798869891.9068124
  },
  "skipped_score": {
   "scanner": {
@@ -31,7 +45,7 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "wind_hour": 499685.0,
- "saved_at": 1798869211,
- "sol_usd": 57.279918
+ "wind_hour": 499686.0,
+ "saved_at": 1798870113,
+ "sol_usd": 57.400675
 }
