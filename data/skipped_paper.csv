@@ -417,3 +417,6 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-02 15:00,2027-01-02 19:00,AINN,kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump,volume,6% real volume,3.2,time limit
 2027-01-02 15:01,2027-01-02 19:01,baton,Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump,volume,only 95 traders in the last hour,-8.1,time limit
 2027-01-02 15:06,2027-01-02 19:06,BTC,C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump,rug-check,insider wallets detected,-6.9,time limit
+2027-01-02 15:11,2027-01-02 19:11,LAURA,CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH,volume,only 13 traders in the last hour,-10.3,time limit
+2027-01-02 15:16,2027-01-02 19:16,A47,CN162nCPpq3DxPCyKLbAvEJeB1aCxsnVTEG4ZU8vpump,volume,only 11 traders in the last hour,-19.0,time limit
+2027-01-02 15:16,2027-01-02 19:16,OPCAT,BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH,volume,only 20 traders in the last hour,-5.1,time limit
