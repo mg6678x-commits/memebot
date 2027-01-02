@@ -26,7 +26,7 @@
    "banked": 0.7602864664053952,
    "left": 0.5,
    "missing": null,
-   "last": 1.6026854690619594
+   "last": 1.5959823750645388
   },
   "3qq54YqAKG3TcrwNHXFSpMCWoL8gmMuPceJ4FG9npump": {
    "name": "CLANKER",
@@ -65,7 +65,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.3006817347042203
+   "last": 1.2893816937327343
   },
   "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump": {
    "name": "POLYBEAR",
@@ -78,7 +78,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9526822711620029
+   "last": 0.9261908450563844
   },
   "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm": {
    "name": "KLED",
@@ -91,7 +91,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9748795341267098
+   "last": 0.986730583728476
   },
   "6FhVPctYg363pQbs4iSvqyHe2cJzfsvFD96gePy6pump": {
    "name": "EXFIL",
@@ -113,15 +113,14 @@
    "at": 1798883703.8624146,
    "price": 0.00010751050288821107,
    "liq": 65655.96317552561,
-   "peak": 1.0002699871392682,
+   "peak": 1.0149818169119744,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0002699871392682
+   "last": 1.0149818169119744
   }
  },
  "skipped_seen": {
-  "D42TjMjz5H7toPu5md5KBXreZkCSdZMEfLQwmBhJXvb1": 1798798230.285249,
   "Bz7Nx1F3Mti1BVS7ZAVDLSKGEaejufxvX2DPdjpf8PqT": 1798800229.3293102,
   "FDEF2U9geiWS7sdGPCUo2r1wGswkJr2mmVTECiH6pump": 1798801678.3996577,
   "GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump": 1798802223.7864656,
@@ -325,6 +324,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798884525,
- "sol_usd": 57.389007
+ "saved_at": 1798885424,
+ "sol_usd": 57.579017
 }
