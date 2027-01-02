@@ -26,7 +26,7 @@
    "banked": 0.7602864664053952,
    "left": 0.5,
    "missing": null,
-   "last": 1.5981048610343984
+   "last": 1.6057089391581438
   },
   "ERs7y4nMGLFVmHcXyDxiS7iDKpp4jWHz2VUuE2gxpump": {
    "name": "ABTC",
@@ -52,7 +52,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9793350935845272
+   "last": 0.9434592432807432
   },
   "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": {
    "name": "GRIFFAIN",
@@ -65,7 +65,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9772137402872135
+   "last": 0.9782116338326831
   },
   "3qq54YqAKG3TcrwNHXFSpMCWoL8gmMuPceJ4FG9npump": {
    "name": "CLANKER",
@@ -100,11 +100,11 @@
    "at": 1798879644.3600826,
    "price": 0.0002749598544565226,
    "liq": 51230.231977955125,
-   "peak": 1.0617926970940053,
+   "peak": 1.3815241087502033,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0617926970940053
+   "last": 1.319989939616335
   },
   "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump": {
    "name": "POLYBEAR",
@@ -117,7 +117,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9977241340981153
+   "last": 0.9526231490278448
   }
  },
  "skipped_seen": {
@@ -326,6 +326,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798880921,
- "sol_usd": 57.570484
+ "saved_at": 1798881821,
+ "sol_usd": 57.576854
 }
