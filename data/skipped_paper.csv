@@ -328,3 +328,5 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 23:55,2027-01-02 03:56,three,FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump,volume,1% real volume,-13.0,time limit
 2027-01-02 03:57,2027-01-02 04:03,LiveWar,4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump,volume,3% real volume,-43.4,stop loss
 2027-01-02 03:18,2027-01-02 04:05,Cheese,5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump,volume,5% real volume,-36.2,stop loss
+2027-01-02 00:27,2027-01-02 04:27,KABUTO,A9E2AopuG56LWYiXsvGLLTcLjUjQ539PY6k5Fhfepump,volume,only 21 traders in the last hour,-12.3,time limit
+2027-01-02 00:28,2027-01-02 04:28,KNOTS,8RVBk8vxLiUHueLUW1f4izFVqN3nWippLhkohKg6EGkS,volume,only 11 traders in the last hour,-19.8,time limit
