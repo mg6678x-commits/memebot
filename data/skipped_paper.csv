@@ -423,3 +423,12 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-02 18:45,2027-01-02 19:24,DIABLO,A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump,rug-check,insider wallets detected,-37.1,stop loss
 2027-01-02 19:17,2027-01-02 19:30,Labs,4hfjZZLtjEA1GTqdjwed3f81qzBNAHTuc5VL3ws2pump,volume,3% real volume,-44.0,stop loss
 2027-01-02 15:32,2027-01-02 19:32,LAMPORT,D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun,volume,only 18 traders in the last hour,-10.6,time limit
+2027-01-02 15:40,2027-01-02 19:40,OGDOGE,utLyQQCPvjuCc6zeaXdsFeEC3JNdxKS3vxaZWoGdoge,volume,only 28 traders in the last hour,-8.2,time limit
+2027-01-02 15:41,2027-01-02 19:41,ZCAT,HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR,volume,only 35 traders in the last hour,-2.9,time limit
+2027-01-02 15:42,2027-01-02 19:42,MASK,HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7,volume,only 24 traders in the last hour,-16.7,time limit
+2027-01-02 16:49,2027-01-02 19:42,P27,5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump,volume,0% real volume,-40.1,stop loss
+2027-01-02 15:50,2027-01-02 19:50,FORK,EiQFPuw5zgXQpLk5XSqvMtKTWjf5xiLRZdHftseDpump,volume,only 46 traders in the last hour,-17.2,time limit
+2027-01-02 15:51,2027-01-02 19:52,BURNIE,CGEDT9QZDvvH5GmVkWJH2BXiMJqMJySC9ihWyr7Spump,volume,only 15 traders in the last hour,-10.3,time limit
+2027-01-02 15:52,2027-01-02 19:53,PONKE,5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC,volume,only 86 traders in the last hour,-12.4,time limit
+2027-01-02 15:52,2027-01-02 19:53,Snape,4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump,volume,only 95 traders in the last hour,8.3,time limit
+2027-01-02 15:53,2027-01-02 19:54,Joby,4SnKwnz6DyagftnFqdxsvWvehrcbEDhxmmXNQk2Jpump,volume,only 20 traders in the last hour,-6.4,time limit
