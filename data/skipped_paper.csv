@@ -396,3 +396,6 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-02 14:48,2027-01-02 15:13,GROKBOY,3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump,volume,2% real volume,-36.5,stop loss
 2027-01-02 11:25,2027-01-02 15:25,Clude,AWGCDT2gd8JadbYbYyZy1iKxfWokPNgrEQoU24zUpump,volume,only 20 traders in the last hour,-13.6,time limit
 2027-01-02 11:36,2027-01-02 15:36,BIRB,G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG,volume,only 37 traders in the last hour,-11.3,time limit
+2027-01-02 11:41,2027-01-02 15:41,CHIM,6hgDrnAtYRCEF4kj3QMFRdVWTbdETDxo98MFM4nspump,volume,only 15 traders in the last hour,-6.0,time limit
+2027-01-02 11:43,2027-01-02 15:43,MANIFEST,BCdwQBAn8dYB5YjTsoB6TdHAWokxv28k2oZUodERpump,volume,only 20 traders in the last hour,-14.9,time limit
+2027-01-02 11:51,2027-01-02 15:51,ANSEM,5JVfKqoLSpjfBVzuxjXCzKb3RjfTSaQzsDuyPq7zpump,volume,only 15 traders in the last hour,-19.1,time limit
