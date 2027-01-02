@@ -330,3 +330,6 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-02 03:18,2027-01-02 04:05,Cheese,5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump,volume,5% real volume,-36.2,stop loss
 2027-01-02 00:27,2027-01-02 04:27,KABUTO,A9E2AopuG56LWYiXsvGLLTcLjUjQ539PY6k5Fhfepump,volume,only 21 traders in the last hour,-12.3,time limit
 2027-01-02 00:28,2027-01-02 04:28,KNOTS,8RVBk8vxLiUHueLUW1f4izFVqN3nWippLhkohKg6EGkS,volume,only 11 traders in the last hour,-19.8,time limit
+2027-01-02 00:41,2027-01-02 04:41,PAYDAY,uHMWNFjUNxbPy1q43WrdbzygmJwdeh6AiQm1NKdxPAY,volume,only 10 traders in the last hour,-2.0,time limit
+2027-01-02 00:47,2027-01-02 04:48,ALTSZN,CcLd8HTAKLWtQHatqPwBQjtuCA72FNB9E1ckRTEzpump,volume,only 15 traders in the last hour,-8.9,time limit
+2027-01-02 00:51,2027-01-02 04:52,Rings,65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring,rug-check,insider wallets detected,-12.4,time limit
