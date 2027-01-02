@@ -333,3 +333,5 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-02 00:41,2027-01-02 04:41,PAYDAY,uHMWNFjUNxbPy1q43WrdbzygmJwdeh6AiQm1NKdxPAY,volume,only 10 traders in the last hour,-2.0,time limit
 2027-01-02 00:47,2027-01-02 04:48,ALTSZN,CcLd8HTAKLWtQHatqPwBQjtuCA72FNB9E1ckRTEzpump,volume,only 15 traders in the last hour,-8.9,time limit
 2027-01-02 00:51,2027-01-02 04:52,Rings,65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring,rug-check,insider wallets detected,-12.4,time limit
+2027-01-02 00:55,2027-01-02 04:56,SAPLING,BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W,volume,only 28 traders in the last hour,-16.2,time limit
+2027-01-02 00:59,2027-01-02 05:00,GOLD,LRxbtkvPfpctgR6MS52MAwtobrCCY9KiJgKMmpPpump,volume,only 2 traders in the last hour,13.2,time limit
