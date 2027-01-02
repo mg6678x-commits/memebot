@@ -309,3 +309,4 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 21:26,2027-01-02 01:09,NIO,7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump,volume,only 95 traders in the last hour,27.0,take profit
 2027-01-01 21:11,2027-01-02 01:12,XRP,83WuTBUf1vMDShCZyMD2PrDbd5ZY9DZVQd6vpfy1pump,volume,only 21 traders in the last hour,-32.2,time limit
 2027-01-01 21:16,2027-01-02 01:17,MMRUSH,GwaFUDzWgmG3WYNP8raitkosYtBrnFKe9DRTsVMMrush,volume,only 16 traders in the last hour,-15.8,time limit
+2027-01-02 00:30,2027-01-02 01:25,WAR,Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump,volume,3% real volume,-36.4,stop loss
