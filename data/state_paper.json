@@ -52,7 +52,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9836975362552983
+   "last": 0.9793350935845272
   },
   "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": {
    "name": "GRIFFAIN",
@@ -65,7 +65,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9748686086269907
+   "last": 0.9772137402872135
   },
   "3qq54YqAKG3TcrwNHXFSpMCWoL8gmMuPceJ4FG9npump": {
    "name": "CLANKER",
@@ -78,7 +78,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0431363856885112
+   "last": 1.0309083591412898
   },
   "CSRRgTwf9o5KLgguS2M16aEAhV5PUUzfshrAAQ8opump": {
    "name": "RETARDIO",
@@ -100,15 +100,27 @@
    "at": 1798879644.3600826,
    "price": 0.0002749598544565226,
    "liq": 51230.231977955125,
-   "peak": 1.0599181338490622,
+   "peak": 1.0617926970940053,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0599181338490622
+   "last": 1.0617926970940053
+  },
+  "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump": {
+   "name": "POLYBEAR",
+   "who": "volume",
+   "why": "only 50 traders in the last hour",
+   "at": 1798880189.5875618,
+   "price": 0.0002475439954903282,
+   "liq": 25653.988225150104,
+   "peak": 1.007194733366833,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null,
+   "last": 0.9977241340981153
   }
  },
  "skipped_seen": {
-  "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump": 1798794229.0719786,
   "6i3oFRo48Xbnu7B9YH5DgypHRvsr47GagoJhSvs4pump": 1798796835.8284779,
   "4SnKwnz6DyagftnFqdxsvWvehrcbEDhxmmXNQk2Jpump": 1798797199.633586,
   "2GXmB95pGD3pHV4mzNq7YsmyiEmVYWQLptbwYqgdpump": 1798797381.5843081,
@@ -297,7 +309,8 @@
   "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump": 1798870014.9210155,
   "3qq54YqAKG3TcrwNHXFSpMCWoL8gmMuPceJ4FG9npump": 1798876308.1437728,
   "CSRRgTwf9o5KLgguS2M16aEAhV5PUUzfshrAAQ8opump": 1798877402.4864542,
-  "71Jvq4Epe2FCJ7JFSF7jLXdNk1Wy4Bhqd9iL6bEFELvg": 1798879644.3600826
+  "71Jvq4Epe2FCJ7JFSF7jLXdNk1Wy4Bhqd9iL6bEFELvg": 1798879644.3600826,
+  "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump": 1798880189.5875618
  },
  "skipped_score": {
   "volume": {
@@ -313,6 +326,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798880022,
- "sol_usd": 57.395878
+ "saved_at": 1798880921,
+ "sol_usd": 57.570484
 }
