@@ -26,20 +26,7 @@
    "banked": 0.7602864664053952,
    "left": 0.5,
    "missing": null,
-   "last": 1.6011287451099925
-  },
-  "DFMt2FyLpB6ekPNAzVErLXgpSnJ9CRf1VnxBAkTLpump": {
-   "name": "FTR",
-   "who": "volume",
-   "why": "only 7 traders in the last hour",
-   "at": 1798864190.1674206,
-   "price": 0.00010779089063057901,
-   "liq": 90098.58813306809,
-   "peak": 1.0,
-   "banked": 0.0,
-   "left": 1.0,
-   "missing": null,
-   "last": 0.9499820063716004
+   "last": 1.5969765628964816
   },
   "ERs7y4nMGLFVmHcXyDxiS7iDKpp4jWHz2VUuE2gxpump": {
    "name": "ABTC",
@@ -78,20 +65,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9798772879200215
-  },
-  "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump": {
-   "name": "Willow",
-   "who": "volume",
-   "why": "3% real volume",
-   "at": 1798870014.9210155,
-   "price": 0.000311885156945084,
-   "liq": 25021.44303272319,
-   "peak": 1.364680307276743,
-   "banked": 0.0,
-   "left": 1.0,
-   "missing": null,
-   "last": 0.7648771817561846
+   "last": 0.9791723387640898
   },
   "3qq54YqAKG3TcrwNHXFSpMCWoL8gmMuPceJ4FG9npump": {
    "name": "CLANKER",
@@ -121,7 +95,6 @@
   }
  },
  "skipped_seen": {
-  "HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump": 1798792290.0267084,
   "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump": 1798794229.0719786,
   "6i3oFRo48Xbnu7B9YH5DgypHRvsr47GagoJhSvs4pump": 1798796835.8284779,
   "4SnKwnz6DyagftnFqdxsvWvehrcbEDhxmmXNQk2Jpump": 1798797199.633586,
@@ -314,9 +287,9 @@
  },
  "skipped_score": {
   "volume": {
-   "n": 355,
+   "n": 357,
    "won": 34,
-   "sum": -4522.199999999999
+   "sum": -4577.099999999999
   },
   "rug-check": {
    "n": 20,
@@ -326,6 +299,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798878221,
- "sol_usd": 57.375784
+ "saved_at": 1798879122,
+ "sol_usd": 57.345564
 }
