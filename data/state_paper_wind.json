@@ -24,7 +24,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0711909115781668
+   "last": 1.0959099249624387
   },
   "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": {
    "name": "DIABLO",
@@ -37,7 +37,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9834605264180648
+   "last": 0.8681717558423332
   }
  },
  "skipped_seen": {
@@ -59,6 +59,6 @@
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
  "wind_hour": 499693.0,
- "saved_at": 1798895339,
- "sol_usd": 57.417097
+ "saved_at": 1798896235,
+ "sol_usd": 57.459899
 }
