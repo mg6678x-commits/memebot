@@ -24,12 +24,25 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.179928511551372
+   "last": 1.0711909115781668
+  },
+  "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": {
+   "name": "DIABLO",
+   "who": "scanner",
+   "why": "ran past the signal",
+   "at": 1798895046.0739543,
+   "price": 0.0006851841752610171,
+   "liq": 91672.78218832132,
+   "peak": 1.0913586558425812,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null,
+   "last": 0.9834605264180648
   }
  },
  "skipped_seen": {
-  "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798808620.233787,
-  "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798869891.9068124
+  "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798869891.9068124,
+  "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798895046.0739543
  },
  "skipped_score": {
   "scanner": {
@@ -45,7 +58,7 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "wind_hour": 499692.0,
- "saved_at": 1798894437,
- "sol_usd": 57.48757
+ "wind_hour": 499693.0,
+ "saved_at": 1798895339,
+ "sol_usd": 57.417097
 }
