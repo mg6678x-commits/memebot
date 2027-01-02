@@ -295,3 +295,5 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-01 19:32,2027-01-01 23:32,URANUS,CTMV7yXV1mpucM7svPEtmVFBB8g6hqHGVPczmbYrj9Jb,volume,only 5 traders in the last hour,9.2,time limit
 2027-01-01 19:41,2027-01-01 23:41,LENDR,AGazYig7A8Co6ZapAPterBRLitdiP6AAaWiPH8jWLend,volume,only 14 traders in the last hour,-16.7,time limit
 2027-01-01 19:49,2027-01-01 23:49,TWO,7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump,volume,0% real volume,-20.2,time limit
+2027-01-01 20:01,2027-01-02 00:01,Jotchua,BcHEaaTCvycPwwsJ9yQTXdHP9X2gCLkznDbZ8VySpump,volume,only 38 traders in the last hour,-19.3,time limit
+2027-01-01 23:02,2027-01-02 00:01,LP,8YbjB38by48i9bLEJjnGNqjF19PszHawPixmrtBZYVkQ,volume,only 15 traders in the last hour,-44.3,stop loss
