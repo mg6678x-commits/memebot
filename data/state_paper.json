@@ -26,7 +26,7 @@
    "banked": 0.7602864664053952,
    "left": 0.5,
    "missing": null,
-   "last": 1.933689278925766
+   "last": 1.934177066753975
   },
   "6yjNqPzTSanBWSa6dxVEgTjePXBrZ2FoHLDQwYwEsyM6": {
    "name": "Chud",
@@ -52,7 +52,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9635684796779482
+   "last": 0.9551685019404694
   },
   "9yZ5Ru8pbmJZ6Q2DKLCGXkaLNwkm83cnJ4QCw4PFpump": {
    "name": "wobbles",
@@ -78,7 +78,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9787687426573923
+   "last": 0.9826274645730476
   },
   "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": {
    "name": "$1",
@@ -91,7 +91,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9329994130995861
+   "last": 0.9341389221078571
   },
   "DLGRpmkMGr7J4KD1xR5x2XjaGeQH64PLFQkyxNNSpump": {
    "name": "TCG",
@@ -104,7 +104,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0337764455134266
+   "last": 1.025136464688609
   },
   "AWGCDT2gd8JadbYbYyZy1iKxfWokPNgrEQoU24zUpump": {
    "name": "Clude",
@@ -117,7 +117,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9907364768126317
+   "last": 0.9642838364768737
   },
   "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": {
    "name": "BIRB",
@@ -130,7 +130,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9962239199917867
+   "last": 0.9990703007290017
   },
   "6hgDrnAtYRCEF4kj3QMFRdVWTbdETDxo98MFM4nspump": {
    "name": "CHIM",
@@ -143,7 +143,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0384449198520511
+   "last": 1.0348825671070112
   },
   "BCdwQBAn8dYB5YjTsoB6TdHAWokxv28k2oZUodERpump": {
    "name": "MANIFEST",
@@ -156,7 +156,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.979331763016625
+   "last": 0.9589734381192285
   },
   "5JVfKqoLSpjfBVzuxjXCzKb3RjfTSaQzsDuyPq7zpump": {
    "name": "ANSEM",
@@ -234,7 +234,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9122660260516949
+   "last": 0.9210805855160272
   },
   "Ge87EtsjwRQbHaqQmKRno69RFTwh9bfSsm99XNxTpump": {
    "name": "Jimothy",
@@ -247,7 +247,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9823011303469352
+   "last": 0.9834561824865363
   },
   "4aL5GLRuzsnJjJWNdXK7TPTVpGhP6PyV4ZhyQiyxpump": {
    "name": "GM",
@@ -260,16 +260,10 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9959498136540561
+   "last": 0.9971727810563713
   }
  },
  "skipped_seen": {
-  "GTBxUiw6wJdmmkCGZgRHLyYxqu1vG4KtRpeox6yDpump": 1798813732.0278678,
-  "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1798813732.0279794,
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798814035.457828,
-  "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": 1798814096.2494,
-  "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111": 1798814096.2494745,
-  "6xsghHvAe5a6NAcCriVsyeWbDYoHn9xNsx4sGfVwpump": 1798814217.3889248,
   "9VY2rDbtsBmTsBxoRF8hWSEUKGqnoQoe9V6W3JnjNgfm": 1798814398.949502,
   "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump": 1798814459.5801616,
   "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798814520.1771464,
@@ -471,6 +465,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798899838,
- "sol_usd": 57.048922
+ "saved_at": 1798900746,
+ "sol_usd": 57.168655
 }
