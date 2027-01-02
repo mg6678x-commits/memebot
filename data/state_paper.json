@@ -26,7 +26,7 @@
    "banked": 0.7602864664053952,
    "left": 0.5,
    "missing": null,
-   "last": 1.5969765628964816
+   "last": 1.5981048610343984
   },
   "ERs7y4nMGLFVmHcXyDxiS7iDKpp4jWHz2VUuE2gxpump": {
    "name": "ABTC",
@@ -52,7 +52,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9815994504988965
+   "last": 0.9836975362552983
   },
   "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": {
    "name": "GRIFFAIN",
@@ -65,7 +65,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9791723387640898
+   "last": 0.9748686086269907
   },
   "3qq54YqAKG3TcrwNHXFSpMCWoL8gmMuPceJ4FG9npump": {
    "name": "CLANKER",
@@ -74,11 +74,11 @@
    "at": 1798876308.1437728,
    "price": 0.00023753371326441208,
    "liq": 34831.446360366645,
-   "peak": 1.0479912332453971,
+   "peak": 1.048911486328736,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0479912332453971
+   "last": 1.0431363856885112
   },
   "CSRRgTwf9o5KLgguS2M16aEAhV5PUUzfshrAAQ8opump": {
    "name": "RETARDIO",
@@ -91,7 +91,20 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.002109189461666
+   "last": 0.9705364460387237
+  },
+  "71Jvq4Epe2FCJ7JFSF7jLXdNk1Wy4Bhqd9iL6bEFELvg": {
+   "name": "GOR",
+   "who": "volume",
+   "why": "only 10 traders in the last hour",
+   "at": 1798879644.3600826,
+   "price": 0.0002749598544565226,
+   "liq": 51230.231977955125,
+   "peak": 1.0599181338490622,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null,
+   "last": 1.0599181338490622
   }
  },
  "skipped_seen": {
@@ -283,7 +296,8 @@
   "GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump": 1798868381.3000066,
   "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump": 1798870014.9210155,
   "3qq54YqAKG3TcrwNHXFSpMCWoL8gmMuPceJ4FG9npump": 1798876308.1437728,
-  "CSRRgTwf9o5KLgguS2M16aEAhV5PUUzfshrAAQ8opump": 1798877402.4864542
+  "CSRRgTwf9o5KLgguS2M16aEAhV5PUUzfshrAAQ8opump": 1798877402.4864542,
+  "71Jvq4Epe2FCJ7JFSF7jLXdNk1Wy4Bhqd9iL6bEFELvg": 1798879644.3600826
  },
  "skipped_score": {
   "volume": {
@@ -299,6 +313,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798879122,
- "sol_usd": 57.345564
+ "saved_at": 1798880022,
+ "sol_usd": 57.395878
 }
