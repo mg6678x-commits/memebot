@@ -39,7 +39,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0361817407904705
+   "last": 1.0254309568787845
   },
   "CSRRgTwf9o5KLgguS2M16aEAhV5PUUzfshrAAQ8opump": {
    "name": "RETARDIO",
@@ -78,7 +78,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9072481305086075
+   "last": 0.8589350800062001
   },
   "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm": {
    "name": "KLED",
@@ -91,7 +91,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9985313871197851
+   "last": 0.9891166008716682
   },
   "6FhVPctYg363pQbs4iSvqyHe2cJzfsvFD96gePy6pump": {
    "name": "EXFIL",
@@ -100,11 +100,11 @@
    "at": 1798882735.3103597,
    "price": 0.00012612646267159286,
    "liq": 42288.71988008145,
-   "peak": 1.0,
+   "peak": 1.010431287053568,
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9807752720758565
+   "last": 1.005915173138606
   },
   "ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump": {
    "name": "Slingoor",
@@ -117,7 +117,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.021976684392677
+   "last": 1.0321360264153803
   },
   "6yjNqPzTSanBWSa6dxVEgTjePXBrZ2FoHLDQwYwEsyM6": {
    "name": "Chud",
@@ -143,7 +143,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9852375184432849
+   "last": 0.9834265907368895
   },
   "9yZ5Ru8pbmJZ6Q2DKLCGXkaLNwkm83cnJ4QCw4PFpump": {
    "name": "wobbles",
@@ -182,7 +182,7 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 0.9912887152091374
+   "last": 0.9914942292064339
   },
   "DLGRpmkMGr7J4KD1xR5x2XjaGeQH64PLFQkyxNNSpump": {
    "name": "TCG",
@@ -195,7 +195,33 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.0589048101818115
+   "last": 1.0566175063512022
+  },
+  "AWGCDT2gd8JadbYbYyZy1iKxfWokPNgrEQoU24zUpump": {
+   "name": "Clude",
+   "who": "volume",
+   "why": "only 20 traders in the last hour",
+   "at": 1798889111.2038276,
+   "price": 0.0002866059873774808,
+   "liq": 30606.1131432133,
+   "peak": 1.0,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null,
+   "last": 1.0
+  },
+  "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": {
+   "name": "BIRB",
+   "who": "volume",
+   "why": "only 37 traders in the last hour",
+   "at": 1798889777.265199,
+   "price": 0.08447286795610891,
+   "liq": 1233784.894973995,
+   "peak": 1.0,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null,
+   "last": 0.991477610784769
   }
  },
  "skipped_seen": {
@@ -389,7 +415,9 @@
   "9yZ5Ru8pbmJZ6Q2DKLCGXkaLNwkm83cnJ4QCw4PFpump": 1798887820.9103982,
   "412ECWXN3jGbd1kn8ck7eeupWttkmrFkNm9JqfAzpump": 1798887820.910466,
   "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798888262.7106667,
-  "DLGRpmkMGr7J4KD1xR5x2XjaGeQH64PLFQkyxNNSpump": 1798888323.6929362
+  "DLGRpmkMGr7J4KD1xR5x2XjaGeQH64PLFQkyxNNSpump": 1798888323.6929362,
+  "AWGCDT2gd8JadbYbYyZy1iKxfWokPNgrEQoU24zUpump": 1798889111.2038276,
+  "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1798889777.265199
  },
  "skipped_score": {
   "volume": {
@@ -405,6 +433,6 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "saved_at": 1798889040,
- "sol_usd": 57.710821
+ "saved_at": 1798889940,
+ "sol_usd": 57.609855
 }
