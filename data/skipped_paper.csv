@@ -405,3 +405,5 @@ skipped_at,closed_at,coin,mint,who_said_no,why,result_pct,exit
 2027-01-02 12:46,2027-01-02 16:47,gork,38PgzpJYu2HkiYvV8qePFakB8tuobPdGm2FFEn7Dpump,volume,only 13 traders in the last hour,-19.3,time limit
 2027-01-02 13:01,2027-01-02 17:02,mihao,4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump,rug-check,insider wallets detected,-17.1,time limit
 2027-01-02 13:31,2027-01-02 17:31,Jimothy,Ge87EtsjwRQbHaqQmKRno69RFTwh9bfSsm99XNxTpump,volume,only 69 traders in the last hour,-11.2,time limit
+2027-01-02 16:15,2027-01-02 17:39,XGames,2MorrwUZmQAm6Kdf9xoNuxQSWHtAQtHnAR3rEjCrpump,volume,3% real volume,24.1,take profit
+2027-01-02 16:00,2027-01-02 17:51,SAM,EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE,volume,7% real volume,22.4,take profit
