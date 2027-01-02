@@ -12,27 +12,19 @@
   "trades": 0,
   "sol": 0.0
  },
- "skipped": {
-  "GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": {
-   "name": "SENSE",
-   "who": "dip",
-   "why": "never dipped",
-   "at": 1798833996.6954343,
-   "price": 0.0016478003338045465,
-   "liq": 54346.45715244054,
-   "peak": 1.0302776286974333,
-   "banked": 0.0,
-   "left": 1.0,
-   "missing": null,
-   "last": 0.8683329772020231
-  }
- },
+ "skipped": {},
  "skipped_seen": {
   "GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": 1798833996.6954343
  },
- "skipped_score": {},
+ "skipped_score": {
+  "dip": {
+   "n": 1,
+   "won": 0,
+   "sum": -21.1
+  }
+ },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15990935825863956,
- "saved_at": 1798847581,
- "sol_usd": 58.584967
+ "saved_at": 1798848473,
+ "sol_usd": 58.35672
 }
