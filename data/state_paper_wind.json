@@ -24,12 +24,26 @@
    "banked": 0.0,
    "left": 1.0,
    "missing": null,
-   "last": 1.3484128410091643
+   "last": 1.3073898106423656
+  },
+  "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": {
+   "name": "Max",
+   "who": "scanner",
+   "why": "ran past the signal",
+   "at": 1798913022.7425277,
+   "price": 0.002395541293432558,
+   "liq": 1080417.3297224273,
+   "peak": 1.0,
+   "banked": 0.0,
+   "left": 1.0,
+   "missing": null,
+   "last": 0.9580013078003015
   }
  },
  "skipped_seen": {
   "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798869891.9068124,
-  "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798895046.0739543
+  "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798895046.0739543,
+  "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798913022.7425277
  },
  "skipped_score": {
   "scanner": {
@@ -45,7 +59,7 @@
  },
  "max_loss_usd": 10,
  "max_loss_sol": 0.15994887777947964,
- "wind_hour": 499697.0,
- "saved_at": 1798912455,
- "sol_usd": 57.534463
+ "wind_hour": 499698.0,
+ "saved_at": 1798913357,
+ "sol_usd": 57.655893
 }
